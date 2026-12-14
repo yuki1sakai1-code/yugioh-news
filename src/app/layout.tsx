@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { MONETIZE_CONFIG } from "@/lib/monetize";
 import "./globals.css";
 
@@ -20,16 +21,16 @@ export default function RootLayout({
 
   return (
     <html lang="ja" suppressHydrationWarning>
-      <head>
+      <body className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors">
         {adsenseId && (
-          <script
+          <Script
+            id="adsense-script"
             async
+            strategy="afterInteractive"
             src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseId}`}
             crossOrigin="anonymous"
           />
         )}
-      </head>
-      <body className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors">
         {children}
       </body>
     </html>

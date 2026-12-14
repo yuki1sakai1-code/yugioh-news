@@ -94,7 +94,7 @@ export function Footer({ locale }: { locale: Locale }) {
             Photo credits: Stéphane Gallay (CC BY 2.0), Timothy Tsui (CC BY-SA 2.0), Wkiller100
             (CC BY-SA 4.0) via Wikimedia Commons; Unsplash License.
           </p>
-          <p>© {new Date().getFullYear()} DUEL CHRONICLE.</p>
+          <p>© 2026 DUEL CHRONICLE.</p>
         </div>
       </div>
     </footer>

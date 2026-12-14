@@ -29,32 +29,22 @@ const CATEGORIES: ArticleCategory[] = [
 ];
 
 function formatDateClient(isoDate: string, locale: Locale): string {
-  const date = new Date(isoDate);
-  if (locale === "jp") {
-    return `${date.getFullYear()}/${String(date.getMonth() + 1).padStart(2, "0")}/${String(
-      date.getDate()
-    ).padStart(2, "0")}`;
-  }
-  if (locale === "ch") {
-    return `${date.getFullYear()}年${date.getMonth() + 1}月${date.getDate()}日`;
-  }
-  if (locale === "kr") {
-    return `${date.getFullYear()}.${String(date.getMonth() + 1).padStart(2, "0")}.${String(
-      date.getDate()
-    ).padStart(2, "0")}`;
-  }
-  if (locale === "es") {
-    return date.toLocaleDateString("es-ES", {
-      year: "numeric",
-      month: "short",
-      day: "numeric",
-    });
-  }
-  return date.toLocaleDateString("en-US", {
-    year: "numeric",
-    month: "short",
-    day: "numeric",
-  });
+  // Use UTC date parts directly to avoid SSR (UTC) vs Client (local timezone) React #418 hydration mismatch
+  const match = isoDate.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  const year = match ? match[1] : "2026";
+  const monthNum = match ? Number(match[2]) : 1;
+  const dayNum = match ? Number(match[3]) : 1;
+  const mm = String(monthNum).padStart(2, "0");
+  const dd = String(dayNum).padStart(2, "0");
+
+  if (locale === "jp") return `${year}/${mm}/${dd}`;
+  if (locale === "ch") return `${year}年${monthNum}月${dayNum}日`;
+  if (locale === "kr") return `${year}.${mm}.${dd}`;
+
+  const monthsEn = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const monthsEs = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
+  if (locale === "es") return `${dayNum} ${monthsEs[monthNum - 1]} ${year}`;
+  return `${monthsEn[monthNum - 1]} ${dayNum}, ${year}`;
 }
 
 export function NewsFeedClient({ locale, articles }: NewsFeedClientProps) {
@@ -183,6 +173,8 @@ export function NewsFeedClient({ locale, articles }: NewsFeedClientProps) {
           <div className="relative w-full sm:w-80">
             <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
+              id="news-search"
+              name="q"
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
