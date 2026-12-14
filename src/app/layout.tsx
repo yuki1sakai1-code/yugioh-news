@@ -6,8 +6,8 @@ import "./globals.css";
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#020617" },
+    { media: "(prefers-color-scheme: light)", color: "#16254f" },
+    { media: "(prefers-color-scheme: dark)", color: "#16254f" },
   ],
   width: "device-width",
   initialScale: 1,
@@ -40,8 +40,8 @@ export default function RootLayout({
   const orgJsonLd = buildOrganizationJsonLd();
 
   return (
-    <html lang="ja" suppressHydrationWarning>
-      <body className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors">
+    <html lang="ja" className="dark" suppressHydrationWarning>
+      <body className="min-h-screen bg-[var(--bg)] text-ink transition-colors">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}

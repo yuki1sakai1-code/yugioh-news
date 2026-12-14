@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { Bot, Globe, Menu, Moon, Sparkles, Sun, X } from "lucide-react";
+import { Bot, Menu, Moon, Sun, X } from "lucide-react";
 import { isValidLocale, LOCALE_META, LOCALES, UI_STRINGS } from "@/lib/i18n";
 import { Locale } from "@/types/content";
 
@@ -11,30 +11,38 @@ interface HeaderProps {
   locale: Locale;
 }
 
+/** Wedjat-eye + pyramid brand emblem */
+function EyeMark({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
+      <polygon points="32,4 60,54 4,54" stroke="#e8b84a" strokeWidth="2.5" fill="rgba(22,37,79,0.9)" />
+      <polygon points="32,12 52,49 12,49" stroke="#5af0ff" strokeWidth="1" strokeDasharray="3 2" fill="none" />
+      <path d="M16 34C21 26 43 26 48 34C43 41 21 41 16 34Z" stroke="#ffdf8a" strokeWidth="2" fill="rgba(240,190,82,0.15)" />
+      <circle cx="32" cy="34" r="4.5" fill="#5af0ff" />
+      <path d="M32 39V46L26 51" stroke="#ffdf8a" strokeWidth="2" strokeLinecap="round" />
+    </svg>
+  );
+}
+
 export function Header({ locale }: HeaderProps) {
   const pathname = usePathname();
   const t = UI_STRINGS[locale];
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [dark, setDark] = useState(false);
+  const [dark, setDark] = useState(true);
 
+  // Lapis night is the default (html.dark is set in layout); users can switch to papyrus and we remember it.
   useEffect(() => {
-    const saved = localStorage.getItem("dc-theme");
-    if (saved === "dark") {
-      document.documentElement.classList.add("dark");
-      setDark(true);
+    if (localStorage.getItem("dc-theme") === "light") {
+      document.documentElement.classList.remove("dark");
+      setDark(false);
     }
   }, []);
 
   const toggleTheme = () => {
     const next = !dark;
     setDark(next);
-    if (next) {
-      document.documentElement.classList.add("dark");
-      localStorage.setItem("dc-theme", "dark");
-    } else {
-      document.documentElement.classList.remove("dark");
-      localStorage.setItem("dc-theme", "light");
-    }
+    document.documentElement.classList.toggle("dark", next);
+    localStorage.setItem("dc-theme", next ? "dark" : "light");
   };
 
   // Preserve current path when switching between /jp, /en, /ch, /kr, /es
@@ -51,76 +59,76 @@ export function Header({ locale }: HeaderProps) {
   const navItems = [
     { href: `/${locale}`, label: t.nav.home, exact: true },
     { href: `/${locale}/#latest-news`, label: t.nav.news, exact: false },
-    { href: `/${locale}/formats/1103`, label: t.nav.format1103, exact: false, highlight: true },
-    { href: `/${locale}/formats/1209`, label: t.nav.format1209, exact: false, highlight: true },
+    { href: `/${locale}/formats/1103`, label: t.nav.format1103, exact: false, era: "#ffa24d" },
+    { href: `/${locale}/formats/1209`, label: t.nav.format1209, exact: false, era: "#7fd8ff" },
     { href: `/${locale}/automation`, label: t.nav.automation, exact: false, isAi: true },
   ];
 
   const isActive = (href: string, exact: boolean) => {
     if (href.includes("#")) return false;
-    if (exact) return pathname === href;
+    if (exact) return pathname === href || pathname === `${href}/`;
     return pathname?.startsWith(href);
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/90 dark:bg-slate-950/90 backdrop-blur-md">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+    <header className="sticky top-0 z-50 border-b border-gold/50 bg-[var(--header-bg)] shadow-[0_4px_24px_rgba(0,0,0,0.25)] backdrop-blur-xl">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6">
         {/* Brand */}
-        <Link href={`/${locale}`} className="flex items-center gap-2.5 group">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-amber-500 via-orange-500 to-indigo-600 text-white shadow-sm group-hover:scale-105 transition-transform">
-            <Sparkles className="h-5 w-5" />
-          </div>
-          <div>
-            <div className="text-base font-extrabold tracking-tight text-slate-900 dark:text-white leading-none">
+        <Link href={`/${locale}`} className="group flex items-center gap-3">
+          <EyeMark className="h-10 w-10 shrink-0 drop-shadow-[0_0_8px_rgba(255,217,112,0.5)]" />
+          <span className="leading-none">
+            <span className="block whitespace-nowrap bg-gradient-to-br from-[#fff5d6] via-gold-bright to-gold bg-clip-text font-brand text-[0.95rem] font-extrabold tracking-[0.1em] text-transparent sm:text-[1.25rem]">
               {t.siteName}
-            </div>
-            <div className="mt-0.5 text-[11px] font-medium text-slate-500 dark:text-slate-400 hidden sm:block">
-              JP · EN · CH · KR · ES Hub
-            </div>
-          </div>
+            </span>
+            <span className="mt-1 hidden font-mono text-[10px] tracking-[0.18em] text-cyan sm:block">
+              MILLENNIUM TACTICAL ARCHIVE
+            </span>
+          </span>
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-1" aria-label="Main Navigation">
+        <nav className="hidden items-center gap-1 lg:flex" aria-label="Main Navigation">
           {navItems.map((item) => {
             const active = isActive(item.href, item.exact);
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${
+                className={`inline-flex items-center gap-2 px-3.5 py-1.5 text-[13px] font-bold tracking-wide transition-all [clip-path:polygon(8px_0,100%_0,calc(100%-8px)_100%,0_100%)] ${
                   active
-                    ? "bg-indigo-50 text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300"
-                    : item.highlight
-                    ? "text-slate-700 hover:bg-amber-50 hover:text-amber-700 dark:text-slate-200 dark:hover:bg-amber-500/10 dark:hover:text-amber-300"
-                    : "text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
+                    ? "bg-gold/20 text-gold-bright shadow-[inset_0_0_0_1px_var(--gold)]"
+                    : "bg-surface-2/50 text-ink hover:bg-gold/15 hover:text-gold-bright"
                 }`}
               >
-                {item.isAi && <Bot className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />}
+                {item.era && (
+                  <span
+                    className="h-2 w-2 rotate-45"
+                    style={{ background: item.era }}
+                    aria-hidden="true"
+                  />
+                )}
+                {item.isAi && <Bot className="h-3.5 w-3.5 text-emerald-400" />}
                 {item.label}
               </Link>
             );
           })}
         </nav>
 
-        {/* Right Controls: Language Switcher + Theme Toggle */}
+        {/* Right Controls */}
         <div className="flex items-center gap-2">
           <div
-            className="flex items-center rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-100/80 dark:bg-slate-900 p-0.5"
+            className="hidden items-center border border-cyan/40 bg-surface p-0.5 sm:flex"
             role="group"
             aria-label="Language Switcher"
           >
-            <Globe className="mx-1.5 h-3.5 w-3.5 text-slate-400 hidden sm:block" />
             {LOCALES.map((code) => {
               const selected = code === locale;
               return (
                 <Link
                   key={code}
                   href={getSwitchedPath(code)}
-                  className={`rounded-md px-2 py-1 text-xs font-bold transition-all ${
-                    selected
-                      ? "bg-white dark:bg-slate-800 text-indigo-700 dark:text-indigo-300 shadow-xs"
-                      : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
+                  className={`px-2 py-1 font-mono text-[11px] font-bold tracking-wider transition-colors ${
+                    selected ? "bg-gold text-[var(--ink-on-gold)]" : "text-muted hover:text-ink"
                   }`}
                   title={LOCALE_META[code].label}
                 >
@@ -134,16 +142,16 @@ export function Header({ locale }: HeaderProps) {
             type="button"
             onClick={toggleTheme}
             aria-label="Toggle Dark Mode"
-            className="flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer"
+            className="flex h-8 w-8 cursor-pointer items-center justify-center border border-cyan/40 bg-surface text-ink transition-colors hover:border-gold hover:text-gold"
           >
-            {dark ? <Sun className="h-4 w-4 text-amber-400" /> : <Moon className="h-4 w-4" />}
+            {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </button>
 
           <button
             type="button"
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label="Toggle Menu"
-            className="flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 md:hidden cursor-pointer"
+            className="flex h-8 w-8 cursor-pointer items-center justify-center border border-line bg-surface text-muted lg:hidden"
           >
             {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>
@@ -152,16 +160,33 @@ export function Header({ locale }: HeaderProps) {
 
       {/* Mobile Nav */}
       {mobileOpen && (
-        <div className="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-3 md:hidden">
-          <div className="flex flex-col gap-1">
+        <div className="border-t border-line bg-[var(--header-bg)] px-4 py-3 lg:hidden">
+          <div className="mb-2 flex gap-1 sm:hidden">
+            {LOCALES.map((code) => (
+              <Link
+                key={code}
+                href={getSwitchedPath(code)}
+                onClick={() => setMobileOpen(false)}
+                className={`flex-1 border px-2 py-2 text-center font-mono text-xs font-bold tracking-wider ${
+                  code === locale ? "border-gold bg-gold text-[var(--ink-on-gold)]" : "border-line text-muted"
+                }`}
+              >
+                {LOCALE_META[code].shortLabel}
+              </Link>
+            ))}
+          </div>
+          <div className="flex flex-col">
             {navItems.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
                 onClick={() => setMobileOpen(false)}
-                className="flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"
+                className="flex items-center gap-2 border-b border-line/60 px-2 py-3 text-sm font-bold text-ink last:border-0 hover:text-gold"
               >
-                {item.isAi && <Bot className="h-4 w-4 text-emerald-500" />}
+                {item.era && (
+                  <span className="h-2 w-2 rotate-45" style={{ background: item.era }} aria-hidden="true" />
+                )}
+                {item.isAi && <Bot className="h-4 w-4 text-emerald-400" />}
                 {item.label}
               </Link>
             ))}

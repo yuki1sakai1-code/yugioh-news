@@ -1,14 +1,570 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap");
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
+
+/* =========================================================
+   DUEL CHRONICLE — "Egypt × Digital" design system
+   Lapis night + gold + cyan HUD, softened (lighter than the draft).
+   Default = lapis (html.dark). Toggle = papyrus (light).
+   Backups of earlier looks live in the バックアップ_* folders.
+   ========================================================= */
+
+/* Papyrus (light) — applied when html has no .dark class */
+:root {
+  --surface: #fffaf0;
+  --surface-2: #efe3c3;
+  --ink: #17214d;
+  --muted: #55608a;
+  --line: #d3c18d;
+  --gold: #9a6a12; /* main accent */
+  --gold-bright: #b8841f;
+  --cyan: #0b8a9e;
+  --bg: #f4ecd6;
+  --header-bg: rgba(244, 236, 214, 0.92);
+  --footer-bg: #e8dcb8;
+  --panel: rgba(255, 250, 240, 0.86);
+  --hero-a: rgba(255, 250, 235, 0.45);
+  --hero-b: rgba(244, 236, 214, 0.93);
+  --ink-on-gold: #17214d;
+  --hero-l1: rgba(244, 236, 214, 0.95);
+  --hero-l2: rgba(244, 236, 214, 0.86);
+  --hero-l3: rgba(244, 236, 214, 0.35);
+  --hero-l4: rgba(244, 236, 214, 0.5);
+  --hero-h1: #17214d;
+  --body-glow:
+    radial-gradient(circle at 50% 0%, rgba(214, 170, 80, 0.28), transparent 55%),
+    radial-gradient(circle at 90% 30%, rgba(11, 138, 158, 0.1), transparent 45%);
+  --grid-line: rgba(23, 33, 77, 0.05);
+}
+
+/* Lapis night (default) — a notch lighter than pure obsidian */
+.dark {
+  --surface: #1f3069;
+  --surface-2: #29407f;
+  --ink: #f8f3e6;
+  --muted: #c6d0ea;
+  --line: #4b62a6;
+  --gold: #f0be52;
+  --gold-bright: #ffdf8a;
+  --cyan: #5af0ff;
+  --bg: #16254f;
+  --header-bg: rgba(22, 37, 79, 0.92);
+  --footer-bg: #101d45;
+  --panel: rgba(26, 42, 92, 0.78);
+  --hero-a: rgba(33, 52, 112, 0.35);
+  --hero-b: rgba(18, 31, 70, 0.9);
+  --ink-on-gold: #0b1430;
+  --hero-l1: rgba(22, 37, 79, 0.93);
+  --hero-l2: rgba(22, 37, 79, 0.8);
+  --hero-l3: rgba(22, 37, 79, 0.22);
+  --hero-l4: rgba(22, 37, 79, 0.36);
+  --hero-h1: #fff3d4;
+  --body-glow:
+    radial-gradient(circle at 50% 0%, rgba(86, 134, 255, 0.3), transparent 55%),
+    radial-gradient(circle at 88% 28%, rgba(240, 190, 82, 0.15), transparent 45%);
+  --grid-line: rgba(90, 240, 255, 0.032);
+}
+
+@theme {
+  --font-display: "Noto Sans JP", "Inter", "Noto Sans SC", "Noto Sans KR", sans-serif;
+  --font-brand: "Cinzel", "Times New Roman", serif;
+  --font-sans: "Noto Sans JP", "Inter", "Noto Sans SC", "Noto Sans KR", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+
+  /* Papyrus → lapis neutrals: re-skins every existing slate-* utility.
+     Low numbers = parchment (light mode), high numbers = lapis (dark mode). */
+  --color-slate-50: #fbf6e8;
+  --color-slate-100: #f3ead2;
+  --color-slate-200: #e1d5b1;
+  --color-slate-300: #bcc5e0;
+  --color-slate-400: #9aa6cc;
+  --color-slate-500: #7683ad;
+  --color-slate-600: #55608a;
+  --color-slate-700: #3b4a82;
+  --color-slate-800: #2a3b78;
+  --color-slate-900: #1f3069;
+  --color-slate-950: #16254f;
+
+  /* Gold replaces indigo as the primary accent everywhere. */
+  --color-indigo-50: #fff8e4;
+  --color-indigo-100: #ffefbd;
+  --color-indigo-200: #ffe08a;
+  --color-indigo-300: #ffd262;
+  --color-indigo-400: #f5c04a;
+  --color-indigo-500: #e0a83a;
+  --color-indigo-600: #9a6a12;
+  --color-indigo-700: #7d5410;
+  --color-indigo-800: #5e3f0d;
+  --color-indigo-900: #43300b;
+  --color-indigo-950: #271b05;
+
+  --animate-rise: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@theme inline {
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-gold: var(--gold);
+  --color-gold-bright: var(--gold-bright);
+  --color-cyan: var(--cyan);
+}
 
 @layer base {
   html {
     scroll-behavior: smooth;
   }
   body {
-    font-family: "Inter", "Noto Sans JP", "Noto Sans SC", -apple-system, BlinkMacSystemFont,
-      "Segoe UI", Roboto, sans-serif;
+    font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
+    background-color: var(--bg);
+    background-image: var(--body-glow),
+      linear-gradient(var(--grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size: 100% 100%, 36px 36px, 36px 36px;
+    background-repeat: no-repeat, repeat, repeat;
+    color: var(--ink);
+  }
+  ::selection {
+    background: var(--gold);
+    color: var(--ink-on-gold);
+  }
+  :focus-visible {
+    outline: 3px solid var(--cyan);
+    outline-offset: 2px;
+  }
+}
+
+/* ---------- Category colours, used as --cat on category-aware elements ---------- */
+[data-cat="ocg-news"] {
+  --cat: #d9701f;
+}
+[data-cat="banlist"] {
+  --cat: #d6336c;
+}
+[data-cat="master-duel"] {
+  --cat: #0f8f73;
+}
+[data-cat="tournament"] {
+  --cat: #7a4fe0;
+}
+[data-cat="product"] {
+  --cat: #2a73e0;
+}
+[data-cat="analysis"] {
+  --cat: #b58900;
+}
+.dark [data-cat="ocg-news"] {
+  --cat: #ffa24d;
+}
+.dark [data-cat="banlist"] {
+  --cat: #ff7aa6;
+}
+.dark [data-cat="master-duel"] {
+  --cat: #43e3b6;
+}
+.dark [data-cat="tournament"] {
+  --cat: #b49bff;
+}
+.dark [data-cat="product"] {
+  --cat: #6cb8ff;
+}
+.dark [data-cat="analysis"] {
+  --cat: #ffd34d;
+}
+
+@layer components {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-brand {
+    font-family: var(--font-brand);
+  }
+
+  /* HUD label: mono, cyan, glowing diamond */
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--cyan);
+  }
+  .eyebrow::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    flex: none;
+    background: var(--cyan);
+    box-shadow: 0 0 8px var(--cyan);
+    transform: rotate(45deg);
+  }
+
+  .hieroglyphs {
+    font-family: "Noto Sans Egyptian Hieroglyphs", serif;
+    letter-spacing: 0.4em;
+    color: color-mix(in srgb, var(--gold) 45%, transparent);
+    font-size: 0.85rem;
+    user-select: none;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  /* Divider: gold → cyan hairline */
+  .rule-diamond {
+    height: 2px;
+    background: linear-gradient(90deg, var(--gold), var(--cyan) 45%, transparent);
+  }
+  .rule-diamond > i {
+    display: none;
+  }
+
+  /* Holographic card frame: notched corner, foil sheen, gold corner tab */
+  .frame {
+    position: relative;
+    background: linear-gradient(165deg, var(--surface-2), var(--surface));
+    border: 1px solid color-mix(in srgb, var(--gold) 65%, transparent);
+    clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px));
+    transition:
+      transform 0.22s ease,
+      border-color 0.22s ease,
+      filter 0.22s ease;
+  }
+  .frame::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+      125deg,
+      transparent 20%,
+      rgba(90, 240, 255, 0.08) 45%,
+      rgba(255, 223, 138, 0.1) 55%,
+      transparent 80%
+    );
+    pointer-events: none;
+  }
+  .frame::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 2;
+    width: 16px;
+    height: 16px;
+    background: var(--gold);
+    clip-path: polygon(0 0, 100% 100%, 100% 0);
+    pointer-events: none;
+  }
+  .frame:hover {
+    transform: translateY(-4px);
+    border-color: var(--cyan);
+    filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.35));
+  }
+
+  .cat-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    padding: 0.2rem 0.6rem;
+    color: var(--ink);
+    background: color-mix(in srgb, var(--cat) 24%, var(--surface));
+    border: 1px solid var(--cat);
+  }
+  .cat-chip::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    background: var(--cat);
+    transform: rotate(45deg);
+  }
+
+  /* Buttons — slanted "duel disk" shapes */
+  .btn-primary,
+  .btn-cyan,
+  .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.5rem;
+    font-weight: 800;
+    font-size: 0.875rem;
+    letter-spacing: 0.05em;
+    clip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+    transition:
+      transform 0.2s,
+      filter 0.2s;
+  }
+  .btn-primary:hover,
+  .btn-cyan:hover,
+  .btn-outline:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.12);
+  }
+  .btn-primary {
+    color: var(--ink-on-gold);
+    background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+  }
+  .btn-cyan {
+    color: var(--cyan);
+    background: color-mix(in srgb, var(--surface) 85%, transparent);
+    box-shadow: inset 0 0 0 1px var(--cyan), inset 0 0 14px color-mix(in srgb, var(--cyan) 25%, transparent);
+  }
+  .btn-outline {
+    color: var(--gold-bright);
+    background: color-mix(in srgb, var(--surface) 85%, transparent);
+    box-shadow: inset 0 0 0 1px var(--gold);
+  }
+
+  /* Filter / tag pills */
+  .filter-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem 1rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--muted);
+    background: color-mix(in srgb, var(--surface) 90%, transparent);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--cyan) 45%, transparent);
+    clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .filter-btn:hover {
+    color: var(--ink);
+    box-shadow: inset 0 0 0 1px var(--cat, var(--cyan));
+  }
+  .filter-btn.is-active {
+    color: var(--ink);
+    background: color-mix(in srgb, var(--cat, var(--cyan)) 38%, var(--surface));
+    box-shadow: inset 0 0 0 1px var(--cat, var(--cyan)), 0 0 12px color-mix(in srgb, var(--cat, var(--cyan)) 35%, transparent);
+  }
+
+  /* Giant outlined era numerals */
+  .era-numeral {
+    font-family: var(--font-brand);
+    font-weight: 800;
+    line-height: 0.85;
+    color: transparent;
+    -webkit-text-stroke: 2px var(--era-color);
+    letter-spacing: -0.02em;
+    transition: color 0.3s;
+  }
+  .group:hover .era-numeral {
+    color: var(--era-color);
+  }
+
+  /* ----- Hero (sphinx + pyramid, left-aligned copy, eye emblem) ----- */
+  .hero-main {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 640px;
+    overflow: hidden;
+    border-bottom: 2px solid var(--gold);
+    background:
+      linear-gradient(90deg, var(--hero-l1) 0%, var(--hero-l2) 32%, var(--hero-l3) 68%, var(--hero-l4) 100%),
+      linear-gradient(0deg, var(--bg) 0%, transparent 38%),
+      url("https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/The_Great_Sphinx,_Pyramids_of_Gizeh-1839%29_by_David_Roberts,_RA.jpg/1280px-The_Great_Sphinx,_Pyramids_of_Gizeh-1839%29_by_David_Roberts,_RA.jpg")
+        center 42% / cover;
+  }
+  .hero-main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      repeating-linear-gradient(0deg, transparent 0 79px, color-mix(in srgb, var(--cyan) 10%, transparent) 80px),
+      repeating-linear-gradient(90deg, transparent 0 79px, color-mix(in srgb, var(--cyan) 8%, transparent) 80px);
+    mask-image: linear-gradient(90deg, transparent, black);
+    pointer-events: none;
+  }
+  .hero-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 25px;
+    font: 12px/1 var(--font-mono);
+    letter-spacing: 4px;
+    color: var(--cyan);
+  }
+  .hero-eyebrow::before {
+    content: "";
+    width: 45px;
+    height: 1px;
+    background: var(--cyan);
+    box-shadow: 0 0 10px var(--cyan);
+  }
+  .hero-h1 {
+    font: 600 clamp(35px, 5.5vw, 67px) / 1.25 var(--font-brand);
+    letter-spacing: 2px;
+    color: var(--hero-h1);
+    text-shadow: 0 3px 25px rgba(0, 0, 0, 0.35);
+  }
+  .hero-h1 .hl-gold {
+    display: block;
+    background: linear-gradient(90deg, var(--gold-bright), var(--gold), var(--gold-bright));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: none;
+  }
+  .hero-symbol {
+    position: absolute;
+    right: 8%;
+    top: 50%;
+    display: grid;
+    place-items: center;
+    width: 260px;
+    height: 260px;
+    transform: translateY(-50%);
+    border: 1px solid color-mix(in srgb, var(--gold) 45%, transparent);
+    border-radius: 50%;
+    opacity: 0.85;
+    pointer-events: none;
+    box-shadow: 0 0 80px color-mix(in srgb, var(--cyan) 10%, transparent),
+      inset 0 0 60px color-mix(in srgb, var(--cyan) 10%, transparent);
+  }
+  .hero-symbol::before,
+  .hero-symbol::after {
+    content: "";
+    position: absolute;
+    inset: 15px;
+    border: 1px dashed color-mix(in srgb, var(--cyan) 50%, transparent);
+    border-radius: 50%;
+    animation: hero-rotate 40s linear infinite;
+  }
+  .hero-symbol::after {
+    inset: 35px;
+    border-color: color-mix(in srgb, var(--gold) 55%, transparent);
+    animation-direction: reverse;
+  }
+  @keyframes hero-rotate {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .hero-coords {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    font: 10px/1 var(--font-mono);
+    letter-spacing: 2px;
+    color: color-mix(in srgb, var(--cyan) 75%, transparent);
+  }
+  @media (max-width: 1000px) {
+    .hero-symbol {
+      right: 3%;
+      width: 210px;
+      height: 210px;
+    }
+  }
+  @media (max-width: 760px) {
+    .hero-main {
+      min-height: 600px;
+    }
+    .hero-symbol {
+      top: 17%;
+      right: 5%;
+      width: 130px;
+      height: 130px;
+      opacity: 0.45;
+    }
+  }
+
+  /* ----- Key visual band (two supplied images) ----- */
+  .kv-band {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 44px 20px;
+    border-bottom: 1px solid color-mix(in srgb, var(--gold) 50%, transparent);
+  }
+  .kv-band::before {
+    content: "";
+    position: absolute;
+    inset: -30px;
+    z-index: -2;
+    background: url("/images/kv-yugi.jpg") center / cover;
+    filter: blur(26px) saturate(1.25);
+  }
+  .kv-band::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: color-mix(in srgb, var(--bg) 74%, transparent);
+  }
+  .kv-fig {
+    position: relative;
+    margin: 0;
+    line-height: 0;
+  }
+  .kv-fig img {
+    display: block;
+    height: auto;
+    border: 1px solid var(--gold);
+    background: #000;
+    box-shadow: 0 0 30px color-mix(in srgb, var(--gold) 38%, transparent),
+      0 0 60px color-mix(in srgb, var(--cyan) 22%, transparent);
+  }
+  .kv-fig figcaption {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    padding: 5px 9px;
+    font: 700 0.62rem/1 var(--font-mono);
+    letter-spacing: 0.18em;
+    background: var(--gold);
+    color: var(--ink-on-gold);
+  }
+
+  .stagger > * {
+    animation: var(--animate-rise);
+  }
+  .stagger > *:nth-child(2) {
+    animation-delay: 0.08s;
+  }
+  .stagger > *:nth-child(3) {
+    animation-delay: 0.16s;
+  }
+  .stagger > *:nth-child(4) {
+    animation-delay: 0.24s;
+  }
+  .stagger > *:nth-child(5) {
+    animation-delay: 0.32s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
   }
 }

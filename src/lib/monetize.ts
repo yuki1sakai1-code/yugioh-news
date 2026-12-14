@@ -9,6 +9,10 @@ export const MONETIZE_CONFIG = {
   // Google AdSense（審査通過後に ca-pub-XXXXXXXXXXXXXXXX を設定）
   adsenseClientId: process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID || "",
 
+  // AdSense 広告ユニットのスロットID（AdSense管理画面で作成した数字）
+  adsenseSlotInline: process.env.NEXT_PUBLIC_ADSENSE_SLOT_INLINE || "",
+  adsenseSlotArticle: process.env.NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE || "",
+
   // Amazon アソシエイトタグ（例: duelchronicle-22）
   amazonJpTag: process.env.NEXT_PUBLIC_AMAZON_JP_TAG || "",
 

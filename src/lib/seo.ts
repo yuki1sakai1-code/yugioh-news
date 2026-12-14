@@ -59,7 +59,7 @@ export function buildPageMetadata(params: {
     ? imageUrl.startsWith("http")
       ? imageUrl
       : `${SITE_URL}${imageUrl}`
-    : `${SITE_URL}/images/hero-duel.jpg`;
+    : `${SITE_URL}/images/og-image.png`;
 
   return {
     title,
