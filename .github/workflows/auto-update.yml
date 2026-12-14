@@ -1,0 +1,42 @@
+name: AI Auto-Update Yu-Gi-Oh News
+
+on:
+  schedule:
+    # 2時間ごとに公式HP・YouTube・RSSを自動巡回
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run AI Auto-Updater
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          YUKURA_YOUTUBE_CHANNEL_ID: ${{ secrets.YUKURA_YOUTUBE_CHANNEL_ID }}
+          AUTO_UPDATE_MAX_ARTICLES: "3"
+        run: node scripts/auto-update.mjs
+
+      - name: Commit and push updated articles
+        run: |
+          git config user.name "duel-chronicle-bot"
+          git config user.email "bot@duel-chronicle.local"
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git add data/articles.json data/seen-sources.json data/automation-log.json
+            git commit -m "chore(news): AI auto-update trilingual Yu-Gi-Oh articles"
+            git push
+          else
+            echo "No new articles generated."
+          fi

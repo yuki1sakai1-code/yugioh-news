@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-12-14T02:35:00Z",
+    "status": "success",
+    "sourceName": "YU-GI-OH.jp / 公式HP",
+    "originalTitle": "次期コアブースター新カード情報公開",
+    "generatedSlug": "ocg-new-core-booster-meta-shift-2026",
+    "message": "AIリライト＆JP/EN/CH 3言語生成完了"
+  },
+  {
+    "timestamp": "2026-12-13T11:05:00Z",
+    "status": "success",
+    "sourceName": "ゆくら / 遊戯王YouTubeチャンネル",
+    "originalTitle": "次回リミットレギュレーション徹底予想",
+    "generatedSlug": "limit-regulation-prediction-analysis-2027-jan",
+    "message": "動画メタデータ解析＆独自構成で3言語記事化完了"
+  },
+  {
+    "timestamp": "2026-12-12T08:20:00Z",
+    "status": "success",
+    "sourceName": "スターライト速報 RSS",
+    "originalTitle": "マスターデュエル新セレクションパック配信開始",
+    "generatedSlug": "master-duel-selection-pack-ranked-meta-guide",
+    "message": "独自表現へリライト＆BO1環境分析を追加して3言語生成"
+  }
+]

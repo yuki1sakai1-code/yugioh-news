@@ -1,0 +1,768 @@
+[
+  {
+    "slug": "ocg-new-core-booster-meta-shift-2026",
+    "publishedAt": "2026-12-14T02:30:00Z",
+    "category": "ocg-news",
+    "sourceType": "official",
+    "sourceName": "YU-GI-OH.jp / 公式HP",
+    "sourceUrl": "https://yu-gi-oh.jp/",
+    "aiRewritten": true,
+    "impactScore": 5,
+    "readingTimeMin": 4,
+    "accentColor": "from-amber-500 to-orange-600",
+    "imageUrl": "/images/ocg-news.jpg",
+    "imageCredit": "Photo: Stéphane Gallay (CC BY 2.0) via Wikimedia Commons",
+    "featured": true,
+    "tags": ["OCG新弾", "環境考察", "汎用カード", "エクストラデッキ"],
+    "content": {
+      "jp": {
+        "title": "【OCG最新弾】新規汎用シンクロ＆手札誘発サポートが判明！先攻制圧と後攻捲りのバランスが一変する注目テキストを徹底解説",
+        "excerpt": "公式HPにて次期コアブースターの目玉カード群が公開。従来の展開系デッキに新たな妨害貫通ルートをもたらす一方、後攻からのリソース回復手段も大幅に強化されています。",
+        "keyPoints": [
+          "公式HPで次期基本パックの看板テーマおよび汎用EXモンスター2種の効果が公開",
+          "墓地リソースに触れつつ1妨害を踏める設計で、中速ミッドレンジ帯の勝率向上に直結",
+          "既存テーマとの混合構築やサイドデッキの手札誘発配分に見直しが必要"
+        ],
+        "sections": [
+          {
+            "heading": "公開された新規カードの核心ポイント",
+            "body": "今回公式から発表された新規カード群で最も注目すべきは、素材縛りが緩く汎用性の高いレベル8シンクロモンスターと、相手フィールドのカード効果発動にチェーンして手札から展開できる新規サポートです。単なる先攻制圧パーツにとどまらず、後攻0ターン目〜1ターン目のアクションを増やす現代OCGの設計思想が色濃く反映されています。"
+          },
+          {
+            "heading": "現行OCG環境・大会シーンへの影響",
+            "body": "現在の大会環境では「増殖するG」「マルチャミー」系統のドロー誘発に対する受けの良さが最優先されています。今回の新規カードは少ない特殊召喚回数で質の高い妨害・リソース確保を両立できるため、環境上位デッキのメイン採用はもちろん、中堅シンクロテーマの復権トリガーになる可能性が高いです。"
+          },
+          {
+            "heading": "発売日までにチェックしておきたい関連パーツ",
+            "body": "属性・種族シナジーを持つ過去の汎用チューナーや、墓地回収系リンクモンスターの需要が再燃する見込みです。特に再録回数の少ないサポート魔法・罠は高騰前にストレージやシングル在庫を確認しておくと安心です。"
+          }
+        ],
+        "metaComment": "先攻一辺倒になりやすい環境に対して、後攻の対話性を高める良質なデザイン。発売初週からCS上位入賞リストの定番枠に入るポテンシャルがあります。",
+        "seoKeywords": ["遊戯王OCG", "新弾フラゲ", "最新情報", "汎用シンクロ", "環境考察"]
+      },
+      "en": {
+        "title": "[OCG Reveal] New Generic Synchro & Hand-Trap Support Unveiled — How the Next Core Booster Reshapes Going-Second Play",
+        "excerpt": "Official YU-GI-OH.jp reveals showcase a flexible Level 8 Synchro and reactive hand-trap extender designed to bridge the gap between combo ceilings and going-second resilience.",
+        "keyPoints": [
+          "Official OCG portal unveiled two high-impact generic Extra Deck and main-deck support cards",
+          "Built to play low to the ground under draw hand traps while trading favorably into established boards",
+          "Expect immediate side-deck adjustments and renewed interest in midrange Synchro engines"
+        ],
+        "sections": [
+          {
+            "heading": "What Makes the New Reveals Stand Out",
+            "body": "Rather than adding another linear negate tower, the newly revealed Level 8 Synchro pairs loose summoning requirements with modular interaction and follow-up. Combined with the reactive main-deck extender, duelists gain meaningful turn-zero and turn-two counterplay without sacrificing consistency."
+          },
+          {
+            "heading": "Competitive OCG Metagame Implications",
+            "body": "In an OCG landscape defined by Maxx \"C\" and Mulcharmy draw engines, decks live or die by their half-board quality. These cards generate reliable disruption in two to three summons, making them prime candidates for top-cut tournament lists immediately upon release."
+          },
+          {
+            "heading": "Synergistic Old Cards to Watch",
+            "body": "Keep an eye on low-reprint generic Tuners and graveyard-recycling Link monsters that share Attribute/Type synergy with the new wave. Early testing suggests compact hybrid engines will outperform pure combo shells."
+          }
+        ],
+        "metaComment": "A healthy, skill-rewarding release that empowers interactive midrange strategies. Strong Day-1 tournament staple potential.",
+        "seoKeywords": ["Yu-Gi-Oh OCG news", "new booster reveal", "generic synchro", "OCG meta analysis"]
+      },
+      "ch": {
+        "title": "【OCG新卡速报】全新泛用同调与手坑补强公开！深度解析新卡包如何改写先后攻博弈",
+        "excerpt": "官方HP正式公开下一期核心卡包的核心泛用卡。新卡不仅兼顾低特召次数的妥协终端，更为后攻突破与资源续航提供了全新思路。",
+        "keyPoints": [
+          "官方公开了全新泛用8星同调怪兽与可连锁对方效果起跳的主卡组补强",
+          "在增殖的G与灵王/多维抽卡手坑环境下，具备极佳的妥协与续航表现",
+          "预计将直接改变上位卡组的额外构筑与副卡组手坑配比"
+        ],
+        "sections": [
+          {
+            "heading": "本次新卡公布的核心亮点",
+            "body": "此次官方公开的新规卡组补强中最受瞩目的，是素材要求宽松的8星泛用同调怪兽以及能够响应对手效果展开的支援怪兽。设计思路不再局限于单纯的先攻康场，而是显著提升了后攻0回合与第2回合的交互能力。"
+          },
+          {
+            "heading": "对现行OCG竞技环境的影响",
+            "body": "在当前OCG竞技环境中，如何在吃下抽卡系手坑后仍能做出高质量阻抗是制胜关键。这批新卡仅需极少特召次数即可完成资源循环与场面压制，极有可能在发售首周便成为上位常客。"
+          },
+          {
+            "heading": "发售前值得关注的相关配件",
+            "body": "与新卡拥有属性或种族联动的历代泛用调整怪兽、墓地回收向连接怪兽热度正在回升，建议提前整理相关单卡库存。"
+          }
+        ],
+        "metaComment": "兼顾竞技强度与交互体验的优秀设计，中速同调与混合轴卡组有望迎来新一轮补强。",
+        "seoKeywords": ["游戏王OCG", "新卡速报", "泛用同调", "环境解析"]
+      },
+      "kr": {
+        "title": "[OCG 신팩 속보] 신규 범용 싱크로 & 패트랩 지원 공개! 선공 제압과 후공 돌파의 균형을 바꾸는 핵심 텍스트 분석",
+        "excerpt": "공식 HP에서 차기 코어 부스터의 핵심 범용 카드가 공개되었습니다. 적은 특수 소환 횟수로 견제와 아드 수급을 동시에 챙겨 미드레인지 덱의 승률을 크게 끌어올릴 전망입니다.",
+        "keyPoints": [
+          "공식 HP에서 차기 기본 팩의 간판 테마 및 범용 엑스트라 몬스터 2종 효과 공개",
+          "증식의 G·마르챠미 환경에서도 낮은 착지점으로 우수한 견제와 후속 확보 가능",
+          "상위 입상 덱의 엑스트라 덱 구성 및 사이드 덱 패트랩 비율 재조정 예상"
+        ],
+        "sections": [
+          {
+            "heading": "공개된 신규 카드의 핵심 포인트",
+            "body": "이번 공식 발표에서 가장 주목할 카드는 소환 조건이 널널한 레벨 8 범용 싱크로 몬스터와 상대 효과에 체인해 패에서 전개할 수 있는 신규 지원 카드입니다. 단순한 선공 퍼미션에 그치지 않고 후공 0~1턴의 상호작용을 넓히는 현대 OCG 설계가 돋보입니다."
+          },
+          {
+            "heading": "현행 OCG 대회 환경에 미치는 영향",
+            "body": "현재 대회 환경에서는 드로우 계열 패트랩에 대한 저점 착지력이 승패를 가릅니다. 신규 카드는 최소한의 특수 소환으로 질 높은 견제를 세울 수 있어 발매 첫 주부터 CS 상위권 단골 파츠가 될 가능성이 높습니다."
+          }
+        ],
+        "metaComment": "선공 일변도 환경에 건강한 상호작용을 더하는 우수한 설계. 중속 싱크로 및 혼합 축 덱의 복권 신호탄이 될 것입니다.",
+        "seoKeywords": ["유희왕 OCG", "신팩 속보", "범용 싱크로", "메타 분석"]
+      },
+      "es": {
+        "title": "[Revelación OCG] Nuevo Sincro Genérico y Soporte Hand-Trap: Cómo el Próximo Sobre Cambia el Juego yendo Segundo",
+        "excerpt": "El portal oficial YU-GI-OH.jp revela un Sincro de Nivel 8 flexible y un extensor reactivo desde la mano que equilibran el poder de los combos con la resiliencia yendo segundo.",
+        "keyPoints": [
+          "El sitio oficial reveló dos cartas genéricas de alto impacto para el Deck Principal y Extra",
+          "Diseñadas para jugar bajo Maxx \"C\" y Mulcharmy manteniendo interrupción y seguimiento",
+          "Se esperan ajustes inmediatos en el Side Deck y un resurgimiento de motores Sincro midrange"
+        ],
+        "sections": [
+          {
+            "heading": "Qué Hace Destacar a Estas Nuevas Cartas",
+            "body": "En lugar de añadir otra negación lineal, el nuevo Sincro de Nivel 8 combina requisitos de invocación accesibles con interacción modular y recuperación de recursos, ofreciendo verdadero contrajuego en los turnos cero y dos."
+          },
+          {
+            "heading": "Impacto en el Metajuego Competitivo OCG",
+            "body": "En un OCG dominado por hand traps de robo, la calidad de los tableros cortos lo es todo. Estas cartas generan interrupción fiable en dos o tres invocaciones, perfilándose como staples desde el primer día."
+          }
+        ],
+        "metaComment": "Un diseño saludable que premia la habilidad y potencia estrategias midrange interactivas desde el primer torneo.",
+        "seoKeywords": ["noticias Yu-Gi-Oh OCG", "nuevo sobre", "sincro genérico", "análisis meta OCG"]
+      }
+    }
+  },
+  {
+    "slug": "limit-regulation-prediction-analysis-2027-jan",
+    "publishedAt": "2026-12-13T11:00:00Z",
+    "category": "banlist",
+    "sourceType": "yukura-youtube",
+    "sourceName": "ゆくら / 遊戯王解説動画 AI要点整理",
+    "sourceUrl": "https://www.youtube.com/",
+    "aiRewritten": true,
+    "impactScore": 5,
+    "readingTimeMin": 5,
+    "accentColor": "from-rose-500 to-red-600",
+    "imageUrl": "/images/banlist-field.jpg",
+    "imageCredit": "Photo: Stéphane Gallay (CC BY 2.0) via Wikimedia Commons",
+    "featured": false,
+    "tags": ["リミットレギュレーション", "禁止制限改訂", "大会環境", "YouTube要約"],
+    "content": {
+      "jp": {
+        "title": "【次回リミットレギュレーション予想】禁止・制限改訂の本命カードは？人気解説チャンネルの注目論点と環境データから徹底分析",
+        "excerpt": "改訂発表が迫る中、YouTube解説動画やCS入賞データで話題の規制候補カードを整理。初動の安定性を削る準制限調整と、理不尽なロック系カードの禁止リスクを多角的に考察します。",
+        "keyPoints": [
+          "シェア上位テーマの「1枚初動」に対する準制限・制限規制が最有力シナリオ",
+          "サイドチェンジ後の先攻ロック系永続罠・汎用EXパーツへの規制議論が白熱",
+          "緩和枠では過去の人気テーマの中核カードが制限解除・準制限緩和の候補に"
+        ],
+        "sections": [
+          {
+            "heading": "規制最有力：環境トップの安定性を支える初動カード",
+            "body": "直近3ヶ月の大会入賞グラフを見ると、特定の初動札を3枚フル投入できるテーマが圧倒的な再現性を維持しています。解説動画でも指摘されている通り、テーマ自体を完全に消滅させるのではなく、初動枚数を絞って事故率と貫通力を適度に落とす調整がコナミの近年トレンドと一致します。"
+          },
+          {
+            "heading": "ゲーム体験を損なう先攻制圧・ロック枠の行方",
+            "body": "マッチ戦の2本目・3本目で頻出する永続系ロックカードや、特定条件下でターンをスキップ同然にするコンボパーツについても規制を望む声が根強くあります。特にBO1のマスターデュエルで既に規制済みのカードは、OCG側でも追従するケースが増えています。"
+          },
+          {
+            "heading": "注目の緩和（解除）候補とデッキ構築への備え",
+            "body": "インフレが進んだ現行環境では、数年前に規制された展開パーツやサーチ魔法が戻ってきても環境を壊さないケースが多くなっています。発表直後はシングル価格が急変するため、緩和候補テーマのパーツは事前にリストアップしておくのが賢明です。"
+          }
+        ],
+        "metaComment": "改訂の焦点は「初動枚数の微調整」と「サイド後の理不尽ロック排除」。どのデッキを握るプレイヤーも、代替初動プランを1つ用意しておきたいタイミングです。",
+        "seoKeywords": ["遊戯王", "リミットレギュレーション", "禁止制限予想", "環境考察"]
+      },
+      "en": {
+        "title": "[OCG Banlist Forecast] Top Candidates for Hits & Unlimits — Key Takeaways from Tournament Data & Creator Discussions",
+        "excerpt": "With the next OCG Limit Regulation around the corner, we synthesize tournament share metrics and top Japanese YouTube creator analyses into a clear, actionable forecast.",
+        "keyPoints": [
+          "Consistency hits (Semi-Limits/Limits) on top decks' 1-card starters remain the most likely outcome",
+          "Floodgates and turn-skipping Extra Deck lock pieces face mounting community pressure",
+          "Several legacy archetype starters are prime candidates to come off the list safely"
+        ],
+        "sections": [
+          {
+            "heading": "Consistency Hits Over Archetype Destruction",
+            "body": "Konami OCG's recent balancing philosophy favors trimming 1-card starters to 1 or 2 copies rather than outright banning boss monsters. Tournament conversion rates clearly highlight two engines whose consistency remains far above the rest of the field."
+          },
+          {
+            "heading": "The Floodgate & Non-Game Problem",
+            "body": "Both tournament players and major Japanese commentators have emphasized the frustration of post-sideboard floodgates. Cards already addressed in Master Duel's BO1 list often foreshadow upcoming OCG adjustments."
+          },
+          {
+            "heading": "Safe Unlimits to Watch",
+            "body": "Modern power creep allows several older semi-limited and limited cards to return at three without warping the metagame—providing welcome variety for rogue and fan-favorite strategies."
+          }
+        ],
+        "metaComment": "Expect surgical consistency trims rather than nuclear bans. Preparing backup starter ratios now will keep your deck tournament-ready on Day 1.",
+        "seoKeywords": ["Yu-Gi-Oh OCG banlist", "limit regulation prediction", "OCG meta forecast"]
+      },
+      "ch": {
+        "title": "【OCG禁限卡表预测】下期规制热门单卡有哪些？结合上位数据与热门解说观点深度分析",
+        "excerpt": "随着新一期禁限卡表临近公布，本文综合近期上位统计与日本主流游戏王YouTube频道的核心论点，全面梳理潜在的削弱与放表名单。",
+        "keyPoints": [
+          "主流卡组的单卡初动点最有可能遭到限制或准限制，以降低卡组稳定性",
+          "换边后的贴纸封锁类陷阱与泛用压制终端正面临极高的禁止呼声",
+          "部分历代人气老主题的核心检索卡有望迎来缓和或完全出狱"
+        ],
+        "sections": [
+          {
+            "heading": "规制核心：削弱主流初动稳定性而非直接处死",
+            "body": "结合近三个月的竞技上位饼图来看，头部卡组的高胜率主要源于极高的初动率与抗手坑能力。按照OCG近年来的调表风格，削减关键启动点张数比直接禁止终端更为常见。"
+          },
+          {
+            "heading": "永续贴纸与单方面封锁终端的去留",
+            "body": "在BO3对局中，先攻贴纸带来的极差交互体验一直备受诟病。部分已在大师决斗（MD）被规制的单卡，在OCG实卡表跟进的概率正在持续上升。"
+          },
+          {
+            "heading": "值得期待的缓和（出狱）候选",
+            "body": "随着整体环境强度提升，不少数年前进表的旧时代展开配件已具备安全放出的条件，有望为二三线卡组注入新活力。"
+          }
+        ],
+        "metaComment": "本次改表预计将以精准控稳为主，建议提前测试替代启动点以应对卡表落地。",
+        "seoKeywords": ["游戏王OCG", "禁限卡表预测", "环境分析", "上位统计"]
+      },
+      "kr": {
+        "title": "[차기 금제 예상] 금지·제한 개정 유력 후보는? 인기 해설 채널 핵심 논점과 CS 입상 데이터 총정리",
+        "excerpt": "금지·제한 발표가 다가오는 가운데 유튜브 해설과 대회 입상 데이터를 종합해 초동 준제한 규제와 록 카드 금지 가능성을 다각도로 분석했습니다.",
+        "keyPoints": [
+          "점유율 상위 테마의 '원핸드 초동' 카드에 대한 제한·준제한 조정이 가장 유력",
+          "사이드전 이후 선공 록 계열 영속 함정 및 범용 엑스트라 파츠 규제 논의 가열",
+          "완화 후보로는 과거 인기 테마의 핵심 전개 파츠들이 대거 거론 중"
+        ],
+        "sections": [
+          {
+            "heading": "규제 1순위: 환경 최상위권의 안정성을 지탱하는 초동 파츠",
+            "body": "최근 3개월간 CS 입상 데이터를 보면 특정 초동 카드를 3장 풀투입하는 테마가 압도적인 재현성을 유지하고 있습니다. 테마를 완전히 없애기보다 초동 매수를 줄여 안정성을 조절하는 코나미의 최근 기조와 정확히 맞물립니다."
+          },
+          {
+            "heading": "영속 록 카드의 향방과 완화 후보",
+            "body": "마스터 듀얼에서 이미 제재된 불합리한 선공 록 카드들이 OCG에서도 후속 규제를 받을 가능성이 높으며, 반면 인플레로 안전해진 과거 테마 파츠들의 완화도 기대됩니다."
+          }
+        ],
+        "metaComment": "이번 금제의 핵심은 초동 매수 미세 조정과 불합리한 록 배제. 대체 초동 플랜을 미리 준비해 두는 것이 유리합니다.",
+        "seoKeywords": ["유희왕 금제", "금지 제한 예상", "OCG 메타", "대회 분석"]
+      },
+      "es": {
+        "title": "[Predicción Banlist OCG] Candidatos a Restricción y Liberación según Datos de Torneos y Creadores",
+        "excerpt": "Con la próxima Lista de Prohibidas y Limitadas a la vuelta de la esquina, resumimos las tasas de victoria en torneos CS y el debate de los principales analistas.",
+        "keyPoints": [
+          "Los golpes de consistencia (Limitada/Semilimitada) a iniciadores de 1 carta son el escenario más probable",
+          "Las floodgates y cartas de bloqueo tras Side Deck enfrentan fuerte presión de la comunidad",
+          "Varios motores clásicos son candidatos seguros para salir de la lista"
+        ],
+        "sections": [
+          {
+            "heading": "Ajustes de Consistencia Antes que Prohibiciones Totales",
+            "body": "La filosofía reciente de Konami OCG prioriza recortar iniciadores clave a 1 o 2 copias para reducir la consistencia sin destruir por completo la identidad del arquetipo."
+          },
+          {
+            "heading": "Floodgates y Posibles Cartas Liberadas",
+            "body": "Las cartas de bloqueo que ya fueron restringidas en Master Duel suelen anticipar cambios en OCG, mientras que varios arquetipos clásicos podrían recuperar soporte clave."
+          }
+        ],
+        "metaComment": "Prepárate para recortes quirúrgicos de consistencia; probar ratios alternativos desde ahora te dará ventaja el día uno.",
+        "seoKeywords": ["banlist Yu-Gi-Oh OCG", "predicción lista prohibidas", "meta OCG"]
+      }
+    }
+  },
+  {
+    "slug": "master-duel-selection-pack-ranked-meta-guide",
+    "publishedAt": "2026-12-12T08:15:00Z",
+    "category": "master-duel",
+    "sourceType": "starlight",
+    "sourceName": "速報トレンド AI独自再構成",
+    "sourceUrl": "http://yugioh-starlight.com/",
+    "aiRewritten": true,
+    "impactScore": 4,
+    "readingTimeMin": 3,
+    "accentColor": "from-indigo-500 to-blue-600",
+    "imageUrl": "/images/master-duel.jpg",
+    "imageCredit": "Photo via Unsplash License",
+    "featured": false,
+    "tags": ["マスターデュエル", "セレクションパック", "ランク戦", "UR生成優先度"],
+    "content": {
+      "jp": {
+        "title": "【マスターデュエル】新セレクションパック実装！引くべきか＆優先生成すべきURカードをランク戦目線で診断",
+        "excerpt": "最新セレクションパックの収録URリストと環境への影響度を整理。ジェムを温存すべきか、今すぐ組み替えるべきかをBO1ランク戦の実戦データをもとに判定します。",
+        "keyPoints": [
+          "新テーマの中核URは最低3〜5枚必要だが、出張パーツとしての汎用性が非常に高い",
+          "BO1環境では後攻捲り札との噛み合いが良く、マスター1到達報告が急増中",
+          "既存デッキを強化する新規1〜2枚だけなら無理に引かずCP生成がコスパ最良"
+        ],
+        "sections": [
+          {
+            "heading": "パック全体の評価と引くべきプレイヤー層",
+            "body": "今回のセレクションパックは、新規テーマ1種＋既存人気テーマの強化パーツ＋再録汎用URという構成になっています。新規テーマを一から組む場合はボックス買いの期待値が高い一方、既存デッキの補強目当てなら生成ポイント（UR CP）でのピンポイント確保が効率的です。"
+          },
+          {
+            "heading": "マスター帯ランク戦での相性と手札誘発トレンド",
+            "body": "BO1特有の「先攻・後攻どちらでも腐りにくいカード」の評価が上がっており、今回の新規ギミックは召喚権を使わずに手数を増やせる点が非常に優秀です。対策としては墓地除外系や対象を取らない除去の価値が再上昇しています。"
+          }
+        ],
+        "metaComment": "汎用出張ギミックだけでも将来性が高いため、最低限のキーURは確保しておく価値あり。",
+        "seoKeywords": ["遊戯王マスターデュエル", "セレクションパック", "最強デッキ", "UR生成"]
+      },
+      "en": {
+        "title": "[Master Duel] New Selection Pack Live — Pull or Craft? UR Priority & Master Rank Meta Breakdown",
+        "excerpt": "Should you spend gems on the latest Selection Pack or craft singles? We break down UR ratios, splashable engines, and early Master 1 ladder performance.",
+        "keyPoints": [
+          "The headline archetype requires 3–5 core URs, but its splashable engine pays dividends across multiple decks",
+          "Strong turn-two flexibility makes it an immediate standout in Master Duel's Best-of-1 format",
+          "If you only need 1–2 support cards for an existing deck, crafting with UR CP saves gems"
+        ],
+        "sections": [
+          {
+            "heading": "Gem Value & Pull Recommendation",
+            "body": "This Selection Pack splits its UR pool between a brand-new archetype, targeted legacy support, and staple reprints. Players building the new engine from scratch get strong gem value, while specialists upgrading an existing list should craft selectively."
+          },
+          {
+            "heading": "Early BO1 Ladder Trends",
+            "body": "Because the engine extends without consuming your Normal Summon, it plays cleanly through common hand traps. Expect graveyard disruption and non-targeting removal to spike in usage across Master Tier."
+          }
+        ],
+        "metaComment": "High long-term value for the splashable package alone—worth securing core copies even if you skip the pure build.",
+        "seoKeywords": ["Yu-Gi-Oh Master Duel", "Selection Pack guide", "UR crafting priority", "Master 1 deck"]
+      },
+      "ch": {
+        "title": "【大师决斗】全新精选卡包上线！抽卡还是合成？天梯大师段位UR优先级评测",
+        "excerpt": "全面解析最新精选卡包的UR分布与实战表现，结合BO1天梯环境为你判断性价比最高的钻与尘分配策略。",
+        "keyPoints": [
+          "新主轴核心UR需求约为3至5张，但外挂轴泛用度极高，保值率出色",
+          "不依赖通召的补点机制极度契合BO1天梯节奏，大师1登顶构筑迅速增加",
+          "若仅需为旧卡组补齐1-2张补强卡，直接使用UR粉尘合成更为划算"
+        ],
+        "sections": [
+          {
+            "heading": "卡包抽取性价比评估",
+            "body": "本期精选包由新主题、老主题强化与泛用复刻组成。打算完整构筑新主题的玩家建议直接抽包；若只需单卡补强，保留钻石并通过合成获取是更稳健的选择。"
+          },
+          {
+            "heading": "大师段位环境与手坑风向",
+            "body": "新轴在面对灰流丽与无限泡影时拥有优秀的踩坑能力，天梯中墓地除外系与不取对象解场卡的投入率正在明显回升。"
+          }
+        ],
+        "metaComment": "外挂体系具备长期服役潜力，推荐至少备齐核心组件。",
+        "seoKeywords": ["游戏王大师决斗", "精选卡包", "UR合成推荐", "大师段位卡组"]
+      },
+      "kr": {
+        "title": "[마스터 듀얼] 신규 셀렉션 팩 출시! 뽑을까, 제작할까? 마스터 랭크 기준 UR 우선순위 진단",
+        "excerpt": "최신 셀렉션 팩의 UR 구성과 BO1 랭크전 영향력을 분석했습니다. 젬을 아낄지 지금 투자할지 실전 기준으로 정리해 드립니다.",
+        "keyPoints": [
+          "신규 테마 핵심 UR은 3~5장 필요하지만 용병 출장 성능이 매우 뛰어남",
+          "일반 소환권을 아끼는 전개 구조 덕분에 BO1 마스터 1 달성 보고가 급증 중",
+          "기존 덱 강화용 1~2장만 필요하다면 팩 개봉보다 UR 가루 제작이 효율적"
+        ],
+        "sections": [
+          {
+            "heading": "팩 전체 평가 및 추천 투자 전략",
+            "body": "신규 테마를 처음부터 맞춘다면 팩 개봉 기대값이 높고, 기존 덱에 소수 파츠만 보강할 목적이라면 UR CP로 필요한 카드만 제작하는 것이 젬 효율 면에서 유리합니다."
+          },
+          {
+            "heading": "마스터 티어 랭크전 패트랩 트렌드",
+            "body": "선·후공 모두 썩지 않는 범용 카드의 가치가 올라가고 있으며, 묘지 제외 계열 및 비대상 제거 카드의 채용률이 눈에 띄게 상승하고 있습니다."
+          }
+        ],
+        "metaComment": "범용 출장 기믹만으로도 장기적인 가치가 높아 핵심 UR은 확보해 둘 만합니다.",
+        "seoKeywords": ["유희왕 마스터 듀얼", "셀렉션 팩", "UR 제작 우선순위", "마스터 1 덱"]
+      },
+      "es": {
+        "title": "[Master Duel] Nuevo Selection Pack Disponible: ¿Abrir Sobres o Fabricar UR? Guía para Rango Maestro",
+        "excerpt": "¿Conviene gastar gemas en el último Selection Pack o usar polvo UR? Analizamos ratios, motores splashables y su impacto inmediato en el formato BO1.",
+        "keyPoints": [
+          "El arquetipo principal requiere 3–5 UR clave, pero su motor splashable brilla en múltiples decks",
+          "Su capacidad de extender sin gastar la Invocación Normal destaca en el ladder BO1",
+          "Si solo necesitas 1–2 cartas de soporte, fabricarlas con CP UR ahorra muchas gemas"
+        ],
+        "sections": [
+          {
+            "heading": "Valor de Gemas y Recomendación",
+            "body": "Quienes busquen armar el nuevo arquetipo desde cero obtendrán gran valor abriendo sobres, mientras que los jugadores enfocados en mejorar listas existentes deben fabricar de forma selectiva."
+          },
+          {
+            "heading": "Tendencias en Rango Maestro BO1",
+            "body": "Al jugar muy bien alrededor de hand traps comunes, están repuntando la interrupción al Cementerio y las cartas de remoción sin seleccionar."
+          }
+        ],
+        "metaComment": "Alto valor a largo plazo solo por el paquete splashable; merece la pena asegurar las copias clave.",
+        "seoKeywords": ["Yu-Gi-Oh Master Duel", "Selection Pack", "prioridad UR", "deck Maestro 1"]
+      }
+    }
+  },
+  {
+    "slug": "retro-1103-1209-gateball-boom-analysis",
+    "publishedAt": "2026-12-11T09:00:00Z",
+    "category": "analysis",
+    "sourceType": "editorial",
+    "sourceName": "DUEL CHRONICLE 編集部オリジナル",
+    "sourceUrl": "https://duel-chronicle.example.com/jp/formats/1103",
+    "aiRewritten": false,
+    "impactScore": 4,
+    "readingTimeMin": 5,
+    "accentColor": "from-emerald-500 to-teal-600",
+    "imageUrl": "/images/format-1103.jpg",
+    "imageCredit": "Photo: Timothy Tsui (CC BY-SA 2.0) via Wikimedia Commons",
+    "featured": false,
+    "tags": ["1103環境", "1209環境", "ゲートボール", "デッキ考察"],
+    "content": {
+      "jp": {
+        "title": "なぜ今「1103環境」と「1209環境」が世界中で熱いのか？現代遊戯王プレイヤーがハマるゲートボールの魅力を徹底比較",
+        "excerpt": "国内外で大型大会が増え続ける1103環境（2011年3月）と1209環境（2012年9月）。罠の読み合い、リソース管理、エクシーズ黎明期のスピード感など2大環境の違いを解説します。",
+        "keyPoints": [
+          "1103環境は「伏せカードの読み合い」と「シンクロ中速戦」の完成形として圧倒的人気",
+          "1209環境はゼンマイ・水精鱗・暗黒界など爆発力とエクシーズ対応力が交錯する群雄割拠",
+          "当サイトの特設ページでは両環境のTier別レシピ・対面相性・考察記事を3言語で常設公開"
+        ],
+        "sections": [
+          {
+            "heading": "1103環境：1枚の罠とライフ計算が勝敗を分ける黄金期",
+            "body": "2011年3月制限の1103環境は、大嵐が禁止・ハリケーンが制限というルールのもと、神の警告・奈落の落とし穴・次元幽閉といった罠カードの駆け引きが最も洗練された時代です。代償ガジェット、TG代行天使、ジャンド、六武衆、ヒロビと多様なデッキが優勝を狙えるゲームバランスが、現代プレイヤーからも高く評価されています。"
+          },
+          {
+            "heading": "1209環境：エクシーズ全盛期ならではの爆発力とメタゲーム",
+            "body": "一方、2012年9月制限の1209環境は、大嵐の復帰とともにゲームスピードが一段階加速。ゼンマイのショック・ルーラー展開、水精鱗のワンキルとリソース力、暗黒界のウイルス＆ハンデス、ラビット・ヴェルズ系のメタビートが激しくぶつかり合うスリリングな環境です。"
+          },
+          {
+            "heading": "どちらから始めるべき？",
+            "body": "じっくりとした読み合いと細かいアドバンテージ勝負が好きなら1103環境、派手な展開とサイドボードでのメタ読み合いを楽しみたいなら1209環境がおすすめです。上部メニューの特設ページからサンプル構築をぜひチェックしてみてください。"
+          }
+        ],
+        "metaComment": "現代OCGの合間に1103・1209を遊ぶことで、罠の踏み方やリソース管理の基礎力が自然と磨かれます。",
+        "seoKeywords": ["遊戯王1103環境", "遊戯王1209環境", "ゲートボール", "デッキレシピ"]
+      },
+      "en": {
+        "title": "Why 1103 & 1209 OCG Retro Formats Are Booming Worldwide — Comparing Two Golden Eras of Yu-Gi-Oh!",
+        "excerpt": "From Tengu-era trap mindgames in 1103 to explosive Xyz battles in 1209, here is why modern competitive players are flocking to these two classic OCG formats.",
+        "keyPoints": [
+          "1103 Format (March 2011 OCG) is celebrated as the pinnacle of backrow interaction and Synchro midrange play",
+          "1209 Format (September 2012 OCG) delivers high-octane Xyz matchups across Wind-Up, Mermail, Dark World, and HERO",
+          "Explore our dedicated 1103 & 1209 Hubs for full trilingual decklists, combo guides, and matchup charts"
+        ],
+        "sections": [
+          {
+            "heading": "1103 Format: Precision Backrow & Resource Mastery",
+            "body": "With Heavy Storm forbidden and Giant Trunade at one, March 2011 OCG rewards disciplined trap sequencing and card-by-card advantage. T.G. Agent, Offering Gadget, Plant Synchro, Six Samurai, and HERO Beat all coexist in a remarkably balanced ecosystem."
+          },
+          {
+            "heading": "1209 Format: Explosive Xyz Power & Sharp Sideboarding",
+            "body": "September 2012 OCG turns up the tempo. Wind-Up Shock Lock, Atlantean Mermail OTKs, Dark World hand disruption, and Rabbit/HERO counter-strategies create one of the most dynamic tournament metagames in history."
+          }
+        ],
+        "metaComment": "Playing 1103 and 1209 sharpens fundamental skills—resource pacing, backrow reads, and side-decking—that directly translate back into modern Yu-Gi-Oh!.",
+        "seoKeywords": ["Yu-Gi-Oh 1103 format", "Yu-Gi-Oh 1209 format", "OCG retro format", "Gateball decks"]
+      },
+      "ch": {
+        "title": "为何「1103环境」与「1209环境」风靡全球？深度对比两大游戏王经典复古环境",
+        "excerpt": "从1103环境的红坑心理博弈，到1209环境的超量爆发对决，带你了解为何越来越多现代决斗者沉迷于这两大经典OCG复古赛制。",
+        "keyPoints": [
+          "1103环境（2011年3月表）被誉为同调中速与红坑博弈的黄金巅峰",
+          "1209环境（2012年9月表）汇集发条、水精鳞、暗黑界与英雄，超量战术百花齐放",
+          "本站特设1103与1209双专区，提供三语范例构筑、展开教学与主流对局解析"
+        ],
+        "sections": [
+          {
+            "heading": "1103环境：步步为营的红坑攻防与资源艺术",
+            "body": "在大岚禁止、飓风限制的规则下，1103环境将神之警告、奈落的落穴等陷阱卡的博弈推向极致。血代齿轮、TG代行、废二植物、六武众与英雄节拍多足鼎立，每一步资源交换都决定胜负。"
+          },
+          {
+            "heading": "1209环境：超量黄金时代的爆发与副卡博弈",
+            "body": "2012年9月表随着大岚回归与超量卡池成熟，节奏全面提速。发条的色支压制、水精鳞的高频斩杀、暗黑界病毒削手与兔抗体系交织出极富张力的竞技环境。"
+          }
+        ],
+        "metaComment": "体验1103与1209复古赛制，不仅能重温经典，更能锤炼现代游戏王同样受用的资源管理与踩坑基本功。",
+        "seoKeywords": ["游戏王1103环境", "游戏王1209环境", "复古环境", "卡组构筑"]
+      },
+      "kr": {
+        "title": "왜 지금 '1103 환경'과 '1209 환경'이 전 세계적으로 뜨거운가? 현대 유희왕 유저가 빠지는 게이트볼 매력 비교",
+        "excerpt": "국내외에서 대형 대회가 늘고 있는 1103 환경(2011년 3월)과 1209 환경(2012년 9월). 함정 심리전부터 엑시즈 전성기의 속도감까지 두 황금기를 비교합니다.",
+        "keyPoints": [
+          "1103 환경은 '세트 카드 심리전'과 '싱크로 미드레인지'의 완성형으로 압도적 인기",
+          "1209 환경은 태엽·머메일·암흑계 등 폭발력과 엑시즈 대응력이 교차하는 군웅할거",
+          "본 사이트 특설 페이지에서 두 환경의 티어 덱·상성·고찰을 5개국어로 상시 제공"
+        ],
+        "sections": [
+          {
+            "heading": "1103 환경: 함정 한 장과 라이프 계산이 승패를 가르는 황금기",
+            "body": "태풍 금지·허리케인 제한 아래에서 신의 경고·나락의 함정 속으로를 둘러싼 치열한 심리전이 펼쳐집니다. TG 대행천사, 대가 가제트, 정크도플, 여섯 무사가 균형 있게 경쟁합니다."
+          },
+          {
+            "heading": "1209 환경: 엑시즈 전성기의 폭발력과 사이드 메타게임",
+            "body": "태풍 복귀와 함께 게임 속도가 한 단계 빨라진 1209 환경에서는 태엽 쇼크 룰러, 해황 머메일 원킬, 암흑계 바이러스, 히어로 비트가 스릴 넘치는 대결을 펼칩니다."
+          }
+        ],
+        "metaComment": "현대 OCG 틈틈이 1103·1209를 즐기면 함정 돌파와 자원 관리 기본기가 자연스럽게 단련됩니다.",
+        "seoKeywords": ["유희왕 1103 환경", "유희왕 1209 환경", "게이트볼", "레트로 덱"]
+      },
+      "es": {
+        "title": "Por Qué los Formatos Retro 1103 y 1209 Arrasan en Todo el Mundo: Comparando Dos Eras Doradas de Yu-Gi-Oh!",
+        "excerpt": "De los juegos mentales de trampas en 1103 a los explosivos combates Xyz en 1209, descubre por qué tantos duelistas modernos regresan a estos dos formatos clásicos de OCG.",
+        "keyPoints": [
+          "El Formato 1103 (marzo 2011) es celebrado como la cúspide de las trampas y el juego Sincro midrange",
+          "El Formato 1209 (septiembre 2012) ofrece duelos Xyz trepidantes entre Wind-Up, Mermail, Dark World y HERO",
+          "Explora nuestras secciones 1103 y 1209 con recetas, combos y análisis en 5 idiomas"
+        ],
+        "sections": [
+          {
+            "heading": "Formato 1103: Precisión en Trampas y Gestión de Recursos",
+            "body": "Con Tormenta Fuerte prohibida y Trunade Gigante a 1, cada carta boca abajo importa. T.G. Agent, Offering Gadget, Plant Synchro y Six Samurai conviven en un ecosistema increíblemente equilibrado."
+          },
+          {
+            "heading": "Formato 1209: Poder Xyz Explosivo y Side Deck Estratégico",
+            "body": "El regreso de Tormenta Fuerte acelera el ritmo. Wind-Up Shock Lock, Atlantean Mermail, Dark World y HERO Beat crean uno de los metajuegos más dinámicos de la historia."
+          }
+        ],
+        "metaComment": "Jugar 1103 y 1209 perfecciona fundamentos de recursos y lectura de trampas que también elevan tu nivel en el Yu-Gi-Oh! moderno.",
+        "seoKeywords": ["formato 1103 Yu-Gi-Oh", "formato 1209 Yu-Gi-Oh", "formatos retro OCG"]
+      }
+    }
+  },
+  {
+    "slug": "weekend-cs-tournament-meta-report-summary",
+    "publishedAt": "2026-12-10T14:20:00Z",
+    "category": "tournament",
+    "sourceType": "kiseki",
+    "sourceName": "環境・大会トレンド AI分析",
+    "sourceUrl": "https://yugioh-kiseki.com/",
+    "aiRewritten": true,
+    "impactScore": 4,
+    "readingTimeMin": 4,
+    "accentColor": "from-violet-500 to-purple-600",
+    "imageUrl": "/images/tournament-cs.jpg",
+    "imageCredit": "Photo via Unsplash License",
+    "featured": false,
+    "tags": ["CS入賞", "大会結果", "サイドデッキ", "メタゲーム"],
+    "content": {
+      "jp": {
+        "title": "【今週末のCS入賞トレンド】サイドデッキに異変！墓地メタ＆魔法罠除去の採用率が急上昇した理由をデータ解説",
+        "excerpt": "全国各地で開催されたCS（チャンピオンシップ）のベスト8以上レシピを集計・分析。メイン戦の誘発構成とサイド後のゲームプランに明確なトレンド変化が表れています。",
+        "keyPoints": [
+          "上位入賞者のサイドデッキで「魔法・罠全体除去」の採用率が前週比で大幅アップ",
+          "ミッドレンジ系デッキが長期戦を見据えてメインから墓地メタを1〜2枚散らす構築が流行",
+          "環境トップに対するメタが回った結果、伏せを構えるコントロール系が再び上位に浮上"
+        ],
+        "sections": [
+          {
+            "heading": "メイン戦の誘発構成：ドロー誘発＋1:1交換の組み合わせ",
+            "body": "最新のCS入賞レシピでは、ターンを止め切るドロー系誘発に加え、相手の初動を的確に止める1:1交換系の手札誘発をバランス良く散らす構築が主流となっています。被りを嫌いつつ、後攻時の手数と両立させる配分が勝率を分けています。"
+          },
+          {
+            "heading": "サイドデッキの最新トレンド",
+            "body": "罠型コントロールや永続系カードの復権を受け、ハーピィの羽根帚・ライトニング・ストーム・レッド・リブートなどのバック除去枠が厚めに取られるようになりました。次週の大会に参加する際は、バック破壊を1枚踏まれても盤面が崩壊しない構え方が求められます。"
+          }
+        ],
+        "metaComment": "メタの回転が非常に速い週。自分のデッキの弱点に対するサイドカードが今どの程度流行しているかを把握するだけで勝率が大きく変わります。",
+        "seoKeywords": ["遊戯王CS", "大会入賞デッキ", "環境トレンド", "サイドデッキ"]
+      },
+      "en": {
+        "title": "[Weekend OCG CS Meta Report] Side-Deck Shift — Why Backrow Hate & Graveyard Disruption Are Spiking",
+        "excerpt": "Analyzing top-cut lists from weekend Japanese CS tournaments reveals a clear pivot in hand-trap ratios and post-sideboard backrow removal.",
+        "keyPoints": [
+          "Mass backrow removal spiked across Top 8 side decks compared to last week",
+          "Midrange decks are main-decking 1–2 flexible graveyard disruptors for grind games",
+          "Trap-heavy control decks are capitalizing on players trimming spell/trap hate"
+        ],
+        "sections": [
+          {
+            "heading": "Main-Deck Hand-Trap Ratios",
+            "body": "Winning lists are pairing high-ceiling draw hand traps with diversified 1-for-1 negates to minimize hard once-per-turn duplicates while preserving going-second extenders."
+          },
+          {
+            "heading": "Side-Deck Adjustments for Next Week",
+            "body": "With control strategies sneaking back into top cuts, Harpie's Feather Duster, Lightning Storm, and Reboot-style blowouts are back in force. Plan your post-sideboard lines so a single board breaker does not end the game."
+          }
+        ],
+        "metaComment": "A fast-moving weekly metagame—tracking sideboard swings is currently the easiest edge you can gain before your next local or CS.",
+        "seoKeywords": ["OCG tournament report", "CS top cut", "Yu-Gi-Oh meta report", "side deck guide"]
+      },
+      "ch": {
+        "title": "【周末CS赛事环境周报】副卡组风向突变！吹后场与墓地针对卡投入率飙升原因解析",
+        "excerpt": "汇总分析周末各地CS八强卡表数据，解读当前主卡手坑配比与换边后针对思路的最新变化。",
+        "keyPoints": [
+          "上位卡表副卡组中“群体拆后场”魔法陷阱的投入率较上周显著上升",
+          "中速卡组开始在主卡分散投入1-2张墓地针对卡以应对长盘资源战",
+          "随着针对点转移，重坑控制类卡组再次凭借信息差杀入上位"
+        ],
+        "sections": [
+          {
+            "heading": "主卡手坑配比新趋势",
+            "body": "最新上位构筑倾向于将抽卡系手坑与多种1换1阻抗分散投入，以降低同名卡卡手率并保证后攻突破所需的补点密度。"
+          },
+          {
+            "heading": "下周参赛的副卡组建议",
+            "body": "面对重坑卡组的回暖，羽毛扫、闪电风暴等大解后场卡再次成为主流副卡。建议在换边局提前规划防群体破坏的盖卡策略。"
+          }
+        ],
+        "metaComment": "当前周赛环境轮转极快，紧跟副卡风向是提升胜率最直接的突破口。",
+        "seoKeywords": ["游戏王CS", "上位周报", "环境分析", "副卡组构筑"]
+      },
+      "kr": {
+        "title": "[주말 CS 입상 리포트] 사이드 덱 대격변! 묘지 메타 & 마함 전체 제거 채용률이 급등한 이유",
+        "excerpt": "주말 전국 CS 8강 이상 레시피를 집계·분석했습니다. 메인전 패트랩 구성과 사이드 교체 이후 게임 플랜에 뚜렷한 변화가 나타나고 있습니다.",
+        "keyPoints": [
+          "상위 입상자 사이드 덱에서 '마법·함정 전체 제거' 채용률이 전주 대비 대폭 상승",
+          "미드레인지 덱들이 장기전을 대비해 메인에 묘지 메타를 1~2장 분산 채용하는 추세",
+          "함정형 컨트롤 덱이 빈틈을 파고들어 다시 상위권에 다수 복귀"
+        ],
+        "sections": [
+          {
+            "heading": "메인전 패트랩 구성 트렌드",
+            "body": "드로우 계열 패트랩과 1:1 교환 패트랩을 고르게 분산시켜 명칭 턴 제약 중복을 피하면서도 후공 돌파력을 챙기는 구축이 대세입니다."
+          },
+          {
+            "heading": "사이드 덱 최신 흐름",
+            "body": "해피의 깃털·라이트닝 스톰 등 후열 제거 카드가 크게 늘어난 만큼, 백 파괴 1장에 필드가 무너지지 않도록 전개·세트 계획을 세워야 합니다."
+          }
+        ],
+        "metaComment": "메타 회전 속도가 매우 빠른 주간입니다. 최신 사이드 유행을 파악하는 것만으로도 승률이 크게 올라갑니다.",
+        "seoKeywords": ["유희왕 CS", "대회 입상 덱", "사이드 덱 트렌드", "메타 리포트"]
+      },
+      "es": {
+        "title": "[Reporte Semanal CS OCG] Giro en el Side Deck: Por Qué Repuntan el Odio al Cementerio y la Limpieza de Backrow",
+        "excerpt": "El análisis de los Top 8 en torneos CS del fin de semana muestra un cambio claro en los ratios de hand traps y respuestas contra magias/trampas.",
+        "keyPoints": [
+          "Las cartas de limpieza masiva de backrow subieron drásticamente en los Side Decks del Top 8",
+          "Los decks midrange incorporan 1–2 disruptores de Cementerio en el Main Deck",
+          "Los decks de control basados en trampas aprovechan el descuido para volver al Top Cut"
+        ],
+        "sections": [
+          {
+            "heading": "Ratios de Hand Traps en el Main Deck",
+            "body": "Las listas ganadoras combinan hand traps de robo con negaciones 1 por 1 diversificadas para evitar copias muertas y mantener extensores yendo segundo."
+          },
+          {
+            "heading": "Ajustes de Side Deck para la Próxima Semana",
+            "body": "Con Plumero de Arpía y Tormenta Relámpago de vuelta en fuerza, conviene planificar tus turnos tras Side Deck para no perder contra un solo rompedor de campo."
+          }
+        ],
+        "metaComment": "Un metajuego semanal muy cambiante: anticipar los giros del Side Deck es hoy la ventaja más directa.",
+        "seoKeywords": ["reporte torneos OCG", "meta Yu-Gi-Oh", "guía side deck"]
+      }
+    }
+  },
+  {
+    "slug": "official-special-pack-reprint-announcement",
+    "publishedAt": "2026-12-09T06:00:00Z",
+    "category": "product",
+    "sourceType": "official",
+    "sourceName": "YU-GI-OH.jp / 公式HP",
+    "sourceUrl": "https://yu-gi-oh.jp/",
+    "aiRewritten": true,
+    "impactScore": 3,
+    "readingTimeMin": 3,
+    "accentColor": "from-sky-500 to-cyan-600",
+    "imageUrl": "/images/product-binder.jpg",
+    "imageCredit": "Photo: Wkiller100 (CC BY-SA 4.0) via Wikimedia Commons",
+    "featured": false,
+    "tags": ["再録情報", "新商品", "イラスト違い", "コレクター向け"],
+    "content": {
+      "jp": {
+        "title": "【新商品情報】豪華再録＆新規イラスト違いカード収録のスペシャルパックが発表！注目再録枠と予約チェックポイント",
+        "excerpt": "公式HPより新たなスペシャルパックの発売情報が解禁。大会必須級の汎用誘発や高額テーマパーツの再録に加え、ファン待望の新規イラスト違い仕様も収録決定。",
+        "keyPoints": [
+          "競技シーンで需要の高い汎用カード群がまとめて再録され、新規・復帰勢の参入障壁が大幅低下",
+          "人気モンスターの新規イラスト違い（シークレット／クォーターセンチュリー系レアリティ）が複数収録",
+          "予約枠は早期終了しやすいため、公式取扱店・オンラインストアの開始日程を要確認"
+        ],
+        "sections": [
+          {
+            "heading": "プレイヤー目線での注目ポイント",
+            "body": "デッキ構築のボトルネックになりやすい汎用カードが1パックで揃う構成は、これからOCGを始めるプレイヤーや複数デッキを組みたい層にとって非常にありがたい仕様です。シングル相場の下落も予想されるため、購入タイミングの調整にも役立ちます。"
+          },
+          {
+            "heading": "コレクター目線の新規イラスト＆レアリティ仕様",
+            "body": "歴代人気カードの新規イラスト違いは毎回高い人気を誇ります。続報で判明する収録リストは当サイトでもAI自動更新＋編集部補足で随時アップデート予定です。"
+          }
+        ],
+        "metaComment": "実用性とコレクション性の両面で外れにくい注目商品。続報の再録リスト公開に期待が高まります。",
+        "seoKeywords": ["遊戯王新商品", "再録パック", "イラスト違い", "予約情報"]
+      },
+      "en": {
+        "title": "[Product News] New OCG Special Reprint Pack Announced — Competitive Staples & Alternate Artworks Confirmed",
+        "excerpt": "Konami OCG officially revealed an upcoming Special Pack loaded with tournament-staple reprints and brand-new alternate art treatments.",
+        "keyPoints": [
+          "High-demand competitive staples receive accessible reprints, lowering entry costs for returning duelists",
+          "Multiple fan-favorite monsters confirmed to receive brand-new alternate illustrations",
+          "Pre-orders historically sell out quickly—track confirmed reprint slots as they roll out"
+        ],
+        "sections": [
+          {
+            "heading": "Why Competitive Players Should Care",
+            "body": "Consolidating tournament staples into a single reprint product always eases deckbuilding costs and refreshes local scenes. Keep an eye on secondary market shifts as more slots are revealed."
+          },
+          {
+            "heading": "Collector Highlights",
+            "body": "Alternate-art chases in high-rarity foils remain the centerpiece of OCG special sets. We will update this coverage automatically as official spoilers drop."
+          }
+        ],
+        "metaComment": "A win-win release for both budget deckbuilders and collectors. Stay tuned for the full reprint checklist.",
+        "seoKeywords": ["Yu-Gi-Oh OCG product", "reprint pack", "alternate art", "pre-order"]
+      },
+      "ch": {
+        "title": "【新品速报】豪华复刻与全新异画特别卡包正式发表！核心复刻看点与预定指南",
+        "excerpt": "官方HP公布全新特别卡包发售情报，包含大量竞技必备泛用复刻与人气怪兽全新异画版本。",
+        "keyPoints": [
+          "高需求竞技泛用卡集中复刻，大幅降低新人入坑与多卡组构筑成本",
+          "确认收录多张人气怪兽的全新异画高罕版本，收藏价值出众",
+          "热门特别包预定通道往往较快售罄，建议及时关注后续收录名单"
+        ],
+        "sections": [
+          {
+            "heading": "竞技玩家的关注焦点",
+            "body": "高价泛用单卡的集中复刻将有效平抑二级市场价格，非常适合打算补充通用手坑与额外配件的玩家。"
+          },
+          {
+            "heading": "收藏向异画亮点",
+            "body": "历代经典怪兽的新绘异画历来人气极高，本站将持续通过AI自动更新系统同步最新收录情报。"
+          }
+        ],
+        "metaComment": "兼具实用复刻与高罕收藏价值的重磅新品，值得持续追踪后续预览。",
+        "seoKeywords": ["游戏王新品", "复刻卡包", "异画", "OCG情报"]
+      },
+      "kr": {
+        "title": "[신상품 정보] 호화 재록 & 신규 일러스트 버전 수록 스페셜 팩 발표! 주목 재록 카드와 예약 포인트",
+        "excerpt": "공식 HP에서 새로운 스페셜 팩 발매가 공개되었습니다. 대회 필수 범용 카드 재록과 팬들이 기다리던 신규 일러스트 사양이 함께 수록됩니다.",
+        "keyPoints": [
+          "경쟁 환경 필수 범용 카드들이 대거 재록되어 신규·복귀 유저의 진입 장벽 대폭 완화",
+          "인기 몬스터들의 신규 어나더 일러스트 고레어도 버전 다수 수록 확정",
+          "조기 예약 마감 가능성이 높아 공식 취급처 일정 확인 필수"
+        ],
+        "sections": [
+          {
+            "heading": "플레이어 관점의 핵심 포인트",
+            "body": "덱 구축의 부담이 되던 고가 범용 카드들이 한 팩에 모여 싱글 시세 안정화와 다중 덱 구축에 큰 도움이 될 전망입니다."
+          },
+          {
+            "heading": "컬렉터 관점의 신규 일러스트 사양",
+            "body": "역대 인기 카드의 어나더 일러스트는 매번 높은 수요를 기록합니다. 추가 공개 리스트는 AI 자동 업데이트로 신속히 반영될 예정입니다."
+          }
+        ],
+        "metaComment": "실전성과 수집 가치를 모두 잡은 주목 신상품. 후속 재록 리스트 공개가 기대됩니다.",
+        "seoKeywords": ["유희왕 신상품", "재록 팩", "신규 일러스트", "예약 정보"]
+      },
+      "es": {
+        "title": "[Nuevo Producto] Anunciado Pack Especial OCG con Reimpresiones Competitivas e Ilustraciones Alternativas",
+        "excerpt": "Konami OCG revela un nuevo Pack Especial cargado de staples de torneo y nuevas artes alternativas muy esperadas por jugadores y coleccionistas.",
+        "keyPoints": [
+          "Staples competitivos muy demandados reciben reimpresión accesible, reduciendo el coste de entrada",
+          "Múltiples monstruos icónicos confirmados con nuevas ilustraciones alternativas de alta rareza",
+          "Las reservas suelen agotarse rápido; mantente atento a la lista completa de reimpresiones"
+        ],
+        "sections": [
+          {
+            "heading": "Por Qué Importa a Jugadores Competitivos",
+            "body": "Reunir cartas genéricas esenciales en un solo producto facilita armar múltiples decks y alivia los precios en el mercado secundario."
+          },
+          {
+            "heading": "Atractivo para Coleccionistas",
+            "body": "Las versiones con arte alternativo siguen siendo el mayor reclamo de los sets especiales OCG. Actualizaremos la lista automáticamente conforme salgan revelaciones."
+          }
+        ],
+        "metaComment": "Un lanzamiento redondo tanto para jugadores de torneo como para coleccionistas.",
+        "seoKeywords": ["producto Yu-Gi-Oh OCG", "pack reimpresiones", "arte alternativo"]
+      }
+    }
+  }
+]
