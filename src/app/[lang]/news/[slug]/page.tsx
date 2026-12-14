@@ -23,7 +23,12 @@ import {
   SOURCE_LABELS,
   UI_STRINGS,
 } from "@/lib/i18n";
-import { buildArticleJsonLd, buildPageMetadata } from "@/lib/seo";
+import {
+  buildArticleJsonLd,
+  buildBreadcrumbJsonLd,
+  buildLocalizedUrl,
+  buildPageMetadata,
+} from "@/lib/seo";
 import { MonetizeBox } from "@/components/MonetizeBox";
 
 export function generateStaticParams() {
@@ -75,6 +80,11 @@ export default async function ArticleDetailPage({
   const localized = article.content[lang];
   const related = getRelatedArticles(slug, 3);
   const articleJsonLd = buildArticleJsonLd(article, lang);
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: t.nav.home, url: buildLocalizedUrl(lang, "/") },
+    { name: CATEGORY_LABELS[article.category][lang], url: buildLocalizedUrl(lang, "/") },
+    { name: localized.title, url: buildLocalizedUrl(lang, `/news/${slug}`) },
+  ]);
 
   return (
     <>
@@ -82,8 +92,28 @@ export default async function ArticleDetailPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
 
       <article className="mx-auto max-w-4xl px-4 py-10 sm:px-6">
+        {/* Semantic Breadcrumb */}
+        <nav
+          aria-label="Breadcrumb"
+          className="mb-3 flex flex-wrap items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400"
+        >
+          <Link href={`/${lang}`} className="hover:text-indigo-600 dark:hover:text-indigo-400">
+            {t.nav.home}
+          </Link>
+          <span>/</span>
+          <span>{CATEGORY_LABELS[article.category][lang]}</span>
+          <span>/</span>
+          <span className="truncate max-w-[260px] sm:max-w-md text-slate-700 dark:text-slate-300 font-semibold">
+            {localized.title}
+          </span>
+        </nav>
+
         {/* Back Link */}
         <Link
           href={`/${lang}`}

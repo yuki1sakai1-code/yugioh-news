@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DUEL CHRONICLE | 游戏王最新资讯 &amp; 1103/1209复古环境</title>
+    <link>https://yugioh-news.yuki1sakai1.workers.dev/ch/</link>
+    <description>游戏王OCG与大师决斗最新资讯及1103/1209实战上位卡组解析</description>
+    <language>zh-CN</language>
+    <atom:link href="https://yugioh-news.yuki1sakai1.workers.dev/rss-ch.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Mon, 14 Dec 2026 10:43:56 GMT</lastBuildDate>
+    <item>
+      <title>【OCG新卡速报】全新泛用同调与手坑补强公开！深度解析新卡包如何改写先后攻博弈</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/ch/news/ocg-new-core-booster-meta-shift-2026/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/ch/news/ocg-new-core-booster-meta-shift-2026/</guid>
+      <pubDate>Mon, 14 Dec 2026 02:30:00 GMT</pubDate>
+      <description>官方HP正式公开下一期核心卡包的核心泛用卡。新卡不仅兼顾低特召次数的妥协终端，更为后攻突破与资源续航提供了全新思路。</description>
+    </item>
+    <item>
+      <title>【OCG禁限卡表预测】下期规制热门单卡有哪些？结合上位数据与热门解说观点深度分析</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/ch/news/limit-regulation-prediction-analysis-2027-jan/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/ch/news/limit-regulation-prediction-analysis-2027-jan/</guid>
+      <pubDate>Sun, 13 Dec 2026 11:00:00 GMT</pubDate>
+      <description>随着新一期禁限卡表临近公布，本文综合近期上位统计与日本主流游戏王YouTube频道的核心论点，全面梳理潜在的削弱与放表名单。</description>
+    </item>
+    <item>
+      <title>【大师决斗】全新精选卡包上线！抽卡还是合成？天梯大师段位UR优先级评测</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/ch/news/master-duel-selection-pack-ranked-meta-guide/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/ch/news/master-duel-selection-pack-ranked-meta-guide/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:15:00 GMT</pubDate>
+      <description>全面解析最新精选卡包的UR分布与实战表现，结合BO1天梯环境为你判断性价比最高的钻与尘分配策略。</description>
+    </item>
+    <item>
+      <title>为何「1103环境」与「1209环境」风靡全球？深度对比两大游戏王经典复古环境</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/ch/news/retro-1103-1209-gateball-boom-analysis/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/ch/news/retro-1103-1209-gateball-boom-analysis/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 GMT</pubDate>
+      <description>从1103环境的红坑心理博弈，到1209环境的超量爆发对决，带你了解为何越来越多现代决斗者沉迷于这两大经典OCG复古赛制。</description>
+    </item>
+    <item>
+      <title>【周末CS赛事环境周报】副卡组风向突变！吹后场与墓地针对卡投入率飙升原因解析</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/ch/news/weekend-cs-tournament-meta-report-summary/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/ch/news/weekend-cs-tournament-meta-report-summary/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:20:00 GMT</pubDate>
+      <description>汇总分析周末各地CS八强卡表数据，解读当前主卡手坑配比与换边后针对思路的最新变化。</description>
+    </item>
+    <item>
+      <title>【新品速报】豪华复刻与全新异画特别卡包正式发表！核心复刻看点与预定指南</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/ch/news/official-special-pack-reprint-announcement/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/ch/news/official-special-pack-reprint-announcement/</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 GMT</pubDate>
+      <description>官方HP公布全新特别卡包发售情报，包含大量竞技必备泛用复刻与人气怪兽全新异画版本。</description>
+    </item>
+  </channel>
+</rss>

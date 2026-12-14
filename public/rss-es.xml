@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DUEL CHRONICLE | Noticias Yu-Gi-Oh! y Formatos 1103/1209</title>
+    <link>https://yugioh-news.yuki1sakai1.workers.dev/es/</link>
+    <description>Noticias de Yu-Gi-Oh! OCG, Master Duel y guías retro 1103 y 1209</description>
+    <language>es</language>
+    <atom:link href="https://yugioh-news.yuki1sakai1.workers.dev/rss-es.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Mon, 14 Dec 2026 10:43:56 GMT</lastBuildDate>
+    <item>
+      <title>[Revelación OCG] Nuevo Sincro Genérico y Soporte Hand-Trap: Cómo el Próximo Sobre Cambia el Juego yendo Segundo</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/es/news/ocg-new-core-booster-meta-shift-2026/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/es/news/ocg-new-core-booster-meta-shift-2026/</guid>
+      <pubDate>Mon, 14 Dec 2026 02:30:00 GMT</pubDate>
+      <description>El portal oficial YU-GI-OH.jp revela un Sincro de Nivel 8 flexible y un extensor reactivo desde la mano que equilibran el poder de los combos con la resiliencia yendo segundo.</description>
+    </item>
+    <item>
+      <title>[Predicción Banlist OCG] Candidatos a Restricción y Liberación según Datos de Torneos y Creadores</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/es/news/limit-regulation-prediction-analysis-2027-jan/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/es/news/limit-regulation-prediction-analysis-2027-jan/</guid>
+      <pubDate>Sun, 13 Dec 2026 11:00:00 GMT</pubDate>
+      <description>Con la próxima Lista de Prohibidas y Limitadas a la vuelta de la esquina, resumimos las tasas de victoria en torneos CS y el debate de los principales analistas.</description>
+    </item>
+    <item>
+      <title>[Master Duel] Nuevo Selection Pack Disponible: ¿Abrir Sobres o Fabricar UR? Guía para Rango Maestro</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/es/news/master-duel-selection-pack-ranked-meta-guide/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/es/news/master-duel-selection-pack-ranked-meta-guide/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:15:00 GMT</pubDate>
+      <description>¿Conviene gastar gemas en el último Selection Pack o usar polvo UR? Analizamos ratios, motores splashables y su impacto inmediato en el formato BO1.</description>
+    </item>
+    <item>
+      <title>Por Qué los Formatos Retro 1103 y 1209 Arrasan en Todo el Mundo: Comparando Dos Eras Doradas de Yu-Gi-Oh!</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/es/news/retro-1103-1209-gateball-boom-analysis/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/es/news/retro-1103-1209-gateball-boom-analysis/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 GMT</pubDate>
+      <description>De los juegos mentales de trampas en 1103 a los explosivos combates Xyz en 1209, descubre por qué tantos duelistas modernos regresan a estos dos formatos clásicos de OCG.</description>
+    </item>
+    <item>
+      <title>[Reporte Semanal CS OCG] Giro en el Side Deck: Por Qué Repuntan el Odio al Cementerio y la Limpieza de Backrow</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/es/news/weekend-cs-tournament-meta-report-summary/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/es/news/weekend-cs-tournament-meta-report-summary/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:20:00 GMT</pubDate>
+      <description>El análisis de los Top 8 en torneos CS del fin de semana muestra un cambio claro en los ratios de hand traps y respuestas contra magias/trampas.</description>
+    </item>
+    <item>
+      <title>[Nuevo Producto] Anunciado Pack Especial OCG con Reimpresiones Competitivas e Ilustraciones Alternativas</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/es/news/official-special-pack-reprint-announcement/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/es/news/official-special-pack-reprint-announcement/</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Konami OCG revela un nuevo Pack Especial cargado de staples de torneo y nuevas artes alternativas muy esperadas por jugadores y coleccionistas.</description>
+    </item>
+  </channel>
+</rss>

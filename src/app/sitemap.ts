@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllArticles } from "@/lib/content";
 import { LOCALES } from "@/lib/i18n";
-import { SITE_URL } from "@/lib/seo";
+import { buildLocalizedUrl } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -13,43 +13,43 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const locale of LOCALES) {
     entries.push(
       {
-        url: `${SITE_URL}/${locale}`,
+        url: buildLocalizedUrl(locale, "/"),
         lastModified: now,
         changeFrequency: "hourly",
         priority: 1.0,
       },
       {
-        url: `${SITE_URL}/${locale}/formats/1103`,
+        url: buildLocalizedUrl(locale, "/formats/1103"),
         lastModified: now,
         changeFrequency: "weekly",
-        priority: 0.9,
+        priority: 0.95,
       },
       {
-        url: `${SITE_URL}/${locale}/formats/1209`,
+        url: buildLocalizedUrl(locale, "/formats/1209"),
         lastModified: now,
         changeFrequency: "weekly",
-        priority: 0.9,
+        priority: 0.95,
       },
       {
-        url: `${SITE_URL}/${locale}/automation`,
+        url: buildLocalizedUrl(locale, "/automation"),
         lastModified: now,
         changeFrequency: "daily",
         priority: 0.6,
       },
       {
-        url: `${SITE_URL}/${locale}/about`,
+        url: buildLocalizedUrl(locale, "/about"),
         lastModified: now,
         changeFrequency: "monthly",
         priority: 0.5,
       },
       {
-        url: `${SITE_URL}/${locale}/privacy`,
+        url: buildLocalizedUrl(locale, "/privacy"),
         lastModified: now,
         changeFrequency: "monthly",
         priority: 0.4,
       },
       {
-        url: `${SITE_URL}/${locale}/contact`,
+        url: buildLocalizedUrl(locale, "/contact"),
         lastModified: now,
         changeFrequency: "monthly",
         priority: 0.4,
@@ -58,7 +58,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     for (const article of articles) {
       entries.push({
-        url: `${SITE_URL}/${locale}/news/${article.slug}`,
+        url: buildLocalizedUrl(locale, `/news/${article.slug}`),
         lastModified: new Date(article.updatedAt || article.publishedAt),
         changeFrequency: "daily",
         priority: 0.85,

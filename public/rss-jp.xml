@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DUEL CHRONICLE | 遊戯王最新情報＆1103/1209環境考察</title>
+    <link>https://yugioh-news.yuki1sakai1.workers.dev/jp/</link>
+    <description>遊戯王OCG・マスターデュエル最新情報と1103/1209実戦デッキ考察</description>
+    <language>ja</language>
+    <atom:link href="https://yugioh-news.yuki1sakai1.workers.dev/rss-jp.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Mon, 14 Dec 2026 10:43:56 GMT</lastBuildDate>
+    <item>
+      <title>【OCG最新弾】新規汎用シンクロ＆手札誘発サポートが判明！先攻制圧と後攻捲りのバランスが一変する注目テキストを徹底解説</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/jp/news/ocg-new-core-booster-meta-shift-2026/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/jp/news/ocg-new-core-booster-meta-shift-2026/</guid>
+      <pubDate>Mon, 14 Dec 2026 02:30:00 GMT</pubDate>
+      <description>公式HPにて次期コアブースターの目玉カード群が公開。従来の展開系デッキに新たな妨害貫通ルートをもたらす一方、後攻からのリソース回復手段も大幅に強化されています。</description>
+    </item>
+    <item>
+      <title>【次回リミットレギュレーション予想】禁止・制限改訂の本命カードは？人気解説チャンネルの注目論点と環境データから徹底分析</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/jp/news/limit-regulation-prediction-analysis-2027-jan/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/jp/news/limit-regulation-prediction-analysis-2027-jan/</guid>
+      <pubDate>Sun, 13 Dec 2026 11:00:00 GMT</pubDate>
+      <description>改訂発表が迫る中、YouTube解説動画やCS入賞データで話題の規制候補カードを整理。初動の安定性を削る準制限調整と、理不尽なロック系カードの禁止リスクを多角的に考察します。</description>
+    </item>
+    <item>
+      <title>【マスターデュエル】新セレクションパック実装！引くべきか＆優先生成すべきURカードをランク戦目線で診断</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/jp/news/master-duel-selection-pack-ranked-meta-guide/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/jp/news/master-duel-selection-pack-ranked-meta-guide/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:15:00 GMT</pubDate>
+      <description>最新セレクションパックの収録URリストと環境への影響度を整理。ジェムを温存すべきか、今すぐ組み替えるべきかをBO1ランク戦の実戦データをもとに判定します。</description>
+    </item>
+    <item>
+      <title>なぜ今「1103環境」と「1209環境」が世界中で熱いのか？現代遊戯王プレイヤーがハマるゲートボールの魅力を徹底比較</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/jp/news/retro-1103-1209-gateball-boom-analysis/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/jp/news/retro-1103-1209-gateball-boom-analysis/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 GMT</pubDate>
+      <description>国内外で大型大会が増え続ける1103環境（2011年3月）と1209環境（2012年9月）。罠の読み合い、リソース管理、エクシーズ黎明期のスピード感など2大環境の違いを解説します。</description>
+    </item>
+    <item>
+      <title>【今週末のCS入賞トレンド】サイドデッキに異変！墓地メタ＆魔法罠除去の採用率が急上昇した理由をデータ解説</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/jp/news/weekend-cs-tournament-meta-report-summary/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/jp/news/weekend-cs-tournament-meta-report-summary/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:20:00 GMT</pubDate>
+      <description>全国各地で開催されたCS（チャンピオンシップ）のベスト8以上レシピを集計・分析。メイン戦の誘発構成とサイド後のゲームプランに明確なトレンド変化が表れています。</description>
+    </item>
+    <item>
+      <title>【新商品情報】豪華再録＆新規イラスト違いカード収録のスペシャルパックが発表！注目再録枠と予約チェックポイント</title>
+      <link>https://yugioh-news.yuki1sakai1.workers.dev/jp/news/official-special-pack-reprint-announcement/</link>
+      <guid isPermaLink="true">https://yugioh-news.yuki1sakai1.workers.dev/jp/news/official-special-pack-reprint-announcement/</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 GMT</pubDate>
+      <description>公式HPより新たなスペシャルパックの発売情報が解禁。大会必須級の汎用誘発や高額テーマパーツの再録に加え、ファン待望の新規イラスト違い仕様も収録決定。</description>
+    </item>
+  </channel>
+</rss>

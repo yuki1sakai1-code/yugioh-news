@@ -1,15 +1,34 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { MONETIZE_CONFIG } from "@/lib/monetize";
+import { buildOrganizationJsonLd, SITE_URL } from "@/lib/seo";
 import "./globals.css";
 
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#020617" },
+  ],
+  width: "device-width",
+  initialScale: 1,
+};
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  manifest: "/manifest.webmanifest",
   title: {
     default: "DUEL CHRONICLE | 遊戯王最新情報・1103/1209環境考察 (JP/EN/CH/KR/ES)",
     template: "%s | DUEL CHRONICLE",
   },
   description:
-    "遊戯王OCG・マスターデュエル最新情報を日・英・中・韓・西の5言語でわかりやすく発信。1103環境・1209環境のデッキレシピや考察も完全網羅。",
+    "遊戯王OCG・マスターデュエル最新情報を日・英・中・韓・西の5言語でわかりやすく発信。1103環境・1209環境の実戦優勝〜ベスト4デッキレシピや考察も完全網羅。",
+  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+    ? {
+        verification: {
+          google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
+        },
+      }
+    : {}),
 };
 
 export default function RootLayout({
@@ -18,10 +37,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const adsenseId = MONETIZE_CONFIG.adsenseClientId;
+  const orgJsonLd = buildOrganizationJsonLd();
 
   return (
     <html lang="ja" suppressHydrationWarning>
       <body className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+        />
         {adsenseId && (
           <Script
             id="adsense-script"

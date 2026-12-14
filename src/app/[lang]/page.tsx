@@ -5,7 +5,7 @@ import { ArrowRight, Bot, Globe, Layers, Sparkles } from "lucide-react";
 import { NewsFeedClient } from "@/components/NewsFeedClient";
 import { getAllArticles } from "@/lib/content";
 import { isValidLocale, UI_STRINGS } from "@/lib/i18n";
-import { buildPageMetadata, buildWebsiteJsonLd } from "@/lib/seo";
+import { buildItemListJsonLd, buildPageMetadata, buildWebsiteJsonLd } from "@/lib/seo";
 
 export async function generateMetadata({
   params,
@@ -44,12 +44,17 @@ export default async function HomePage({
   const t = UI_STRINGS[lang];
   const articles = getAllArticles();
   const websiteJsonLd = buildWebsiteJsonLd(lang);
+  const itemListJsonLd = buildItemListJsonLd(articles, lang);
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }}
       />
 
       {/* Compact, Clean Editorial Hero with Real Yu-Gi-Oh! Duel Photo */}
