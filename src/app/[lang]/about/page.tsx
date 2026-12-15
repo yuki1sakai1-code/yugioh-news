@@ -5,6 +5,8 @@ import { BookOpen, Globe, Layers, Sparkles } from "lucide-react";
 import { isValidLocale } from "@/lib/i18n";
 import { buildPageMetadata } from "@/lib/seo";
 import { Locale } from "@/types/content";
+import { PageBanner } from "@/components/PageBanner";
+import { EGYPT_IMG } from "@/lib/egypt-images";
 
 const ABOUT_COPY: Record<
   Locale,
@@ -131,6 +133,7 @@ export default async function AboutPage({
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 space-y-10">
+      <PageBanner src={EGYPT_IMG.osiris} />
       <header className="border-b border-slate-200 dark:border-slate-800 pb-6">
         <div className="inline-flex items-center gap-2 rounded-full bg-amber-50 dark:bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-700 dark:text-amber-300">
           <Sparkles className="h-3.5 w-3.5" />

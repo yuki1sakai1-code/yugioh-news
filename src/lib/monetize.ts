@@ -24,7 +24,7 @@ export const MONETIZE_CONFIG = {
 
   // お問い合わせ（Formspree等の無料エンドポイントを設定すると静的サイトでもフォーム受信可能）
   contactFormEndpoint: process.env.NEXT_PUBLIC_CONTACT_FORM_ENDPOINT || "",
-  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "contact@duel-chronicle.example.com",
+  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "",
 };
 
 /**

@@ -4,6 +4,8 @@ import { ShieldCheck } from "lucide-react";
 import { isValidLocale } from "@/lib/i18n";
 import { buildPageMetadata } from "@/lib/seo";
 import { Locale } from "@/types/content";
+import { PageBanner } from "@/components/PageBanner";
+import { EGYPT_IMG } from "@/lib/egypt-images";
 
 const PRIVACY_COPY: Record<
   Locale,
@@ -23,7 +25,7 @@ const PRIVACY_COPY: Record<
       },
       {
         heading: "2. アフィリエイトプログラムについて",
-        body: "当サイトは、Amazon.co.jpを宣伝しリンクすることによってサイトが紹介料を獲得できる手段を提供することを目的に設定されたアフィリエイトプログラムである、Amazonアソシエイト・プログラムの参加者です。また、国内外のカードショップ・通販サイトへの紹介リンク（PR・アフィリエイトリンク）を含む場合があります。",
+        body: "当サイトは、Amazonアソシエイト・プログラムをはじめとするアフィリエイトプログラムに参加する場合があります。また、国内外のカードショップ・通販サイトへの紹介リンク（PR・アフィリエイトリンク）を含む場合があります。リンク経由で購入された場合、当サイトに紹介料が支払われることがありますが、購入者の負担が増えることはありません。",
       },
       {
         heading: "3. アクセス解析ツールについて",
@@ -45,7 +47,7 @@ const PRIVACY_COPY: Record<
       },
       {
         heading: "2. Affiliate Disclosure",
-        body: "This site participates in affiliate programs including Amazon Associates, Rakuten, and TCGplayer. Clicking card price or product links may earn us a small commission at no extra cost to you.",
+        body: "This site may participate in affiliate programs such as Amazon Associates, Rakuten, and TCGplayer. Clicking card price or product links may earn us a small commission at no extra cost to you.",
       },
       {
         heading: "3. Analytics",
@@ -67,7 +69,7 @@ const PRIVACY_COPY: Record<
       },
       {
         heading: "2. 联盟推广声明",
-        body: "本站参与 Amazon、乐天、TCGplayer 等卡片及周边联盟推广计划，您通过本站单卡购买链接下单可能会为我们带来少量佣金，但不会增加您的任何购买成本。",
+        body: "本站可能参与 Amazon、乐天、TCGplayer 等卡片及周边联盟推广计划，您通过本站单卡购买链接下单可能会为我们带来少量佣金，但不会增加您的任何购买成本。",
       },
       {
         heading: "3. 免责与版权声明",
@@ -103,7 +105,7 @@ const PRIVACY_COPY: Record<
       },
       {
         heading: "2. Divulgación de Afiliados",
-        body: "Este sitio participa en programas de afiliados como Amazon y TCGplayer. Los enlaces de compra de cartas pueden generar una pequeña comisión sin coste adicional para ti.",
+        body: "Este sitio puede participar en programas de afiliados como Amazon y TCGplayer. Los enlaces de compra de cartas pueden generar una pequeña comisión sin coste adicional para ti.",
       },
       {
         heading: "3. Aviso Legal y Derechos de Autor",
@@ -140,6 +142,7 @@ export default async function PrivacyPage({
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-12 sm:px-6 space-y-8">
+      <PageBanner src={EGYPT_IMG.anubis} />
       <header className="border-b border-slate-200 dark:border-slate-800 pb-6">
         <div className="inline-flex items-center gap-2 rounded-full bg-indigo-50 dark:bg-indigo-500/15 px-3 py-1 text-xs font-bold text-indigo-700 dark:text-indigo-300">
           <ShieldCheck className="h-3.5 w-3.5" />

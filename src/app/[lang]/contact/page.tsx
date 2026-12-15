@@ -5,6 +5,8 @@ import { isValidLocale } from "@/lib/i18n";
 import { MONETIZE_CONFIG } from "@/lib/monetize";
 import { buildPageMetadata } from "@/lib/seo";
 import { Locale } from "@/types/content";
+import { PageBanner } from "@/components/PageBanner";
+import { EGYPT_IMG } from "@/lib/egypt-images";
 
 const CONTACT_COPY: Record<
   Locale,
@@ -16,6 +18,7 @@ const CONTACT_COPY: Record<
     messageLabel: string;
     submitLabel: string;
     directNote: string;
+    pendingNote: string;
   }
 > = {
   jp: {
@@ -26,6 +29,7 @@ const CONTACT_COPY: Record<
     messageLabel: "お問い合わせ内容",
     submitLabel: "送信する",
     directNote: "メールでの直接のご連絡先：",
+    pendingNote: "現在、お問い合わせ窓口を準備しています。公開までしばらくお待ちください。",
   },
   en: {
     title: "Contact Us",
@@ -35,6 +39,7 @@ const CONTACT_COPY: Record<
     messageLabel: "Message",
     submitLabel: "Send Message",
     directNote: "Direct email:",
+    pendingNote: "Our contact channel is being set up. Please check back soon.",
   },
   ch: {
     title: "联系我们",
@@ -44,6 +49,7 @@ const CONTACT_COPY: Record<
     messageLabel: "留言内容",
     submitLabel: "发送消息",
     directNote: "联系邮箱：",
+    pendingNote: "联系窗口正在准备中，请稍后再访问。",
   },
   kr: {
     title: "문의하기",
@@ -53,6 +59,7 @@ const CONTACT_COPY: Record<
     messageLabel: "문의 내용",
     submitLabel: "보내기",
     directNote: "이메일 문의:",
+    pendingNote: "문의 창구를 준비 중입니다. 잠시만 기다려 주세요.",
   },
   es: {
     title: "Contacto",
@@ -62,6 +69,7 @@ const CONTACT_COPY: Record<
     messageLabel: "Mensaje",
     submitLabel: "Enviar mensaje",
     directNote: "Correo directo:",
+    pendingNote: "Estamos preparando el canal de contacto. Vuelve pronto.",
   },
 };
 
@@ -89,11 +97,13 @@ export default async function ContactPage({
   const { lang } = await params;
   if (!isValidLocale(lang)) notFound();
   const copy = CONTACT_COPY[lang];
+  const hasContact = Boolean(MONETIZE_CONFIG.contactFormEndpoint || MONETIZE_CONFIG.contactEmail);
   const formAction =
     MONETIZE_CONFIG.contactFormEndpoint || `mailto:${MONETIZE_CONFIG.contactEmail}`;
 
   return (
     <div className="mx-auto max-w-2xl px-4 py-12 sm:px-6 space-y-8">
+      <PageBanner src={EGYPT_IMG.philae} />
       <header className="border-b border-slate-200 dark:border-slate-800 pb-6">
         <div className="inline-flex items-center gap-2 rounded-full bg-indigo-50 dark:bg-indigo-500/15 px-3 py-1 text-xs font-bold text-indigo-700 dark:text-indigo-300">
           <Mail className="h-3.5 w-3.5" />
@@ -107,6 +117,13 @@ export default async function ContactPage({
         </p>
       </header>
 
+      {!hasContact && (
+        <p className="rounded-2xl border border-gold/40 bg-white/5 p-6 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+          {copy.pendingNote}
+        </p>
+      )}
+
+      {hasContact && (
       <form
         action={formAction}
         method={MONETIZE_CONFIG.contactFormEndpoint ? "POST" : "GET"}
@@ -167,7 +184,9 @@ export default async function ContactPage({
           {copy.submitLabel}
         </button>
       </form>
+      )}
 
+      {MONETIZE_CONFIG.contactEmail && (
       <p className="text-xs text-slate-500 dark:text-slate-400">
         {copy.directNote}{" "}
         <a
@@ -177,6 +196,7 @@ export default async function ContactPage({
           {MONETIZE_CONFIG.contactEmail}
         </a>
       </p>
+      )}
     </div>
   );
 }

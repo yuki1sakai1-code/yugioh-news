@@ -15,10 +15,10 @@ interface HeaderProps {
 function EyeMark({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
-      <polygon points="32,4 60,54 4,54" stroke="#e8b84a" strokeWidth="2.5" fill="rgba(22,37,79,0.9)" />
-      <polygon points="32,12 52,49 12,49" stroke="#5af0ff" strokeWidth="1" strokeDasharray="3 2" fill="none" />
+      <polygon points="32,4 60,54 4,54" stroke="#e8b84a" strokeWidth="2.5" fill="rgba(43, 120, 171,0.9)" />
+      <polygon points="32,12 52,49 12,49" stroke="#bff4ff" strokeWidth="1" strokeDasharray="3 2" fill="none" />
       <path d="M16 34C21 26 43 26 48 34C43 41 21 41 16 34Z" stroke="#ffdf8a" strokeWidth="2" fill="rgba(240,190,82,0.15)" />
-      <circle cx="32" cy="34" r="4.5" fill="#5af0ff" />
+      <circle cx="32" cy="34" r="4.5" fill="#bff4ff" />
       <path d="M32 39V46L26 51" stroke="#ffdf8a" strokeWidth="2" strokeLinecap="round" />
     </svg>
   );
@@ -60,7 +60,7 @@ export function Header({ locale }: HeaderProps) {
     { href: `/${locale}`, label: t.nav.home, exact: true },
     { href: `/${locale}/#latest-news`, label: t.nav.news, exact: false },
     { href: `/${locale}/formats/1103`, label: t.nav.format1103, exact: false, era: "#ffa24d" },
-    { href: `/${locale}/formats/1209`, label: t.nav.format1209, exact: false, era: "#7fd8ff" },
+    { href: `/${locale}/formats/1209`, label: t.nav.format1209, exact: false, era: "#8fe3ff" },
     { href: `/${locale}/automation`, label: t.nav.automation, exact: false, isAi: true },
   ];
 

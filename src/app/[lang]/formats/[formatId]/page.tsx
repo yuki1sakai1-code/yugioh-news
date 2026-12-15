@@ -13,6 +13,7 @@ import {
   buildPageMetadata,
 } from "@/lib/seo";
 import { Locale } from "@/types/content";
+import { EGYPT_IMG } from "@/lib/egypt-images";
 
 const FORMAT_FAQS: Record<"1103" | "1209", Record<Locale, { q: string; a: string }[]>> = {
   "1103": {
@@ -212,7 +213,7 @@ export default async function FormatPage({
       {/* Header Banner */}
       <header className="relative overflow-hidden rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-950 p-6 sm:p-10 text-white shadow-sm">
         <img
-          src={formatId === "1103" ? "/images/format-1103.jpg" : "/images/format-1209.jpg"}
+          src={formatId === "1103" ? EGYPT_IMG.sphinx : EGYPT_IMG.philae}
           alt={format.title[lang]}
           className="absolute inset-0 h-full w-full object-cover opacity-35"
         />

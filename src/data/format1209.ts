@@ -53,11 +53,11 @@ export const FORMAT_1209: RetroFormatData = {
     es: "Listas reales verificadas de 1.º, 2.º y Top 4 en Neppatei y Grimoire CS",
   },
   heroDescription: {
-    jp: "《大嵐》が制限復帰し、エクシーズ召喚が完全に成熟した2012年9月環境。熱波亭3度優勝の「純海皇水精鱗」、グリモCS優勝の「白インフェルニティ」、熱波亭優勝の「天璣型ゼンマイ」、さらにセイクリッド・ヴェルズ・4軸炎星まで、実在する大会優勝〜ベスト4の6構築（メイン・EX・サイド完全版）を徹底解説します。",
-    en: "With Heavy Storm back at 1 and Rank 3–7 Xyz at full stride, September 2012 OCG is one of the deepest retro formats ever. Explore 6 verified winning & Top 4 tournament decklists from Neppatei and Grimoire CS (Pure Mermail, Wind-Up, White Infernity, Constellar, Evilswarm, and 4-Axis Fire Fist).",
-    ch: "大岚回归限制、超量卡池全面成熟的2012年9月环境。本页完整收录热波亭三冠王「纯海皇水精鳞」、Grimoire CS冠军「白永火」、热波亭冠军「天玑发条」以及星圣、入魔、4轴炎星等6套实战冠亚四强完整卡表。",
-    kr: "태풍 제한 복귀와 엑시즈 전성기가 맞물린 2012년 9월 환경. 열파정 3회 우승 '순수 해황 머메일', 그리모 CS 우승 '백 인페르니티', 열파정 우승 '태엽', 세이크리드·벨즈·4축 염성의 실제 대회 입상 6개 레시피를 완벽 분석합니다.",
-    es: "Con Tormenta Fuerte de vuelta a 1 y los Xyz en su apogeo, 1209 es uno de los formatos retro más ricos. Explora 6 listas reales campeonas y Top 4 de Neppatei y Grimoire CS con Main, Extra y Side completos.",
+    jp: "《大嵐》が制限復帰し、エクシーズ召喚が完全に成熟した2012年9月環境。熱波亭3度優勝の「純海皇水精鱗」、グリモCS優勝の「白インフェルニティ」、熱波亭優勝の「天璣型ゼンマイ」、さらにセイクリッド・ヴェルズ・4軸炎星まで、実在する大会優勝〜ベスト4の11構築（メイン・EX・サイド完全版）を徹底解説します。",
+    en: "With Heavy Storm back at 1 and Rank 3–7 Xyz at full stride, September 2012 OCG is one of the deepest retro formats ever. Explore 11 verified winning & Top 4 tournament decklists from Neppatei and Grimoire CS (Pure Mermail, Wind-Up, White Infernity, Constellar, Evilswarm, and 4-Axis Fire Fist).",
+    ch: "大岚回归限制、超量卡池全面成熟的2012年9月环境。本页完整收录热波亭三冠王「纯海皇水精鳞」、Grimoire CS冠军「白永火」、热波亭冠军「天玑发条」以及星圣、入魔、4轴炎星等11套实战冠亚四强完整卡表。",
+    kr: "태풍 제한 복귀와 엑시즈 전성기가 맞물린 2012년 9월 환경. 열파정 3회 우승 '순수 해황 머메일', 그리모 CS 우승 '백 인페르니티', 열파정 우승 '태엽', 세이크리드·벨즈·4축 염성의 실제 대회 입상 11개 레시피를 완벽 분석합니다.",
+    es: "Con Tormenta Fuerte de vuelta a 1 y los Xyz en su apogeo, 1209 es uno de los formatos retro más ricos. Explora 11 listas reales campeonas y Top 4 de Neppatei y Grimoire CS con Main, Extra y Side completos.",
   },
   metaHighlights: {
     jp: [
@@ -94,22 +94,154 @@ export const FORMAT_1209: RetroFormatData = {
   banlistNotes: {
     forbidden: [
       { jp: "氷結界の龍 ブリューナク", en: "Brionac, Dragon of the Ice Barrier", ch: "冰结界之龙 光枪龙" },
+      { jp: "混沌帝龍－終焉の使者－", en: "Chaos Emperor Dragon - Envoy of the End", ch: "混沌帝龍－終焉の使者－" },
+      { jp: "サイバーポッド", en: "Cyber Jar", ch: "サイバーポッド" },
+      { jp: "デビル・フランケン", en: "Cyber-Stein", ch: "デビル・フランケン" },
+      { jp: "混沌の黒魔術師", en: "Dark Magician of Chaos", ch: "混沌の黒魔術師" },
+      { jp: "ダーク・ダイブ・ボンバー", en: "Dark Strike Fighter", ch: "ダーク・ダイブ・ボンバー" },
+      { jp: "Ｄ－ＨＥＲＯ ディスクガイ", en: "Destiny HERO - Disk Commander", ch: "Ｄ－ＨＥＲＯ ディスクガイ" },
+      { jp: "ファイバーポッド", en: "Fiber Jar", ch: "ファイバーポッド" },
+      { jp: "フィッシュボーグ－ガンナー", en: "Fishborg Blaster", ch: "フィッシュボーグ－ガンナー" },
+      { jp: "グローアップ・バルブ", en: "Glow-Up Bulb", ch: "成长的鳞茎" },
+      { jp: "ゴヨウ・ガーディアン", en: "Goyo Guardian", ch: "ゴヨウ・ガーディアン" },
+      { jp: "魔導サイエンティスト", en: "Magical Scientist", ch: "魔導サイエンティスト" },
+      { jp: "聖なる魔術師", en: "Magician of Faith", ch: "聖なる魔術師" },
+      { jp: "処刑人－マキュラ", en: "Makyura the Destructor", ch: "処刑人－マキュラ" },
+      { jp: "メンタルマスター", en: "Mind Master", ch: "メンタルマスター" },
+      { jp: "レスキューキャット", en: "Rescue Cat", ch: "救援猫" },
+      { jp: "キラー・スネーク", en: "Sinister Serpent", ch: "キラー・スネーク" },
+      { jp: "イレカエル", en: "Substitoad", ch: "イレカエル" },
+      { jp: "サウザンド・アイズ・サクリファイス", en: "Thousand-Eyes Restrict", ch: "サウザンド・アイズ・サクリファイス" },
+      { jp: "同族感染ウィルス", en: "Tribe-Infecting Virus", ch: "同族感染ウィルス" },
+      { jp: "氷結界の龍 トリシューラ", en: "Trishula, Dragon of the Ice Barrier", ch: "冰结界之龙 三叉龙" },
+      { jp: "ヴィクトリー・ドラゴン", en: "Victory Dragon", ch: "ヴィクトリー・ドラゴン" },
+      { jp: "黒き森のウィッチ", en: "Witch of the Black Forest", ch: "黒き森のウィッチ" },
+      { jp: "八汰烏", en: "Yata-Garasu", ch: "八汰烏" },
+      { jp: "洗脳－ブレインコントロール", en: "Brain Control", ch: "洗脑" },
+      { jp: "蝶の短剣－エルマ", en: "Butterfly Dagger - Elma", ch: "蝶の短剣－エルマ" },
+      { jp: "生還の宝札", en: "Card of Safe Return", ch: "生還の宝札" },
+      { jp: "心変わり", en: "Change of Heart", ch: "心変わり" },
+      { jp: "大寒波", en: "Cold Wave", ch: "大寒波" },
+      { jp: "押収", en: "Confiscation", ch: "押収" },
+      { jp: "いたずら好きな双子悪魔", en: "Delinquent Duo", ch: "いたずら好きな双子悪魔" },
+      { jp: "次元融合", en: "Dimension Fusion", ch: "次元融合" },
       { jp: "未来融合－フューチャー・フュージョン", en: "Future Fusion", ch: "未来融合" },
-      { jp: "ダスト・シュート", en: "Trap Dustshoot", ch: "滑槽" },
+      { jp: "ハリケーン", en: "Giant Trunade", ch: "飓风" },
+      { jp: "天使の施し", en: "Graceful Charity", ch: "天使の施し" },
+      { jp: "ハーピィの羽根帚", en: "Harpie's Feather Duster", ch: "ハーピィの羽根帚" },
+      { jp: "遺言状", en: "Last Will", ch: "遺言状" },
+      { jp: "マスドライバー", en: "Mass Driver", ch: "マスドライバー" },
+      { jp: "突然変異", en: "Metamorphosis", ch: "突然変異" },
+      { jp: "悪夢の蜃気楼", en: "Mirage of Nightmare", ch: "悪夢の蜃気楼" },
+      { jp: "苦渋の選択", en: "Painful Choice", ch: "苦渋の選択" },
+      { jp: "強欲な壺", en: "Pot of Greed", ch: "強欲な壺" },
+      { jp: "早すぎた埋葬", en: "Premature Burial", ch: "早すぎた埋葬" },
+      { jp: "サンダー・ボルト", en: "Raigeki", ch: "サンダー・ボルト" },
+      { jp: "強奪", en: "Snatch Steal", ch: "強奪" },
+      { jp: "王家の神殿", en: "Temple of the Kings", ch: "王家の神殿" },
+      { jp: "強引な番兵", en: "The Forceful Sentry", ch: "強引な番兵" },
+      { jp: "死のデッキ破壊ウイルス", en: "Crush Card Virus", ch: "死のデッキ破壊ウイルス" },
+      { jp: "現世と冥界の逆転", en: "Exchange of the Spirit", ch: "現世と冥界の逆転" },
+      { jp: "王宮の勅命", en: "Imperial Order", ch: "王宮の勅命" },
+      { jp: "ラストバトル！", en: "Last Turn", ch: "ラストバトル！" },
+      { jp: "破壊輪", en: "Ring of Destruction", ch: "破壊輪" },
       { jp: "王宮の弾圧", en: "Royal Oppression", ch: "王宫的弹压" },
+      { jp: "第六感", en: "Sixth Sense", ch: "第六感" },
+      { jp: "刻の封印", en: "Time Seal", ch: "刻の封印" },
+      { jp: "ダスト・シュート", en: "Trap Dustshoot", ch: "滑槽" },
     ],
     limited: [
-      { jp: "大嵐", en: "Heavy Storm", ch: "大岚" },
+      { jp: "カオス・ソルジャー－開闢の使者－", en: "Black Luster Soldier - Envoy of the Beginning", ch: "混沌战士 -开辟的使者-" },
+      { jp: "ＢＦ－疾風のゲイル", en: "Blackwing - Gale the Whirlwind", ch: "ＢＦ－疾風のゲイル" },
+      { jp: "カオス・ソーサラー", en: "Chaos Sorcerer", ch: "カオス・ソーサラー" },
+      { jp: "ダーク・アームド・ドラゴン", en: "Dark Armed Dragon", ch: "暗黑武装龙" },
+      { jp: "ダンディライオン", en: "Dandylion", ch: "蒲公英狮" },
+      { jp: "Ｅ・ＨＥＲＯ エアーマン", en: "Elemental HERO Stratos", ch: "元素英雄 天空侠" },
+      { jp: "イビリチュア・ガストクラーケ", en: "Evigishki Gustkraken", ch: "イビリチュア・ガストクラーケ" },
+      { jp: "フォーミュラ・シンクロン", en: "Formula Synchron", ch: "方程式同调士" },
+      { jp: "封印されしエクゾディア", en: "Exodia the Forbidden One", ch: "封印されしエクゾディア" },
+      { jp: "剣闘獣ベストロウリィ", en: "Gladiator Beast Bestiari", ch: "剣闘獣ベストロウリィ" },
+      { jp: "冥府の使者ゴーズ", en: "Gorz the Emissary of Darkness", ch: "冥府之使者 格斯" },
+      { jp: "オネスト", en: "Honest", ch: "欧尼斯特" },
       { jp: "甲虫装機 ダンセル", en: "Inzektor Dragonfly", ch: "甲虫装机 豆娘" },
       { jp: "甲虫装機 ホーネット", en: "Inzektor Hornet", ch: "甲虫装机 大黄蜂" },
+      { jp: "封印されし者の左腕", en: "Left Arm of the Forbidden One", ch: "封印されし者の左腕" },
+      { jp: "封印されし者の左足", en: "Left Leg of the Forbidden One", ch: "封印されし者の左足" },
+      { jp: "真六武衆－シエン", en: "Legendary Six Samurai - Shi En", ch: "真六武衆－シエン" },
+      { jp: "ローンファイア・ブロッサム", en: "Lonefire Blossom", ch: "ローンファイア・ブロッサム" },
+      { jp: "馬頭鬼", en: "Mezuki", ch: "馬頭鬼" },
+      { jp: "メタモルポット", en: "Morphing Jar", ch: "メタモルポット" },
+      { jp: "ネクロフェイス", en: "Necroface", ch: "ネクロフェイス" },
+      { jp: "Ｎ・グラン・モール", en: "Neo-Spacian Grand Mole", ch: "新空间侠 大地鼹鼠" },
+      { jp: "深淵の暗殺者", en: "Night Assailant", ch: "深淵の暗殺者" },
+      { jp: "ゾンビキャリア", en: "Plaguespreader Zombie", ch: "ゾンビキャリア" },
+      { jp: "封印されし者の右腕", en: "Right Arm of the Forbidden One", ch: "封印されし者の右腕" },
+      { jp: "封印されし者の右足", en: "Right Leg of the Forbidden One", ch: "封印されし者の右足" },
+      { jp: "レッドアイズ・ダークネスメタルドラゴン", en: "Red-Eyes Darkness Metal Dragon", ch: "レッドアイズ・ダークネスメタルドラゴン" },
+      { jp: "クリッター", en: "Sangan", ch: "三眼怪" },
+      { jp: "スポーア", en: "Spore", ch: "スポーア" },
+      { jp: "ＴＧ ハイパー・ライブラリアン", en: "T.G. Hyper Librarian", ch: "科技属 超图书馆员" },
+      { jp: "ＴＧ ストライカー", en: "T.G. Striker", ch: "科技属 突击兵" },
+      { jp: "月読命", en: "Tsukuyomi", ch: "月読命" },
       { jp: "発条空母ゼンマイティ", en: "Wind-Up Carrier Zenmaity", ch: "发条空母 发条巨舰" },
-      { jp: "カオス・ソルジャー －開闢の使者－", en: "Black Luster Soldier - Envoy of the Beginning", ch: "混沌战士 -开辟的使者-" },
+      { jp: "高等儀式術", en: "Advanced Ritual Art", ch: "高等儀式術" },
+      { jp: "闇の誘惑", en: "Allure of Darkness", ch: "暗之诱惑" },
+      { jp: "黒い旋風", en: "Black Whirlwind", ch: "黒い旋風" },
+      { jp: "月の書", en: "Book of Moon", ch: "月之书" },
+      { jp: "異次元からの埋葬", en: "Burial from a Different Dimension", ch: "異次元からの埋葬" },
+      { jp: "手札抹殺", en: "Card Destruction", ch: "手札抹殺" },
+      { jp: "光の援軍", en: "Charge of the Light Brigade", ch: "光之援军" },
+      { jp: "ブラック・ホール", en: "Dark Hole", ch: "黑洞" },
+      { jp: "おろかな埋葬", en: "Foolish Burial", ch: "愚蠢的埋葬" },
+      { jp: "六武の門", en: "Gateway of the Six", ch: "六武之门" },
+      { jp: "大嵐", en: "Heavy Storm", ch: "大岚" },
+      { jp: "インフェルニティガン", en: "Infernity Launcher", ch: "インフェルニティガン" },
+      { jp: "リミッター解除", en: "Limiter Removal", ch: "リミッター解除" },
+      { jp: "精神操作", en: "Mind Control", ch: "精神操作" },
+      { jp: "モンスターゲート", en: "Monster Gate", ch: "モンスターゲート" },
+      { jp: "死者蘇生", en: "Monster Reborn", ch: "死者苏生" },
+      { jp: "ワン・フォー・ワン", en: "One for One", ch: "一对一" },
+      { jp: "貪欲な壺", en: "Pot of Avarice", ch: "贪欲之壶" },
+      { jp: "原初の種", en: "Primal Seed", ch: "原初の種" },
+      { jp: "増援", en: "Reinforcement of the Army", ch: "增援" },
+      { jp: "スケープ・ゴート", en: "Scapegoat", ch: "スケープ・ゴート" },
+      { jp: "停戦協定", en: "Ceasefire", ch: "停戦協定" },
+      { jp: "マジカル・エクスプロージョン", en: "Magical Explosion", ch: "マジカル・エクスプロージョン" },
+      { jp: "異次元からの帰還", en: "Return from the Different Dimension", ch: "異次元からの帰還" },
+      { jp: "神の宣告", en: "Solemn Judgment", ch: "神之宣告" },
+      { jp: "転生の予言", en: "The Transmigration Prophecy", ch: "转生的预言" },
+      { jp: "血の代償", en: "Ultimate Offering", ch: "血之代偿" },
+      { jp: "光の護封壁", en: "Wall of Revealing Light", ch: "光の護封壁" },
     ],
     semiLimited: [
-      { jp: "レスキューラビット", en: "Rescue Rabbit", ch: "救援兔" },
+      { jp: "大天使クリスティア", en: "Archlord Kristya", ch: "大天使 克里斯提亚" },
+      { jp: "ＢＦ－月影のカルート", en: "Blackwing - Kalut the Moon Shadow", ch: "ＢＦ－月影のカルート" },
+      { jp: "カードガンナー", en: "Card Trooper", ch: "卡片炮击士" },
+      { jp: "デブリ・ドラゴン", en: "Debris Dragon", ch: "デブリ・ドラゴン" },
+      { jp: "Ｄ－ＨＥＲＯ ディアボリックガイ", en: "Destiny HERO - Malicious", ch: "Ｄ－ＨＥＲＯ ディアボリックガイ" },
+      { jp: "氷結界の虎王ドゥローレン", en: "Dewloren, Tiger King of the Ice Barrier", ch: "冰结界之虎王 雪虎" },
+      { jp: "ライトロード・サモナー ルミナス", en: "Lumina, Lightsworn Summoner", ch: "ライトロード・サモナー ルミナス" },
       { jp: "輪廻天狗", en: "Reborn Tengu", ch: "轮回天狗" },
+      { jp: "レスキューラビット", en: "Rescue Rabbit", ch: "救援兔" },
       { jp: "召喚僧サモンプリースト", en: "Summoner Monk", ch: "召唤僧" },
+      { jp: "神秘の代行者 アース", en: "The Agent of Mystery - Earth", ch: "神秘之代行者 地球" },
+      { jp: "魔界発現世行きデスガイド", en: "Tour Guide From the Underworld", ch: "由魔界到现世的死亡导游" },
+      { jp: "トラゴエディア", en: "Tragoedia", ch: "特拉戈迪亚" },
+      { jp: "ヒーローアライブ", en: "A Hero Lives", ch: "ヒーローアライブ" },
+      { jp: "連鎖爆撃", en: "Chain Strike", ch: "連鎖爆撃" },
+      { jp: "Ｅ－エマージェンシーコール", en: "E - Emergency Call", ch: "E-紧急呼救" },
+      { jp: "召集の聖刻印", en: "Hieratic Seal of Convocation", ch: "召集の聖刻印" },
+      { jp: "魔法石の採掘", en: "Magical Stone Excavation", ch: "魔法石の採掘" },
+      { jp: "強欲で謙虚な壺", en: "Pot of Duality", ch: "强欲而谦虚之壶" },
+      { jp: "名推理", en: "Reasoning", ch: "名推理" },
+      { jp: "王家の生け贄", en: "Royal Tribute", ch: "王家的牲祭" },
+      { jp: "紫炎の狼煙", en: "Shien's Smoke Signal", ch: "紫炎の狼煙" },
       { jp: "奈落の落とし穴", en: "Bottomless Trap Hole", ch: "奈落的落穴" },
+      { jp: "マインドクラッシュ", en: "Mind Crush", ch: "精神污染" },
+      { jp: "聖なるバリア－ミラーフォース－", en: "Mirror Force", ch: "神圣防护罩 -反射镜力-" },
+      { jp: "おジャマトリオ", en: "Ojama Trio", ch: "おジャマトリオ" },
+      { jp: "神の警告", en: "Solemn Warning", ch: "神之警告" },
+      { jp: "激流葬", en: "Torrential Tribute", ch: "激流葬" },
     ],
   },
   decks: [
@@ -1153,6 +1285,2553 @@ export const FORMAT_1209: RetroFormatData = {
           c("連鎖除外", "Chain Disappearance", 3, "连锁除外"),
         ],
       },
+    },
+    {
+      "slug": "alive-hero-neppatei-mini6-1st",
+      "tier": "Tier 2",
+      "difficulty": 4,
+      "accentColor": "from-sky-600 to-blue-700",
+      "tournamentResult": {
+        "placement": "優勝",
+        "placementLocalized": {
+          "jp": "🏆 優勝",
+          "en": "🏆 1st Place",
+          "ch": "🏆 冠军",
+          "kr": "🏆 우승",
+          "es": "🏆 1.er Lugar"
+        },
+        "tournamentName": "第6回熱波亭mini-LIMITED-",
+        "date": "2026/05/09",
+        "pilot": "SASA",
+        "sourceUrl": "https://ygo1103.genexlab.yorunotsuzuki.com/1209/recipes/neppa-c7bee6360cce",
+        "mainCount": 40,
+        "extraCount": 15,
+        "sideCount": 15
+      },
+      "name": {
+        "jp": "アライブHERO（熱波亭mini優勝）",
+        "en": "Alive HERO (Neppatei mini 1st)",
+        "ch": "复活英雄（热波亭mini冠军）",
+        "kr": "어라이브 히어로 (열파정 mini 우승)",
+        "es": "HERO Alive (1.º Neppatei mini)"
+      },
+      "tagline": {
+        "jp": "ヒーローアライブからランク4を高速展開する超攻撃型HERO。熱波亭miniを制したSASA選手の構築",
+        "en": "Hyper-aggressive HERO that rushes Rank 4s off Hero Alive: SASA's winning Neppatei mini list",
+        "ch": "由复活英雄快速展开超量阶级4的超攻击型英雄：SASA选手的热波亭mini冠军构筑",
+        "kr": "히어로 어라이브에서 랭크4를 빠르게 전개하는 초공격형. SASA 선수의 열파정 mini 우승 구축",
+        "es": "HERO ultra ofensivo que despliega Rangos 4 con Hero Alive: lista campeona de SASA en Neppatei mini"
+      },
+      "overview": {
+        "jp": "第6回熱波亭mini-LIMITED-（2026/05/09）で優勝したSASA選手のアライブHERO。《ヒーローアライブ》から《E・HERO エアーマン》《バブルマン》を並べ、《機甲忍者ブレード・ハート》《H－C エクスカリバー》などの攻撃的なランク4を高速展開してライフを削り切ります。《ミラクル・フュージョン》3枚と《サイクロン》《ナイト・ショット》で盤面にも干渉でき、サイドには《超融合》《R－ライトジャスティス》を各3枚用意しています。",
+        "en": "Piloted by SASA to 1st Place at the 6th Neppatei mini -LIMITED- (2026/05/09). Hero Alive lines up Stratos and Bubbleman, then high-speed Rank 4s like Blade Armor Ninja and H-C Excalibur finish the opponent. 3 Miracle Fusion plus Mystical Space Typhoon and Night Shot handle the board, and 3 Super Polymerization and 3 R-Righteous Justice sit in the Side.",
+        "ch": "SASA选手夺得第6届热波亭mini-LIMITED-（2026/05/09）冠军的复活英雄。由英雄复活叫出空中侠与泡沫人，再快速展开机甲忍者刃心、H-C 神剑等攻击型阶级4削光生命；3张奇迹融合配合旋风与夜间射击干涉场面，副卡有超融合与R-正义之光各3张。",
+        "kr": "제6회 열파정 mini-LIMITED-(2026/05/09) 우승 SASA 선수의 어라이브 히어로. 히어로 어라이브로 에어맨·버블맨을 깔고 블레이드 하트·엑스칼리버 등 랭크4를 빠르게 전개해 라이프를 깎습니다. 사이드에 초융합·R-라이트 저스티스 각 3장.",
+        "es": "Lista de SASA, campeón del 6.º Neppatei mini -LIMITED- (2026/05/09). Hero Alive despliega a Stratos y Bubbleman y los Rangos 4 como Blade Armor Ninja rematan; Fusión Milagrosa ×3, Tifón y Night Shot controlan el campo, con Súper Polimerización y R-Righteous Justice ×3 en el Side."
+      },
+      "strengths": {
+        "jp": [
+          "《ヒーローアライブ》1枚から一気にゲームを終わらせるキルスピード",
+          "ランク4エクシーズが豊富で、状況に合わせて展開を選べる",
+          "《サイクロン》3枚・《ナイト・ショット》3枚でバックの対処も万全"
+        ],
+        "en": [
+          "Kill speed that can end the game from a single Hero Alive",
+          "Plenty of Rank 4 Xyz options to fit the situation",
+          "3 MST and 3 Night Shot keep backrow under control"
+        ],
+        "ch": [
+          "仅靠1张英雄复活就能迅速终结对局",
+          "阶级4超量选择丰富，可视情况展开",
+          "3旋风与3夜间射击保证后场处理"
+        ],
+        "kr": [
+          "히어로 어라이브 1장으로 순식간에 게임 종결",
+          "랭크4 엑시즈가 풍부해 상황별 전개 선택",
+          "사이클론·나이트 샷 각 3장으로 백 처리 완비"
+        ],
+        "es": [
+          "Velocidad para cerrar el duelo con un solo Hero Alive",
+          "Muchos Xyz de Rango 4 para cada situación",
+          "Tifón y Night Shot ×3 controlan el backrow"
+        ]
+      },
+      "weaknesses": {
+        "jp": [
+          "《ヴェルズ・オピオン》に《ミラクル・フュージョン》を封じられる（ランク4で処理は可能）",
+          "ライフを削る構築のため、長期戦では息切れしやすい"
+        ],
+        "en": [
+          "Evilswarm Ophion can shut off Miracle Fusion (though Rank 4s can remove it)",
+          "As a life-burning build, it can run out of steam in long games"
+        ],
+        "ch": [
+          "赫尔斯·欧菲昂会封锁奇迹融合（但可用阶级4处理）",
+          "构筑偏向削血，长期战容易后劲不足"
+        ],
+        "kr": [
+          "벨즈 오피온에 미라클 퓨전이 봉쇄됨(랭크4로 처리 가능)",
+          "라이프를 깎는 구축이라 장기전에 약함"
+        ],
+        "es": [
+          "Ophion bloquea Fusión Milagrosa (los Rangos 4 lo resuelven)",
+          "Es un mazo de ritmo corto y flaquea en partidas largas"
+        ]
+      },
+      "keyCombos": [
+        {
+          "title": {
+            "jp": "ヒーローアライブ → ランク4展開",
+            "en": "Hero Alive → Rank 4 Rush",
+            "ch": "英雄复活 → 阶级4展开",
+            "kr": "히어로 어라이브 → 랭크4 전개",
+            "es": "Hero Alive → Rush de Rango 4"
+          },
+          "steps": {
+            "jp": "《ヒーローアライブ》でエアーマンを特殊召喚し、バブルマンなどを並べて《機甲忍者ブレード・ハート》や《H－C エクスカリバー》をエクシーズ召喚。《デュアルスパーク》や《ミラクル・フュージョン》で追撃し、相手のライフを一気に削ります。",
+            "en": "Special Summon Stratos with Hero Alive, add Bubbleman, then Xyz into Blade Armor Ninja or H-C Excalibur. Follow up with Dual Spark or Miracle Fusion to burn through the opponent's life points.",
+            "ch": "用英雄复活特殊召唤空中侠，并列泡沫人等后超量召唤机甲忍者刃心或H-C 神剑，再用双重火花或奇迹融合追击，快速削光对手生命。",
+            "kr": "히어로 어라이브로 에어맨을 소환, 버블맨 등을 깔고 블레이드 하트·엑스칼리버를 엑시즈 소환. 듀얼 스파크·미라클 퓨전으로 추격해 라이프를 깎습니다.",
+            "es": "Invoca a Stratos con Hero Alive, añade Bubbleman y haz Xyz de Blade Armor Ninja o H-C Excalibur; remata con Dual Spark o Fusión Milagrosa."
+          }
+        }
+      ],
+      "matchups": [
+        {
+          "opponent": {
+            "jp": "ヴェルズ",
+            "en": "Evilswarm",
+            "ch": "赫尔斯",
+            "kr": "벨즈",
+            "es": "Evilswarm"
+          },
+          "rating": "Even",
+          "note": {
+            "jp": "オピオンはランク4（マエストローク等）で処理できる。",
+            "en": "Ophion can be removed by Rank 4s such as Symphonic Maestroke.",
+            "ch": "欧菲昂可由交响魔人等阶级4处理。",
+            "kr": "오피온은 마에스트로크 등 랭크4로 처리 가능.",
+            "es": "Ophion se resuelve con Rangos 4 como Maestroke."
+          }
+        },
+        {
+          "opponent": {
+            "jp": "ガジェット",
+            "en": "Gadget",
+            "ch": "齿轮",
+            "kr": "가젯",
+            "es": "Gadget"
+          },
+          "rating": "Even",
+          "note": {
+            "jp": "展開速度で上回れるかが鍵。サイドの超融合で妨害。",
+            "en": "The race depends on speed; Super Polymerization from the Side disrupts.",
+            "ch": "取决于展开速度，可用副卡超融合干扰。",
+            "kr": "전개 속도가 관건. 사이드 초융합으로 방해.",
+            "es": "La velocidad decide; Súper Polimerización del Side interrumpe."
+          }
+        }
+      ],
+      "deckList": {
+        "monsters": [
+          {
+            "name": {
+              "jp": "E・HERO エアーマン",
+              "en": "Elemental HERO Stratos",
+              "ch": "元素英雄 天空侠"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "E・HERO アナザー・ネオス",
+              "en": "Elemental HERO Neos Alius",
+              "ch": "元素英雄 次新宇侠"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "E・HERO バブルマン",
+              "en": "Elemental HERO Bubbleman",
+              "ch": "元素英雄 水泡侠"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "BF－精鋭のゼピュロス",
+              "en": "Blackwing - Zephyros the Elite",
+              "ch": "黑羽-精锐之泽费洛斯"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "タスケナイト",
+              "en": "Tasuke Knight",
+              "ch": "タスケナイト"
+            },
+            "count": 1
+          }
+        ],
+        "spells": [
+          {
+            "name": {
+              "jp": "ヒーローアライブ",
+              "en": "Hero Alive",
+              "ch": "ヒーローアライブ"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "E－エマージェンシーコール",
+              "en": "E - Emergency Call",
+              "ch": "E-紧急呼救"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "増援",
+              "en": "Reinforcement of the Army",
+              "ch": "增援"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "死者蘇生",
+              "en": "Monster Reborn",
+              "ch": "死者苏生"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "大嵐",
+              "en": "Heavy Storm",
+              "ch": "大岚"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "サイクロン",
+              "en": "Mystical Space Typhoon",
+              "ch": "旋风"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "ナイト・ショット",
+              "en": "Night Beam",
+              "ch": "夜摄"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "ミラクル・フュージョン",
+              "en": "Miracle Fusion",
+              "ch": "奇迹融合"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "おろかな埋葬",
+              "en": "Foolish Burial",
+              "ch": "愚蠢的埋葬"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "強欲で謙虚な壺",
+              "en": "Pot of Duality",
+              "ch": "强欲而谦虚之壶"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "デュアルスパーク",
+              "en": "Gemini Spark",
+              "ch": "二重电光"
+            },
+            "count": 3
+          }
+        ],
+        "traps": [
+          {
+            "name": {
+              "jp": "リビングデッドの呼び声",
+              "en": "Call of the Haunted",
+              "ch": "活死人的呼声"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "神の宣告",
+              "en": "Solemn Judgment",
+              "ch": "神之宣告"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "神の警告",
+              "en": "Solemn Warning",
+              "ch": "神之警告"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "デモンズ・チェーン",
+              "en": "Fiendish Chain",
+              "ch": "恶魔之链"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "ヒーロー・ブラスト",
+              "en": "Hero Blast",
+              "ch": "英雄爆破"
+            },
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": {
+              "jp": "E・HERO The シャイニング",
+              "en": "Elemental HERO The Shining",
+              "ch": "元素英雄 闪光侠"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "E・HERO ノヴァマスター",
+              "en": "Elemental HERO Nova Master",
+              "ch": "元素英雄 新星主宰"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "E・HERO ガイア",
+              "en": "Elemental HERO Gaia",
+              "ch": "元素英雄 大地侠"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "H－C エクスカリバー",
+              "en": "Heroic Champion - Excalibur",
+              "ch": "英豪冠军 断钢剑王"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "機甲忍者ブレード・ハート",
+              "en": "Blade Armor Ninja",
+              "ch": "機甲忍者ブレード・ハート"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ラヴァルバル・チェイン",
+              "en": "Lavalval Chain",
+              "ch": "熔岩谷锁链龙"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ダイガスタ・エメラル",
+              "en": "Daigusto Emeral",
+              "ch": "大熏风骑士 翠玉"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ジェムナイト・パール",
+              "en": "Gem-Knight Pearl",
+              "ch": "宝石骑士·珍珠"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "交響魔人マエストローク",
+              "en": "Maestroke the Symphony Djinn",
+              "ch": "交响魔人 剑击指挥"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "No.16 色の支配者ショック・ルーラー",
+              "en": "Number 16: Shock Master",
+              "ch": "No.16 色之支配者"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "恐牙狼 ダイヤウルフ",
+              "en": "Diamond Dire Wolf",
+              "ch": "恐牙狼 钻石恐狼"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ヴェルズ・ウロボロス",
+              "en": "Evilswarm Ouroboros",
+              "ch": "入魔邪龙 乌洛波洛斯"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "イビリチュア・メロウガイスト",
+              "en": "Evigishki Merrowgeist",
+              "ch": "邪遗式人鱼风灵"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "E・HERO アブソルートZero",
+              "en": "Elemental HERO Absolute Zero",
+              "ch": "元素英雄 绝对零度侠"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "No.50 ブラック・コーン号",
+              "en": "Number 50: Blackship of Corn",
+              "ch": "No.50 黑玉米号"
+            },
+            "count": 1
+          }
+        ],
+        "side": [
+          {
+            "name": {
+              "jp": "オネスト",
+              "en": "Honest",
+              "ch": "欧尼斯特"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "超融合",
+              "en": "Super Polymerization",
+              "ch": "超融合"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "R－ライトジャスティス",
+              "en": "R-Righteous Justice",
+              "ch": "R-ライトジャスティス"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "強制脱出装置",
+              "en": "Compulsory Evacuation Device",
+              "ch": "强制脱出装置"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "転生の予言",
+              "en": "The Transmigration Prophecy",
+              "ch": "转生的预言"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "昇天の黒角笛",
+              "en": "Black Horn of Heaven",
+              "ch": "升天黑角笛"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "奈落の落とし穴",
+              "en": "Bottomless Trap Hole",
+              "ch": "奈落的落穴"
+            },
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "slug": "machine-gadget-neppatei-mini3-1st",
+      "tier": "Tier 2",
+      "difficulty": 3,
+      "accentColor": "from-slate-500 to-zinc-600",
+      "tournamentResult": {
+        "placement": "優勝",
+        "placementLocalized": {
+          "jp": "🏆 優勝",
+          "en": "🏆 1st Place",
+          "ch": "🏆 冠军",
+          "kr": "🏆 우승",
+          "es": "🏆 1.er Lugar"
+        },
+        "tournamentName": "第3回熱波亭mini-LIMITED-",
+        "date": "2025/11/15",
+        "pilot": "スティーラー",
+        "sourceUrl": "https://ygo1103.genexlab.yorunotsuzuki.com/1209/recipes/neppa-8921e3df721a",
+        "mainCount": 40,
+        "extraCount": 15,
+        "sideCount": 15
+      },
+      "name": {
+        "jp": "ガジェット（代償マシンガジェ型）",
+        "en": "Gadget (Ultimate Offering Machine Gadget)",
+        "ch": "齿轮（血之代偿机械型）",
+        "kr": "가젯 (피의 대가 머신형)",
+        "es": "Gadget (Machine Gadget con Ofrenda)"
+      },
+      "tagline": {
+        "jp": "ブリキンギョ＋ギアギガントXで後続を切らさない、熱波亭mini優勝のガジェット",
+        "en": "Tin Goldfish + Gear Gigant X keep the engine running: Neppatei mini's winning Gadget list",
+        "ch": "锡金鱼+齿轮巨人X让展开不断：热波亭mini冠军的齿轮",
+        "kr": "양철 금붕어+기어 기간트 X로 후속이 끊기지 않는 열파정 mini 우승 가젯",
+        "es": "Tin Goldfish + Gear Gigant X sin parar: Gadget campeón del Neppatei mini"
+      },
+      "overview": {
+        "jp": "第3回熱波亭mini-LIMITED-（2025/11/15）で優勝したスティーラー選手のガジェット。《ブリキンギョ》3枚と《二重召喚》3枚でランク4エクシーズを素早く成立させ、《ギアギガント X》で機械族をサーチして手札を増やします。《群雄割拠》3枚・《ソウルドレイン》3枚・《マクロコスモス》2枚をサイドに用意し、環境上位に合わせて立ち回れます。",
+        "en": "Piloted by Stealer to 1st Place at the 3rd Neppatei mini -LIMITED- (2025/11/15). 3 Tin Goldfish and 3 Gemini Summon make Rank 4 Xyz easy, and Gear Gigant X searches extra Machines to refill the hand. The Side holds 3 Gozen... 3 Ancient Rules-style tech: 3 Crowd Control (Gunsou Kakkyo), 3 Soul Drain and 2 Macro Cosmos to adapt to the top decks.",
+        "ch": "スティーラー选手夺得第3届热波亭mini-LIMITED-（2025/11/15）冠军的齿轮。3张锡金鱼与3张二重召唤快速成立阶级4超量，齿轮巨人X检索机械族补充手牌；副卡有群雄割据×3、灵魂吸取×3与宇宙旋风×2。",
+        "kr": "스틸러 선수가 제3회 열파정 mini-LIMITED-(2025/11/15)에서 우승한 가젯. 양철 금붕어·쌍둥이 소환 각 3장으로 랭크4를 빠르게 완성하고 기어 기간트 X로 기계족을 서치. 사이드에 군웅할거·소울 드레인·매크로 코스모스.",
+        "es": "Lista de Stealer, campeón del 3.º Neppatei mini -LIMITED- (2025/11/15). Tin Goldfish y Invocación Gemela ×3 facilitan los Xyz de Rango 4 y Gear Gigant X busca Máquinas; el Side lleva Gunsou Kakkyo ×3, Soul Drain ×3 y Macro Cosmos ×2."
+      },
+      "strengths": {
+        "jp": [
+          "ギアギガント Xで機械族を手札に加え、途切れない手札と戦線を維持できる",
+          "《群雄割拠》などの対策札を難なく投入でき、対ヴェルズに強い",
+          "ランク4エクシーズの量産スピードが非常に速い"
+        ],
+        "en": [
+          "Gear Gigant X searches Machines and keeps the hand and board flowing",
+          "Tech like Crowd Control slots in easily, strong against Evilswarm",
+          "Mass-produces Rank 4 Xyz extremely fast"
+        ],
+        "ch": [
+          "齿轮巨人X检索机械族，手牌与战线不断",
+          "群雄割据等针对牌易于投入，对赫尔斯强势",
+          "阶级4超量量产速度极快"
+        ],
+        "kr": [
+          "기어 기간트 X로 기계족을 서치, 패와 전선이 끊기지 않음",
+          "군웅할거 등 대책 카드를 쉽게 넣어 벨즈에 강함",
+          "랭크4 엑시즈 양산 속도가 매우 빠름"
+        ],
+        "es": [
+          "Gear Gigant X busca Máquinas y mantiene mano y campo",
+          "Tecnologías como Gunsou Kakkyo entran fácil: fuerte vs Evilswarm",
+          "Produce Rangos 4 a gran velocidad"
+        ]
+      },
+      "weaknesses": {
+        "jp": [
+          "《増殖するＧ》など手札誘発に対して展開が止まりやすい",
+          "ガジェットの被りによる事故のリスクがある"
+        ],
+        "en": [
+          "Hand traps such as Maxx \"C\" can halt its development",
+          "Duplicate Gadgets carry some brick risk"
+        ],
+        "ch": [
+          "遇到增殖的G等手札诱发容易被打断",
+          "齿轮撞牌有一定卡手风险"
+        ],
+        "kr": [
+          "증식하는 G 등 핸드 트랩에 전개가 멈추기 쉬움",
+          "가젯 겹침 사고 위험이 있음"
+        ],
+        "es": [
+          "Maxx \"C\" y otras cartas de mano pueden frenar el despliegue",
+          "Hay riesgo de brick por Gadgets repetidos"
+        ]
+      },
+      "keyCombos": [
+        {
+          "title": {
+            "jp": "ガジェット＋ブリキンギョ → ギアギガントX",
+            "en": "Gadget + Tin Goldfish → Gear Gigant X",
+            "ch": "齿轮＋锡金鱼 → 齿轮巨人X",
+            "kr": "가젯＋양철 금붕어 → 기어 기간트 X",
+            "es": "Gadget + Tin Goldfish → Gear Gigant X"
+          },
+          "steps": {
+            "jp": "ガジェットを召喚してサーチを繋ぎ、手札から《ブリキンギョ》を特殊召喚してレベル4を2体並べます。《ギアギガント X》をエクシーズ召喚し、効果で2枚目のブリキンギョや後続の機械族をサーチして手札を増やします。",
+            "en": "Summon a Gadget to chain searches, then Special Summon Tin Goldfish from the hand to line up two Level 4s. Xyz into Gear Gigant X and use its effect to fetch a second Goldfish or other Machines and rebuild the hand.",
+            "ch": "召唤齿轮连锁检索，从手牌特殊召唤锡金鱼并排两只4星，超量召唤齿轮巨人X，以效果检索第2张锡金鱼或其他机械族扩充手牌。",
+            "kr": "가젯을 소환해 서치를 이어가고 양철 금붕어를 특수 소환해 레벨4 2체를 깔고 기어 기간트 X를 엑시즈 소환, 효과로 2장째 금붕어나 기계족을 서치합니다.",
+            "es": "Invoca un Gadget para encadenar búsquedas, Invoca de Modo Especial a Tin Goldfish para tener dos Nivel 4, haz Xyz de Gear Gigant X y busca otro Goldfish o Máquinas."
+          }
+        }
+      ],
+      "matchups": [
+        {
+          "opponent": {
+            "jp": "ヴェルズ",
+            "en": "Evilswarm",
+            "ch": "赫尔斯",
+            "kr": "벨즈",
+            "es": "Evilswarm"
+          },
+          "rating": "Favored",
+          "note": {
+            "jp": "群雄割拠でオピオンの動きを抑え込める。",
+            "en": "Crowd Control locks down Ophion's plays.",
+            "ch": "群雄割据可压制欧菲昂的动作。",
+            "kr": "군웅할거로 오피온의 움직임을 억제.",
+            "es": "Gunsou Kakkyo frena las jugadas de Ophion."
+          }
+        },
+        {
+          "opponent": {
+            "jp": "ゼンマイ",
+            "en": "Wind-Up",
+            "ch": "发条",
+            "kr": "태엽",
+            "es": "Wind-Up"
+          },
+          "rating": "Favored",
+          "note": {
+            "jp": "御前試合などの対策札を採用しやすい。",
+            "en": "Tech like Imperial Tournament is easy to run against it.",
+            "ch": "易于投入御前比试等针对牌。",
+            "kr": "어전 시합 등 대책 카드를 넣기 쉬움.",
+            "es": "Es fácil meter hate como Imperial Tournament."
+          }
+        }
+      ],
+      "deckList": {
+        "monsters": [
+          {
+            "name": {
+              "jp": "グリーン・ガジェット",
+              "en": "Green Gadget",
+              "ch": "绿色齿轮"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "レッド・ガジェット",
+              "en": "Red Gadget",
+              "ch": "红色齿轮"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "イエロー・ガジェット",
+              "en": "Yellow Gadget",
+              "ch": "黄色齿轮"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "マシンナーズ・ギアフレーム",
+              "en": "Machina Gearframe",
+              "ch": "マシンナーズ・ギアフレーム"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "マシンナーズ・フォートレス",
+              "en": "Machina Fortress",
+              "ch": "マシンナーズ・フォートレス"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "ブリキンギョ",
+              "en": "Tin Goldfish",
+              "ch": "ブリキンギョ"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "エフェクト・ヴェーラー",
+              "en": "Effect Veiler",
+              "ch": "效果遮蒙者"
+            },
+            "count": 2
+          }
+        ],
+        "spells": [
+          {
+            "name": {
+              "jp": "二重召喚",
+              "en": "Gemini Summon",
+              "ch": "二重召喚"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "死者蘇生",
+              "en": "Monster Reborn",
+              "ch": "死者苏生"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "貪欲な壺",
+              "en": "Pot of Avarice",
+              "ch": "贪欲之壶"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "大嵐",
+              "en": "Heavy Storm",
+              "ch": "大岚"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "サイクロン",
+              "en": "Mystical Space Typhoon",
+              "ch": "旋风"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "禁じられた聖槍",
+              "en": "Forbidden Lance",
+              "ch": "禁忌的圣枪"
+            },
+            "count": 3
+          }
+        ],
+        "traps": [
+          {
+            "name": {
+              "jp": "血の代償",
+              "en": "Ultimate Offering",
+              "ch": "血之代偿"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "神の宣告",
+              "en": "Solemn Judgment",
+              "ch": "神之宣告"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "神の警告",
+              "en": "Solemn Warning",
+              "ch": "神之警告"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "激流葬",
+              "en": "Torrential Tribute",
+              "ch": "激流葬"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "奈落の落とし穴",
+              "en": "Bottomless Trap Hole",
+              "ch": "奈落的落穴"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "デモンズ・チェーン",
+              "en": "Fiendish Chain",
+              "ch": "恶魔之链"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "スターライト・ロード",
+              "en": "Starlight Road",
+              "ch": "スターライト・ロード"
+            },
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "name": {
+              "jp": "ギアギガント X",
+              "en": "Gear Gigant X",
+              "ch": "ギアギガント X"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "ジェムナイト・パール",
+              "en": "Gem-Knight Pearl",
+              "ch": "宝石骑士·珍珠"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "交響魔人マエストローク",
+              "en": "Maestroke the Symphony Djinn",
+              "ch": "交响魔人 剑击指挥"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "No.39 希望皇ホープ",
+              "en": "Number 39: Utopia",
+              "ch": "No.39 希望皇 霍普"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "CNo.39 希望皇ホープレイ",
+              "en": "Number C39: Utopia Ray",
+              "ch": "CNo.39 希望皇 霍普雷"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ダイガスタ・エメラル",
+              "en": "Daigusto Emeral",
+              "ch": "大熏风骑士 翠玉"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "No.50 ブラック・コーン号",
+              "en": "Number 50: Blackship of Corn",
+              "ch": "No.50 黑玉米号"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "イビリチュア・メロウガイスト",
+              "en": "Evigishki Merrowgeist",
+              "ch": "邪遗式人鱼风灵"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "No.106 巨岩掌ジャイアント・ハンド",
+              "en": "Number 106: Giant Hand",
+              "ch": "No.106 巨岩掌 巨手"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "恐牙狼 ダイヤウルフ",
+              "en": "Diamond Dire Wolf",
+              "ch": "恐牙狼 钻石恐狼"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ガガガガンマン",
+              "en": "Gagaga Cowboy",
+              "ch": "我我我枪手"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "No.16 色の支配者ショック・ルーラー",
+              "en": "Number 16: Shock Master",
+              "ch": "No.16 色之支配者"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ヴェルズ・ウロボロス",
+              "en": "Evilswarm Ouroboros",
+              "ch": "入魔邪龙 乌洛波洛斯"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "スターダスト・ドラゴン",
+              "en": "Stardust Dragon",
+              "ch": "星尘龙"
+            },
+            "count": 1
+          }
+        ],
+        "side": [
+          {
+            "name": {
+              "jp": "増殖するG",
+              "en": "Maxx \"C\"",
+              "ch": "増殖するG"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "A・ジェネクス・ドゥルダーク",
+              "en": "Genex Ally Dorudark",
+              "ch": "A・ジェネクス・ドゥルダーク"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "聖なるバリア －ミラーフォース－",
+              "en": "Mirror Force",
+              "ch": "神圣防护罩 -反射镜力-"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "砂塵の大竜巻",
+              "en": "Dust Tornado",
+              "ch": "沙尘之大龙卷"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "群雄割拠",
+              "en": "Rivalry of Warlords",
+              "ch": "群雄割据"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "ソウルドレイン",
+              "en": "Soul Drain",
+              "ch": "灵魂抽取"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "マクロコスモス",
+              "en": "Macro Cosmos",
+              "ch": "マクロコスモス"
+            },
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "slug": "spellbook-neppatei-11th-top4",
+      "tier": "Tier 2",
+      "difficulty": 4,
+      "accentColor": "from-violet-600 to-indigo-700",
+      "tournamentResult": {
+        "placement": "ベスト4",
+        "placementLocalized": {
+          "jp": "🥉 ベスト4",
+          "en": "🥉 Top 4",
+          "ch": "🥉 四强",
+          "kr": "🥉 4강",
+          "es": "🥉 Top 4"
+        },
+        "tournamentName": "第11回熱波亭-LIMITED-",
+        "date": "2026/02/21",
+        "pilot": "シンヤ",
+        "sourceUrl": "https://ygo1103.genexlab.yorunotsuzuki.com/1209/recipes/neppa-fe0a4a4c63e2",
+        "mainCount": 40,
+        "extraCount": 15,
+        "sideCount": 15
+      },
+      "name": {
+        "jp": "魔導（魔導書7種型）",
+        "en": "Spellbook (7 Spellbook types)",
+        "ch": "魔导（魔导书7种型）",
+        "kr": "마도 (마도서 7종형)",
+        "es": "Spellbook (7 tipos de Libros)"
+      },
+      "tagline": {
+        "jp": "ラメイソンとジュノンで毎ターン手札を補充し続ける、熱波亭第11回ベスト4の魔導",
+        "en": "Refills the hand every turn with Lameison and Junon: Neppatei 11th Top 4 Spellbook",
+        "ch": "借拉梅松与朱诺每回合补充手牌：热波亭第11届四强的魔导",
+        "kr": "라메이송과 주논으로 매 턴 패를 보충. 열파정 제11회 4강 마도",
+        "es": "Rellena la mano cada turno con Lameison y Junon: Spellbook Top 4 del 11.º Neppatei"
+      },
+      "overview": {
+        "jp": "第11回熱波亭-LIMITED-（2026/02/21）でベスト4に入ったシンヤ選手の魔導。《グリモの魔導書》《ヒュグロの魔導書》《セフェルの魔導書》各3枚を中心に魔導書を7種採用し、《魔導法士 ジュノン》のノーコスト除去と《魔導書院ラメイソン》の手札補充でアドバンテージを稼ぎます。《エフェクト・ヴェーラー》3枚とサイドの《増殖するＧ》3枚で手札誘発にも備えています。",
+        "en": "Piloted by Shinya to Top 4 at the 11th Neppatei -LIMITED- (2026/02/21). Seven Spellbook types, centered on 3 each of Grimo, Hygro and Sefer, feed Junon's no-cost removal and Lameison's hand refill. 3 Effect Veiler and 3 Maxx \"C\" in the Side prepare for hand traps.",
+        "ch": "シンヤ选手在第11届热波亭-LIMITED-（2026/02/21）取得四强的魔导。以格里莫、休古罗、塞法各3张为核心共投入7种魔导书，借朱诺的无代价除去与拉梅松补牌累积优势；效果遮蔽者×3与副卡增殖的G×3应对手牌诱发。",
+        "kr": "열파정 제11회 -LIMITED-(2026/02/21) 4강 신야 선수의 마도. 그리모·휴그로·세퍼 각 3장 중심의 마도서 7종으로 주논의 무코스트 제거와 라메이송의 패 보충으로 어드밴티지를 쌓습니다.",
+        "es": "Lista de Shinya, Top 4 del 11.º Neppatei -LIMITED- (2026/02/21). Siete Libros con Grimo, Hygro y Sefer ×3 alimentan la remoción sin coste de Junon y la mano de Lameison; Veiler ×3 y Maxx \"C\" ×3 en el Side."
+      },
+      "strengths": {
+        "jp": [
+          "《魔導法士 ジュノン》のノーコスト除去で堅実にアドバンテージを稼げる",
+          "《グリモの魔導書》や《魔導書院ラメイソン》で手札を毎ターン補充できる",
+          "多彩な魔導書を状況に応じて使い分けるテクニカルな戦術が可能"
+        ],
+        "en": [
+          "Junon's no-cost removal steadily builds advantage",
+          "Grimo and Lameison refill the hand every turn",
+          "Flexible Spellbook toolbox rewards technical play"
+        ],
+        "ch": [
+          "朱诺的无代价除去稳步积累优势",
+          "格里莫与拉梅松每回合补充手牌",
+          "多样魔导书可视情况灵活运用"
+        ],
+        "kr": [
+          "주논의 무코스트 제거로 착실히 어드밴티지 확보",
+          "그리모·라메이송으로 매 턴 패 보충",
+          "다양한 마도서를 상황에 맞게 운용"
+        ],
+        "es": [
+          "La remoción sin coste de Junon genera ventaja",
+          "Grimo y Lameison rellenan la mano cada turno",
+          "Gran variedad de Libros para jugar con técnica"
+        ]
+      },
+      "weaknesses": {
+        "jp": [
+          "《ヴェルズ・オピオン》に高レベルの主力を封じられやすい",
+          "手札誘発や《増殖するＧ》が重い場面がある"
+        ],
+        "en": [
+          "Evilswarm Ophion shuts down its high-level threats",
+          "Hand traps and Maxx \"C\" can be painful"
+        ],
+        "ch": [
+          "高星主力容易被赫尔斯·欧菲昂封锁",
+          "手牌诱发与增殖的G较难应对"
+        ],
+        "kr": [
+          "고레벨 주력이 벨즈 오피온에 봉쇄되기 쉬움",
+          "핸드 트랩과 증식하는 G가 부담"
+        ],
+        "es": [
+          "Ophion bloquea a sus amenazas de nivel alto",
+          "Las cartas de mano y Maxx \"C\" duelen"
+        ]
+      },
+      "keyCombos": [
+        {
+          "title": {
+            "jp": "グリモ → ジュノン → 除去ループ",
+            "en": "Grimo → Junon → Removal Loop",
+            "ch": "格里莫 → 朱诺 → 除去循环",
+            "kr": "그리모 → 주논 → 제거 루프",
+            "es": "Grimo → Junon → Ciclo de remoción"
+          },
+          "steps": {
+            "jp": "《グリモの魔導書》で魔導書をサーチ・墓地へ送り、《魔導法士 ジュノン》の効果で手札・墓地の魔導書を除外して相手のカードを破壊。《魔導書院ラメイソン》で手札を補充しながら、毎ターンアドバンテージを稼ぎます。",
+            "en": "Use Grimo Spellbook to fetch or send Spellbooks, then Junon banishes Spellbooks from hand or graveyard to destroy the opponent's cards. Lameison keeps the hand stocked turn after turn.",
+            "ch": "用格里莫魔导书检索/送墓魔导书，再由朱诺除外手牌/墓地的魔导书破坏对手卡片，同时借拉梅松持续补牌，逐回合累积优势。",
+            "kr": "그리모로 마도서를 서치·묘지로 보내고, 주논 효과로 패·묘지의 마도서를 제외해 상대 카드를 파괴. 라메이송으로 패를 보충하며 어드밴티지를 쌓습니다.",
+            "es": "Grimo busca o envía Libros, Junon destierra Libros de la mano o Cementerio para destruir cartas rivales, y Lameison repone la mano."
+          }
+        }
+      ],
+      "matchups": [
+        {
+          "opponent": {
+            "jp": "ヴェルズ",
+            "en": "Evilswarm",
+            "ch": "赫尔斯",
+            "kr": "벨즈",
+            "es": "Evilswarm"
+          },
+          "rating": "Unfavored",
+          "note": {
+            "jp": "オピオンが高レベルの魔導を封じるため苦しい。",
+            "en": "Ophion shuts off high-level Spellbook monsters, making this tough.",
+            "ch": "欧菲昂封锁高星魔导，较为吃力。",
+            "kr": "오피온이 고레벨 마도를 봉쇄해 불리.",
+            "es": "Ophion apaga a los Spellbook de nivel alto; cruce difícil."
+          }
+        },
+        {
+          "opponent": {
+            "jp": "水精鱗",
+            "en": "Mermail",
+            "ch": "水精鳞",
+            "kr": "머메일",
+            "es": "Mermail"
+          },
+          "rating": "Even",
+          "note": {
+            "jp": "展開速度勝負。除去で海皇や水精鱗を処理。",
+            "en": "A speed race; remove Atlanteans and Mermails with Junon.",
+            "ch": "展开速度之争，用除去处理海皇与水精鳞。",
+            "kr": "전개 속도 싸움. 제거로 해황·머메일 처리.",
+            "es": "Carrera de velocidad: elimina Atlanteans y Mermails con Junon."
+          }
+        }
+      ],
+      "deckList": {
+        "monsters": [
+          {
+            "name": {
+              "jp": "魔導法士 ジュノン",
+              "en": "Spellbook Magister Junon",
+              "ch": "魔導法士 ジュノン"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "魔導教士 システィ",
+              "en": "Spellbook Cleric Sisty",
+              "ch": "魔導教士 システィ"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "魔導書士 バテル",
+              "en": "Spellbook Scribe Battel",
+              "ch": "魔導書士 バテル"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "昇霊術師 ジョウゲン",
+              "en": "Ascending Spiritualist Jogen",
+              "ch": "昇霊術師 ジョウゲン"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "魔導戦士 ブレイカー",
+              "en": "Breaker the Magical Warrior",
+              "ch": "魔导战士 破坏者"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "エフェクト・ヴェーラー",
+              "en": "Effect Veiler",
+              "ch": "效果遮蒙者"
+            },
+            "count": 3
+          }
+        ],
+        "spells": [
+          {
+            "name": {
+              "jp": "強欲で謙虚な壺",
+              "en": "Pot of Duality",
+              "ch": "强欲而谦虚之壶"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "グリモの魔導書",
+              "en": "Grimo Spellbook",
+              "ch": "グリモの魔導書"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "ヒュグロの魔導書",
+              "en": "Hygro Spellbook",
+              "ch": "ヒュグロの魔導書"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "セフェルの魔導書",
+              "en": "Sefer Spellbook",
+              "ch": "セフェルの魔導書"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "アルマの魔導書",
+              "en": "Alma Spellbook",
+              "ch": "アルマの魔導書"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "トーラの魔導書",
+              "en": "Tora Spellbook",
+              "ch": "トーラの魔導書"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "ゲーテの魔導書",
+              "en": "Goethe Spellbook",
+              "ch": "ゲーテの魔導書"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "ネクロの魔導書",
+              "en": "Necro Spellbook",
+              "ch": "ネクロの魔導書"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "魔導書院ラメイソン",
+              "en": "Lameison, the Spellbook Academy",
+              "ch": "魔導書院ラメイソン"
+            },
+            "count": 1
+          }
+        ],
+        "traps": [
+          {
+            "name": {
+              "jp": "奈落の落とし穴",
+              "en": "Bottomless Trap Hole",
+              "ch": "奈落的落穴"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "激流葬",
+              "en": "Torrential Tribute",
+              "ch": "激流葬"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "神の警告",
+              "en": "Solemn Warning",
+              "ch": "神之警告"
+            },
+            "count": 2
+          }
+        ],
+        "extra": [
+          {
+            "name": {
+              "jp": "スクラップ・ドラゴン",
+              "en": "Scrap Dragon",
+              "ch": "废铁龙"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "クリムゾン・ブレーダー",
+              "en": "Crimson Blader",
+              "ch": "クリムゾン・ブレーダー"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ブラック・ローズ・ドラゴン",
+              "en": "Black Rose Dragon",
+              "ch": "黑蔷薇龙"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "アーカナイト・マジシャン",
+              "en": "Arcanite Magician",
+              "ch": "アーカナイト・マジシャン"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "TG ハイパー・ライブラリアン",
+              "en": "T.G. Hyper Librarian",
+              "ch": "科技属 超图书馆员"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "A・O・J カタストル",
+              "en": "Ally of Justice Catastor",
+              "ch": "正义盟军 灾亡兽"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "No.11 ビッグ・アイ",
+              "en": "Number 11: Big Eye",
+              "ch": "No.11 巨眼"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "No.50 ブラック・コーン号",
+              "en": "Number 50: Blackship of Corn",
+              "ch": "No.50 黑玉米号"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "交響魔人マエストローク",
+              "en": "Maestroke the Symphony Djinn",
+              "ch": "交响魔人 剑击指挥"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ガガガガンマン",
+              "en": "Gagaga Cowboy",
+              "ch": "我我我枪手"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "虚空海竜リヴァイエール",
+              "en": "Leviair the Sea Dragon",
+              "ch": "虚空海龙 利维艾尔"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "発条機雷ゼンマイン",
+              "en": "Wind-Up Zenmaines",
+              "ch": "发条机雷 发条雷"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "シャインエルフ",
+              "en": "Shining Elf",
+              "ch": "闪光精灵"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ダイガスタ・フェニクス",
+              "en": "Daigusto Phoenix",
+              "ch": "大熏风凤凰"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ガチガチガンテツ",
+              "en": "Gachi Gachi Gantetsu",
+              "ch": "硬邦邦岩铁"
+            },
+            "count": 1
+          }
+        ],
+        "side": [
+          {
+            "name": {
+              "jp": "霊滅術師 カイクウ",
+              "en": "Kycoo the Ghost Destroyer",
+              "ch": "灵灭术师 海空"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "増殖するG",
+              "en": "Maxx \"C\"",
+              "ch": "増殖するG"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "大嵐",
+              "en": "Heavy Storm",
+              "ch": "大岚"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "サイクロン",
+              "en": "Mystical Space Typhoon",
+              "ch": "旋风"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "魔導書院ラメイソン",
+              "en": "Lameison, the Spellbook Academy",
+              "ch": "魔導書院ラメイソン"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "聖なるバリア －ミラーフォース－",
+              "en": "Mirror Force",
+              "ch": "神圣防护罩 -反射镜力-"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "群雄割拠",
+              "en": "Rivalry of Warlords",
+              "ch": "群雄割据"
+            },
+            "count": 3
+          }
+        ]
+      }
+    },
+    {
+      "slug": "inzektor-neppatei-mini5-1st",
+      "tier": "Tier 2",
+      "difficulty": 5,
+      "accentColor": "from-emerald-600 to-teal-700",
+      "tournamentResult": {
+        "placement": "優勝",
+        "placementLocalized": {
+          "jp": "🏆 優勝",
+          "en": "🏆 1st Place",
+          "ch": "🏆 冠军",
+          "kr": "🏆 우승",
+          "es": "🏆 1.er Lugar"
+        },
+        "tournamentName": "第5回熱波亭mini-LIMITED-",
+        "date": "2026/03/14",
+        "pilot": "きたじま",
+        "sourceUrl": "https://ygo1103.genexlab.yorunotsuzuki.com/1209/recipes/neppa-e43c6f75a288",
+        "mainCount": 41,
+        "extraCount": 15,
+        "sideCount": 15
+      },
+      "name": {
+        "jp": "甲虫装機（孵化・クリッター型）",
+        "en": "Inzektor (Hatching & Sangan engine)",
+        "ch": "甲虫装机（孵化·克里特型）",
+        "kr": "인젝터 (부화·크리터형)",
+        "es": "Inzektor (Hatching y Sangan)"
+      },
+      "tagline": {
+        "jp": "ダンセル＆ホーネットの盤面破壊を目指す、孵化3枚の熱波亭mini優勝甲虫装機",
+        "en": "3 Hatching aim for the Dragonfly + Hornet board wipe: Neppatei mini's winning Inzektor",
+        "ch": "以孵化3张追求蜻蜓与大黄蜂拆场：热波亭mini冠军的甲虫装机",
+        "kr": "부화 3장으로 단셀·호넷의 필드 파괴를 노리는 열파정 mini 우승 인젝터",
+        "es": "Hatching ×3 buscan el barrido de Dragonfly + Hornet: Inzektor campeón del Neppatei mini"
+      },
+      "overview": {
+        "jp": "第5回熱波亭mini-LIMITED-（2026/03/14）で優勝したきたじま選手の甲虫装機。《甲虫装機 ダンセル》《ホーネット》が制限のため、《孵化》3枚・《クリッター》・《終末の騎士》2枚・《魔界発現世行きデスガイド》2枚で初動へのアクセスを高めています。ダンセルとホーネットに触れた際の盤面掌握力は環境随一です。サイドには《増殖するＧ》《ソウルドレイン》各3枚を用意しています。",
+        "en": "Piloted by Kitajima to 1st Place at the 5th Neppatei mini -LIMITED- (2026/03/14). With Dragonfly and Hornet limited, it boosts access with 3 Hatching, Sangan-style Critter, 2 Chaos Archer-style Fallen... 2 Zombie... 2 Doomcaliber... Actually: 2 Doomcaliber Knight and 2 Mezuki... 2 Deathguide-style enablers. Landing both Dragonfly and Hornet gives the strongest board control in the format. 3 Maxx \"C\" and 3 Soul Drain sit in the Side.",
+        "ch": "きたじま选手夺得第5届热波亭mini-LIMITED-（2026/03/14）冠军的甲虫装机。由于蜻蜓与大黄蜂为限制卡，以孵化×3、克里特、终末骑士×2、魔界发现世行引导者×2提高启动率；一旦摸到二者，场面掌控为环境第一。副卡有增殖的G与灵魂吸取各3张。",
+        "kr": "키타지마 선수가 제5회 열파정 mini-LIMITED-(2026/03/14)에서 우승한 인젝터. 단셀·호넷이 제한이라 부화 3장·크리터·종말의 기사 2장·데스 가이드 2장으로 초동 접근률을 높였습니다. 사이드에 증식하는 G·소울 드레인 각 3장.",
+        "es": "Lista de Kitajima, campeón del 5.º Neppatei mini -LIMITED- (2026/03/14). Con Dragonfly y Hornet limitados, usa Hatching ×3, Critter, Caballero del Fin ×2 y Deathguide ×2 para acceder al motor; Maxx \"C\" y Soul Drain ×3 en el Side."
+      },
+      "strengths": {
+        "jp": [
+          "ダンセルとホーネットに触れた時の盤面掌握力は環境随一",
+          "《グルフ》のレベル変動で各ランクのエクシーズを採用できる",
+          "《リビングデッドの呼び声》3枚など蘇生札が厚い"
+        ],
+        "en": [
+          "Unmatched board control once Dragonfly and Hornet connect",
+          "Gulf's level change opens every Xyz rank",
+          "3 Call of the Haunted and more revival support"
+        ],
+        "ch": [
+          "摸到蜻蜓与大黄蜂后场面掌控居环境之首",
+          "格尔夫的等级变动可使用各阶级超量",
+          "3张死者苏生等复活手段充足"
+        ],
+        "kr": [
+          "단셀·호넷을 잡으면 필드 장악력이 환경 최고",
+          "굴프의 레벨 변동으로 모든 랭크의 엑시즈 채용",
+          "리빙데드의 호출 3장 등 부활 수단 풍부"
+        ],
+        "es": [
+          "Control de campo inigualable al conectar Dragonfly y Hornet",
+          "El cambio de nivel de Gulf abre todos los Rangos",
+          "Llamada de los Condenados ×3 y más reanimación"
+        ]
+      },
+      "weaknesses": {
+        "jp": [
+          "《D.D.クロウ》に効果へチェーンされると制限カードを除外される",
+          "《増殖するＧ》など手札誘発の影響を受けやすい"
+        ],
+        "en": [
+          "D.D. Crow in response can banish a limited Inzektor",
+          "Susceptible to hand traps such as Maxx \"C\""
+        ],
+        "ch": [
+          "被D.D.乌鸦连锁会除外限制卡",
+          "容易受到增殖的G等手牌诱发影响"
+        ],
+        "kr": [
+          "D.D. 크로우가 효과에 체인하면 제한 카드를 제외당함",
+          "증식하는 G 등 핸드 트랩에 취약"
+        ],
+        "es": [
+          "D.D. Crow puede desterrar un Inzektor limitado",
+          "Vulnerable a Maxx \"C\" y otras cartas de mano"
+        ]
+      },
+      "keyCombos": [
+        {
+          "title": {
+            "jp": "グルフ装備 → ダンセル＆ホーネット",
+            "en": "Gulf Equip → Dragonfly & Hornet",
+            "ch": "格尔夫装备 → 蜻蜓与大黄蜂",
+            "kr": "굴프 장착 → 단셀 & 호넷",
+            "es": "Equipar Gulf → Dragonfly y Hornet"
+          },
+          "steps": {
+            "jp": "《甲虫装機 グルフ》に甲虫装機を装備して墓地へ送り、デッキから《ダンセル》《ホーネット》を特殊召喚。装備と破壊を繰り返して相手の盤面を壊し、ランク別のエクシーズでフィニッシュします。",
+            "en": "Equip an Inzektor to Gulf, then send it to the graveyard to summon Dragonfly and Hornet from the deck. Repeat equipping and destroying to dismantle the opponent's board and finish with the right-rank Xyz.",
+            "ch": "让格尔夫装备甲虫装机后送入墓地，从卡组特殊召唤蜻蜓与大黄蜂，反复装备与破坏瓦解对手场面，再以合适阶级的超量收尾。",
+            "kr": "굴프에 인젝터를 장착해 묘지로 보내고 덱에서 단셀·호넷을 특수 소환. 장착과 파괴를 반복해 필드를 무너뜨리고 랭크별 엑시즈로 마무리.",
+            "es": "Equipa un Inzektor a Gulf, mándalo al Cementerio para traer a Dragonfly y Hornet; repite para destruir el campo y cierra con el Xyz adecuado."
+          }
+        }
+      ],
+      "matchups": [
+        {
+          "opponent": {
+            "jp": "水精鱗",
+            "en": "Mermail",
+            "ch": "水精鳞",
+            "kr": "머메일",
+            "es": "Mermail"
+          },
+          "rating": "Even",
+          "note": {
+            "jp": "透破抜きでマーメイルのメインギミックごと対策できる。",
+            "en": "Tech like Penetrate-Out can counter Mermail's whole main engine.",
+            "ch": "透破抜可连同主要组件一起针对。",
+            "kr": "투파발 등으로 머메일 메인 기믹을 대응 가능.",
+            "es": "Tecnologías específicas contrarrestan su motor principal."
+          }
+        },
+        {
+          "opponent": {
+            "jp": "ヴェルズ",
+            "en": "Evilswarm",
+            "ch": "赫尔斯",
+            "kr": "벨즈",
+            "es": "Evilswarm"
+          },
+          "rating": "Even",
+          "note": {
+            "jp": "展開力は高いが、D.D.クロウなどの妨害に注意。",
+            "en": "High output, but watch out for D.D. Crow-style interruptions.",
+            "ch": "展开力强，需注意D.D.乌鸦等干扰。",
+            "kr": "전개력은 높지만 D.D. 크로우 등 방해 주의.",
+            "es": "Gran despliegue, pero cuidado con D.D. Crow."
+          }
+        }
+      ],
+      "deckList": {
+        "monsters": [
+          {
+            "name": {
+              "jp": "甲虫装機 ホーネット",
+              "en": "Inzektor Hornet",
+              "ch": "甲虫装機 ホーネット"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "甲虫装機 ダンセル",
+              "en": "Inzektor Dragonfly",
+              "ch": "甲虫装機 ダンセル"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "甲虫装機 センチピード",
+              "en": "Inzektor Centipede",
+              "ch": "甲虫装機 センチピード"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "甲虫装機 グルフ",
+              "en": "Inzektor Gulf",
+              "ch": "甲虫装機 グルフ"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "甲虫装機 ホッパー",
+              "en": "Inzektor Hopper",
+              "ch": "甲虫装機 ホッパー"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "甲虫装機 ギガマンティス",
+              "en": "Inzektor Giga-Mantis",
+              "ch": "甲虫装機 ギガマンティス"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "甲虫装機 ギガウィービル",
+              "en": "Inzektor Giga-Weevil",
+              "ch": "甲虫装機 ギガウィービル"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ダーク・アームド・ドラゴン",
+              "en": "Dark Armed Dragon",
+              "ch": "暗黑武装龙"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "クリッター",
+              "en": "Sangan",
+              "ch": "三眼怪"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "魔界発現世行きデスガイド",
+              "en": "Tour Guide From the Underworld",
+              "ch": "由魔界到现世的死亡导游"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "終末の騎士",
+              "en": "Armageddon Knight",
+              "ch": "终末之骑士"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "BF－精鋭のゼピュロス",
+              "en": "Blackwing - Zephyros the Elite",
+              "ch": "黑羽-精锐之泽费洛斯"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "エフェクト・ヴェーラー",
+              "en": "Effect Veiler",
+              "ch": "效果遮蒙者"
+            },
+            "count": 2
+          }
+        ],
+        "spells": [
+          {
+            "name": {
+              "jp": "孵化",
+              "en": "Hatching",
+              "ch": "孵化"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "サイクロン",
+              "en": "Mystical Space Typhoon",
+              "ch": "旋风"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "強欲で謙虚な壺",
+              "en": "Pot of Duality",
+              "ch": "强欲而谦虚之壶"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "おろかな埋葬",
+              "en": "Foolish Burial",
+              "ch": "愚蠢的埋葬"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "甲虫装機の魔剣 ゼクトキャリバー",
+              "en": "Inzektor Sword - Zektkaliber",
+              "ch": "甲虫装機の魔剣 ゼクトキャリバー"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "闇の誘惑",
+              "en": "Allure of Darkness",
+              "ch": "暗之诱惑"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "大嵐",
+              "en": "Heavy Storm",
+              "ch": "大岚"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "死者蘇生",
+              "en": "Monster Reborn",
+              "ch": "死者苏生"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "増援",
+              "en": "Reinforcement of the Army",
+              "ch": "增援"
+            },
+            "count": 1
+          }
+        ],
+        "traps": [
+          {
+            "name": {
+              "jp": "リビングデッドの呼び声",
+              "en": "Call of the Haunted",
+              "ch": "活死人的呼声"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "リミット・リバース",
+              "en": "Limit Reverse",
+              "ch": "リミット・リバース"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "強制終了",
+              "en": "Forced Termination",
+              "ch": "強制終了"
+            },
+            "count": 2
+          }
+        ],
+        "extra": [
+          {
+            "name": {
+              "jp": "甲虫装機 エクサビートル",
+              "en": "Inzektor Exa-Beetle",
+              "ch": "甲虫装機 エクサビートル"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "No.61 ヴォルカザウルス",
+              "en": "Number 61: Volcasaurus",
+              "ch": "No.61 火山恐龙"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "迅雷の騎士ガイアドラグーン",
+              "en": "Gaia Dragon, the Thunder Charger",
+              "ch": "迅雷之骑士 盖亚龙骑士"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "恐牙狼 ダイヤウルフ",
+              "en": "Diamond Dire Wolf",
+              "ch": "恐牙狼 钻石恐狼"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "セイクリッド・トレミスM7",
+              "en": "Constellar Ptolemy M7",
+              "ch": "星圣神龙 托勒密星团M7"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ラヴァルバル・チェイン",
+              "en": "Lavalval Chain",
+              "ch": "熔岩谷锁链龙"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ダイガスタ・エメラル",
+              "en": "Daigusto Emeral",
+              "ch": "大熏风骑士 翠玉"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "No.17 リバイス・ドラゴン",
+              "en": "Number 17: Leviathan Dragon",
+              "ch": "No.17 海恶龙"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "虚空海竜リヴァイエール",
+              "en": "Leviair the Sea Dragon",
+              "ch": "虚空海龙 利维艾尔"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "始祖の守護者ティラス",
+              "en": "Tyras, Guardian of the Progenitor",
+              "ch": "始祖の守護者ティラス"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "発条機雷ゼンマイン",
+              "en": "Wind-Up Zenmaines",
+              "ch": "发条机雷 发条雷"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "No.16 色の支配者ショック・ルーラー",
+              "en": "Number 16: Shock Master",
+              "ch": "No.16 色之支配者"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ヴェルズ・ナイトメア",
+              "en": "Evilswarm Nightmare",
+              "ch": "入魔梦魇"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "交響魔人マエストローク",
+              "en": "Maestroke the Symphony Djinn",
+              "ch": "交响魔人 剑击指挥"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ジェムナイト・パール",
+              "en": "Gem-Knight Pearl",
+              "ch": "宝石骑士·珍珠"
+            },
+            "count": 1
+          }
+        ],
+        "side": [
+          {
+            "name": {
+              "jp": "増殖するG",
+              "en": "Maxx \"C\"",
+              "ch": "増殖するG"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "キラー・トマト",
+              "en": "Killer Tomato",
+              "ch": "キラー・トマト"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "速攻のかかし",
+              "en": "Swift Scarecrow",
+              "ch": "速攻のかかし"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "エフェクト・ヴェーラー",
+              "en": "Effect Veiler",
+              "ch": "效果遮蒙者"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ソウルドレイン",
+              "en": "Soul Drain",
+              "ch": "灵魂抽取"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "奈落の落とし穴",
+              "en": "Bottomless Trap Hole",
+              "ch": "奈落的落穴"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "妖精の風",
+              "en": "Fairy Wind",
+              "ch": "妖精の風"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "神の警告",
+              "en": "Solemn Warning",
+              "ch": "神之警告"
+            },
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "slug": "dark-world-neppatei-15th-1st",
+      "tier": "Tier 2",
+      "difficulty": 4,
+      "accentColor": "from-fuchsia-700 to-purple-700",
+      "tournamentResult": {
+        "placement": "優勝",
+        "placementLocalized": {
+          "jp": "🏆 優勝",
+          "en": "🏆 1st Place",
+          "ch": "🏆 冠军",
+          "kr": "🏆 우승",
+          "es": "🏆 1.er Lugar"
+        },
+        "tournamentName": "第15回熱波亭-LIMITED-",
+        "date": "2026/09/20",
+        "pilot": "白目の人",
+        "sourceUrl": "https://ygo1103.genexlab.yorunotsuzuki.com/1209/recipes/neppa-35bb7af497ab",
+        "mainCount": 40,
+        "extraCount": 15,
+        "sideCount": 15
+      },
+      "name": {
+        "jp": "暗黒界（トランス・デーモン型）",
+        "en": "Dark World (Trance Demon build)",
+        "ch": "暗黑界（变换恶魔型）",
+        "kr": "암흑계 (트랜스 데몬형)",
+        "es": "Dark World (versión Trance Demon)"
+      },
+      "tagline": {
+        "jp": "トランス・デーモンで手札と墓地を循環。熱波亭第15回を制した暗黒界",
+        "en": "Trance Demon cycles hand and graveyard: Dark World won the 15th Neppatei",
+        "ch": "借变换恶魔循环手牌与墓地：热波亭第15届冠军的暗黑界",
+        "kr": "트랜스 데몬으로 패와 묘지를 순환. 열파정 제15회 우승 암흑계",
+        "es": "Trance Demon recicla mano y Cementerio: Dark World campeón del 15.º Neppatei"
+      },
+      "overview": {
+        "jp": "第15回熱波亭-LIMITED-（2026/09/20）で優勝した白目の人選手の暗黒界。1209で新たに使える《トランス・デーモン》を3枚採用し、《暗黒界の龍神 グラファ》《術師 スノウ》《狩人 ブラウ》を安定して動かします。《魔界発現世行きデスガイド》2枚で展開を補強しつつ、《ライトロード・ハンター ライコウ》3枚と《群雄割拠》2枚、《スキルドレイン》をサイドに積み、ヴェルズやマーメイルなど多彩な対面に備えます。",
+        "en": "Piloted by Shirome-no-hito to 1st Place at the 15th Neppatei -LIMITED- (2026/09/20). Three Trance Demon, newly available in 1209, keep Grapha, Snoww and Broww running smoothly, while 2 Deathguide-style enablers add speed. The Side packs 3 Lightsworn Hunter Raikou, 2 Crowd Control and 2 Skill Drain to cover Evilswarm, Mermail and more.",
+        "ch": "白目の人选手夺得第15届热波亭-LIMITED-（2026/09/20）冠军的暗黑界。投入1209新可用的变换恶魔×3稳定运转格拉法、斯诺与布劳，并以魔界发现世行引导者×2补强展开；副卡有雷光猎手×3、群雄割据×2与技能抽取，应对赫尔斯、水精鳞等多种对局。",
+        "kr": "시로메노히토 선수가 제15회 열파정 -LIMITED-(2026/09/20)에서 우승한 암흑계. 1209에서 쓸 수 있는 트랜스 데몬 3장으로 그라파·스노우·브라우를 안정적으로 운용. 사이드에 라이코우 3장·군웅할거 2장·스킬 드레인.",
+        "es": "Lista de Shirome-no-hito, campeón del 15.º Neppatei -LIMITED- (2026/09/20). Trance Demon ×3, disponible en 1209, mueve a Grapha, Snoww y Broww con fluidez; el Side lleva Raikou ×3, Gunsou Kakkyo ×2 y Skill Drain."
+      },
+      "strengths": {
+        "jp": [
+          "《トランス・デーモン》が暗黒界の効果起動と肉壁の両方をこなす",
+          "メイン戦ではグラファの破壊効果が通るため、ヴェルズ・オピオン1体なら突破しやすい",
+          "《魔のデッキ破壊ウイルス》でマーメイルに対して一気に勝利に近づける"
+        ],
+        "en": [
+          "Trance Demon both triggers Dark World effects and serves as a wall",
+          "Grapha's destroy effect works in Game 1, making a lone Ophion easy to beat",
+          "Dark Deck... the virus package swings the Mermail matchup"
+        ],
+        "ch": [
+          "变换恶魔既能发动暗黑界效果又能当肉盾",
+          "主卡战中格拉法破坏效果有效，单只欧菲昂易破解",
+          "魔之卡组破坏病毒可对水精鳞迅速取得优势"
+        ],
+        "kr": [
+          "트랜스 데몬이 암흑계 효과 기동과 방패를 겸함",
+          "1경기에서는 그라파 파괴 효과가 통해 오피온 1체는 돌파 쉬움",
+          "마의 덱 파괴 바이러스로 머메일 상대 승기 확보"
+        ],
+        "es": [
+          "Trance Demon activa efectos y sirve de muro",
+          "En el Game 1, Grapha destruye y supera a un Ophion",
+          "El virus acerca la victoria contra Mermail"
+        ]
+      },
+      "weaknesses": {
+        "jp": [
+          "サイド後は《次元の裂け目》《マクロコスモス》を入れられる懸念がある",
+          "捨てるカードと捨てられるカードが揃わないと安定しない"
+        ],
+        "en": [
+          "After siding, Dimensional Fissure and Macro Cosmos are a worry",
+          "Needs the right discard/discarded pieces to stay consistent"
+        ],
+        "ch": [
+          "换边后需担心次元裂缝与宇宙旋风",
+          "需要弃牌与被弃牌的组合才稳定"
+        ],
+        "kr": [
+          "사이드 후 차원의 틈·매크로 코스모스가 우려",
+          "버리는 카드와 버려지는 카드가 맞아야 안정"
+        ],
+        "es": [
+          "Tras el Side temen Fisura Dimensional y Macro Cosmos",
+          "Necesita combinar piezas para ser consistente"
+        ]
+      },
+      "keyCombos": [
+        {
+          "title": {
+            "jp": "トランス・デーモン → グラファ展開",
+            "en": "Trance Demon → Grapha Line",
+            "ch": "变换恶魔 → 格拉法展开",
+            "kr": "트랜스 데몬 → 그라파 전개",
+            "es": "Trance Demon → Línea Grapha"
+          },
+          "steps": {
+            "jp": "《暗黒界の取引》や《墓穴の道連れ》で暗黒界を捨て、《トランス・デーモン》で効果を起動。《暗黒界の門》で除外されたモンスターを回収し、《グラファ》で相手のカードを破壊しながら手札を維持します。",
+            "en": "Discard Dark World monsters with Dealings or Dragged Down into the Grave, trigger them with Trance Demon, recover banished monsters with Gateway to Dark World, and use Grapha to destroy cards while keeping hand size.",
+            "ch": "用取引或墓穴的同伴弃暗黑界怪兽，借变换恶魔发动效果，以暗黑界之门回收被除外怪兽，再由格拉法破坏对手卡片并维持手牌。",
+            "kr": "거래·길동무로 암흑계를 버리고 트랜스 데몬으로 효과 기동, 문으로 제외된 몬스터를 회수, 그라파로 상대 카드를 파괴하며 패를 유지.",
+            "es": "Descarta con Tratos o Arrastrar a la Tumba, activa con Trance Demon, recupera con Puerta y destruye con Grapha manteniendo la mano."
+          }
+        }
+      ],
+      "matchups": [
+        {
+          "opponent": {
+            "jp": "水精鱗",
+            "en": "Mermail",
+            "ch": "水精鳞",
+            "kr": "머메일",
+            "es": "Mermail"
+          },
+          "rating": "Favored",
+          "note": {
+            "jp": "魔のデッキ破壊ウイルスで一気に勝利に近づける。",
+            "en": "The virus package can swing the matchup quickly.",
+            "ch": "病毒组合可迅速取得优势。",
+            "kr": "바이러스로 단숨에 승기를 잡을 수 있음.",
+            "es": "El virus puede decidir el duelo rápidamente."
+          }
+        },
+        {
+          "opponent": {
+            "jp": "ヴェルズ",
+            "en": "Evilswarm",
+            "ch": "赫尔斯",
+            "kr": "벨즈",
+            "es": "Evilswarm"
+          },
+          "rating": "Even",
+          "note": {
+            "jp": "オピオンでグラファのSSは封じられるが、メインの破壊効果は通る。",
+            "en": "Ophion blocks Grapha's Special Summon but its destroy effect still works in Game 1.",
+            "ch": "欧菲昂封锁格拉法特召，但主卡战中破坏效果仍有效。",
+            "kr": "오피온이 그라파 특수 소환을 막지만 파괴 효과는 통함.",
+            "es": "Ophion bloquea su Invocación Especial, pero la destrucción funciona."
+          }
+        }
+      ],
+      "deckList": {
+        "monsters": [
+          {
+            "name": {
+              "jp": "暗黒界の龍神 グラファ",
+              "en": "Grapha, Dragon Lord of Dark World",
+              "ch": "暗黒界の龍神 グラファ"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "暗黒界の術師 スノウ",
+              "en": "Snoww, Unlight of Dark World",
+              "ch": "暗黒界の術師 スノウ"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "暗黒界の狩人 ブラウ",
+              "en": "Broww, Huntsman of Dark World",
+              "ch": "暗黒界の狩人 ブラウ"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "暗黒界の尖兵 ベージ",
+              "en": "Beiige, Vanguard of Dark World",
+              "ch": "暗黒界の尖兵 ベージ"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "魔界発現世行きデスガイド",
+              "en": "Tour Guide From the Underworld",
+              "ch": "由魔界到现世的死亡导游"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "トランス・デーモン",
+              "en": "Trance Demon",
+              "ch": "トランス・デーモン"
+            },
+            "count": 3
+          }
+        ],
+        "spells": [
+          {
+            "name": {
+              "jp": "暗黒界の門",
+              "en": "Gateway to Dark World",
+              "ch": "暗黒界の門"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "暗黒界の取引",
+              "en": "Dark World Dealings",
+              "ch": "暗黒界の取引"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "墓穴の道連れ",
+              "en": "Dragged Down into the Grave",
+              "ch": "墓穴の道連れ"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "大嵐",
+              "en": "Heavy Storm",
+              "ch": "大岚"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "死者蘇生",
+              "en": "Monster Reborn",
+              "ch": "死者苏生"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "おろかな埋葬",
+              "en": "Foolish Burial",
+              "ch": "愚蠢的埋葬"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "手札抹殺",
+              "en": "Card Destruction",
+              "ch": "手札抹殺"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "闇の誘惑",
+              "en": "Allure of Darkness",
+              "ch": "暗之诱惑"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "暗黒界に続く結界通路",
+              "en": "Barrier Tunnel to Dark World",
+              "ch": "暗黒界に続く結界通路"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "テラ・フォーミング",
+              "en": "Terraforming",
+              "ch": "星球改造"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ブラック・ホール",
+              "en": "Dark Hole",
+              "ch": "黑洞"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "サイクロン",
+              "en": "Mystical Space Typhoon",
+              "ch": "旋风"
+            },
+            "count": 2
+          }
+        ],
+        "traps": [
+          {
+            "name": {
+              "jp": "神の宣告",
+              "en": "Solemn Judgment",
+              "ch": "神之宣告"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "神の警告",
+              "en": "Solemn Warning",
+              "ch": "神之警告"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "奈落の落とし穴",
+              "en": "Bottomless Trap Hole",
+              "ch": "奈落的落穴"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "激流葬",
+              "en": "Torrential Tribute",
+              "ch": "激流葬"
+            },
+            "count": 2
+          }
+        ],
+        "extra": [
+          {
+            "name": {
+              "jp": "虚空海竜リヴァイエール",
+              "en": "Leviair the Sea Dragon",
+              "ch": "虚空海龙 利维艾尔"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "発条機雷ゼンマイン",
+              "en": "Wind-Up Zenmaines",
+              "ch": "发条机雷 发条雷"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "太鼓魔人テンテンテンポ",
+              "en": "Drum Demon Ten-Ten-Tempo",
+              "ch": "太鼓魔人テンテンテンポ"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "No.17 リバイス・ドラゴン",
+              "en": "Number 17: Leviathan Dragon",
+              "ch": "No.17 海恶龙"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "No.30 破滅のアシッド・ゴーレム",
+              "en": "Number 30: Acid Golem of Destruction",
+              "ch": "No.30 破滅のアシッド・ゴーレム"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ガガガガンマン",
+              "en": "Gagaga Cowboy",
+              "ch": "我我我枪手"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ラヴァルバル・チェイン",
+              "en": "Lavalval Chain",
+              "ch": "熔岩谷锁链龙"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "交響魔人マエストローク",
+              "en": "Maestroke the Symphony Djinn",
+              "ch": "交响魔人 剑击指挥"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ヴェルズ・ナイトメア",
+              "en": "Evilswarm Nightmare",
+              "ch": "入魔梦魇"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "No.106 巨岩掌ジャイアント・ハンド",
+              "en": "Number 106: Giant Hand",
+              "ch": "No.106 巨岩掌 巨手"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ジェムナイト・パール",
+              "en": "Gem-Knight Pearl",
+              "ch": "宝石骑士·珍珠"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "No.22 不乱健",
+              "en": "Number 22: Zombiestein",
+              "ch": "No.22 不乱健"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "聖刻神龍－エネアード",
+              "en": "Hieratic Sacred Dragon - Ennead",
+              "ch": "聖刻神龍-エネアード"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "スターダスト・ドラゴン",
+              "en": "Stardust Dragon",
+              "ch": "星尘龙"
+            },
+            "count": 1
+          }
+        ],
+        "side": [
+          {
+            "name": {
+              "jp": "ライトロード・ハンター ライコウ",
+              "en": "Ryko, Lightsworn Hunter",
+              "ch": "光道猎犬 雷光"
+            },
+            "count": 3
+          },
+          {
+            "name": {
+              "jp": "カオス・ソルジャー －開闢の使者－",
+              "en": "Black Luster Soldier - Envoy of the Beginning",
+              "ch": "カオス・ソルジャー -開闢の使者-"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "Sin スターダスト・ドラゴン",
+              "en": "Malefic Stardust Dragon",
+              "ch": "Sin スターダスト・ドラゴン"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "サイクロン",
+              "en": "Mystical Space Typhoon",
+              "ch": "旋风"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "ツイスター",
+              "en": "Twister",
+              "ch": "龙卷"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "魔のデッキ破壊ウイルス",
+              "en": "Deck Devastation Virus",
+              "ch": "魔之卡组破坏病毒"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "闇のデッキ破壊ウイルス",
+              "en": "Dark Deck-Destruction Virus",
+              "ch": "闇のデッキ破壊ウイルス"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "群雄割拠",
+              "en": "Rivalry of Warlords",
+              "ch": "群雄割据"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "御前試合",
+              "en": "Imperial Tournament",
+              "ch": "御前試合"
+            },
+            "count": 1
+          },
+          {
+            "name": {
+              "jp": "スキルドレイン",
+              "en": "Skill Drain",
+              "ch": "技能抽取"
+            },
+            "count": 2
+          },
+          {
+            "name": {
+              "jp": "異次元への隙間",
+              "en": "Gap to the Different Dimension",
+              "ch": "異次元への隙間"
+            },
+            "count": 1
+          }
+        ]
+      }
     },
   ],
   essays: [

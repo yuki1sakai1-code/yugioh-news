@@ -114,13 +114,13 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
   return (
     <div className="space-y-12">
       {/* Meta Highlights + Banlist Snapshot */}
-      <section className="grid gap-6 lg:grid-cols-2">
+      <section className="space-y-6">
         <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-xs">
           <div className="flex items-center gap-2 text-sm font-extrabold text-slate-900 dark:text-white">
             <Sparkles className="h-4 w-4 text-amber-500" />
             <span>{format.effectiveDate[locale]}</span>
           </div>
-          <ul className="mt-4 space-y-2.5 text-sm text-slate-700 dark:text-slate-300">
+          <ul className="mt-4 grid gap-x-8 gap-y-2.5 text-sm text-slate-700 dark:text-slate-300 md:grid-cols-2">
             {format.metaHighlights[locale].map((item, idx) => (
               <li key={idx} className="flex items-start gap-2.5">
                 <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-indigo-500" />
@@ -136,16 +136,17 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
             <span>{t.banlistSnapshot}</span>
           </div>
 
-          <div className="mt-4 space-y-3 text-xs">
+          <div className="mt-4 space-y-4 text-xs">
             <div>
               <div className="mb-1.5 font-bold text-rose-600 dark:text-rose-400">
-                {t.forbidden}
+                {t.forbidden}{" "}
+                <span className="font-mono opacity-70">({format.banlistNotes.forbidden.length})</span>
               </div>
               <div className="flex flex-wrap gap-1.5">
                 {format.banlistNotes.forbidden.map((c, i) => (
                   <span
                     key={i}
-                    className="rounded-md bg-rose-50 dark:bg-rose-500/15 px-2.5 py-1 font-semibold text-rose-700 dark:text-rose-300"
+                    className="rounded-md bg-rose-50 dark:bg-rose-500/15 px-2 py-0.5 text-[11px] sm:text-xs font-semibold text-rose-700 dark:text-rose-300"
                   >
                     {c[locale] || c.en}
                   </span>
@@ -155,13 +156,14 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
 
             <div>
               <div className="mb-1.5 font-bold text-amber-600 dark:text-amber-400">
-                {t.limited}
+                {t.limited}{" "}
+                <span className="font-mono opacity-70">({format.banlistNotes.limited.length})</span>
               </div>
               <div className="flex flex-wrap gap-1.5">
                 {format.banlistNotes.limited.map((c, i) => (
                   <span
                     key={i}
-                    className="rounded-md bg-amber-50 dark:bg-amber-500/15 px-2.5 py-1 font-semibold text-amber-800 dark:text-amber-300"
+                    className="rounded-md bg-amber-50 dark:bg-amber-500/15 px-2 py-0.5 text-[11px] sm:text-xs font-semibold text-amber-800 dark:text-amber-300"
                   >
                     {c[locale] || c.en}
                   </span>
@@ -171,13 +173,14 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
 
             <div>
               <div className="mb-1.5 font-bold text-sky-600 dark:text-sky-400">
-                {t.semiLimited}
+                {t.semiLimited}{" "}
+                <span className="font-mono opacity-70">({format.banlistNotes.semiLimited.length})</span>
               </div>
               <div className="flex flex-wrap gap-1.5">
                 {format.banlistNotes.semiLimited.map((c, i) => (
                   <span
                     key={i}
-                    className="rounded-md bg-sky-50 dark:bg-sky-500/15 px-2.5 py-1 font-semibold text-sky-800 dark:text-sky-300"
+                    className="rounded-md bg-sky-50 dark:bg-sky-500/15 px-2 py-0.5 text-[11px] sm:text-xs font-semibold text-sky-800 dark:text-sky-300"
                   >
                     {c[locale] || c.en}
                   </span>
@@ -292,10 +295,46 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
                   </div>
                 )}
 
-                <p className="mt-3 text-sm sm:text-base leading-relaxed text-slate-600 dark:text-slate-300">
-                  {activeDeck.overview[locale]}
-                </p>
               </div>
+
+              {/* Decklist Grid */}
+              <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                <CardListSection
+                  title={t.monsters}
+                  cards={activeDeck.deckList.monsters}
+                  locale={locale}
+                  badgeClass="bg-amber-100 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300"
+                />
+                <CardListSection
+                  title={t.spells}
+                  cards={activeDeck.deckList.spells}
+                  locale={locale}
+                  badgeClass="bg-emerald-100 text-emerald-900 dark:bg-emerald-500/20 dark:text-emerald-300"
+                />
+                <CardListSection
+                  title={t.traps}
+                  cards={activeDeck.deckList.traps}
+                  locale={locale}
+                  badgeClass="bg-fuchsia-100 text-fuchsia-900 dark:bg-fuchsia-500/20 dark:text-fuchsia-300"
+                />
+                <CardListSection
+                  title={t.extraDeck}
+                  cards={activeDeck.deckList.extra}
+                  locale={locale}
+                  badgeClass="bg-indigo-100 text-indigo-900 dark:bg-indigo-500/20 dark:text-indigo-300"
+                />
+                <CardListSection
+                  title={t.sideDeck}
+                  cards={activeDeck.deckList.side}
+                  locale={locale}
+                  badgeClass="bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-200"
+                />
+              </div>
+
+              {/* Overview (below the decklist) */}
+              <p className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/30 p-4 text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-300">
+                {activeDeck.overview[locale]}
+              </p>
 
               {/* Strengths & Weaknesses */}
               <div className="grid gap-4 md:grid-cols-2">
@@ -345,40 +384,6 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
                     </div>
                   ))}
                 </div>
-              </div>
-
-              {/* Decklist Grid */}
-              <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-                <CardListSection
-                  title={t.monsters}
-                  cards={activeDeck.deckList.monsters}
-                  locale={locale}
-                  badgeClass="bg-amber-100 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300"
-                />
-                <CardListSection
-                  title={t.spells}
-                  cards={activeDeck.deckList.spells}
-                  locale={locale}
-                  badgeClass="bg-emerald-100 text-emerald-900 dark:bg-emerald-500/20 dark:text-emerald-300"
-                />
-                <CardListSection
-                  title={t.traps}
-                  cards={activeDeck.deckList.traps}
-                  locale={locale}
-                  badgeClass="bg-fuchsia-100 text-fuchsia-900 dark:bg-fuchsia-500/20 dark:text-fuchsia-300"
-                />
-                <CardListSection
-                  title={t.extraDeck}
-                  cards={activeDeck.deckList.extra}
-                  locale={locale}
-                  badgeClass="bg-indigo-100 text-indigo-900 dark:bg-indigo-500/20 dark:text-indigo-300"
-                />
-                <CardListSection
-                  title={t.sideDeck}
-                  cards={activeDeck.deckList.side}
-                  locale={locale}
-                  badgeClass="bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-200"
-                />
               </div>
 
               {/* Matchups */}

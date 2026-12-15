@@ -4,7 +4,7 @@
   "description": "5-Language (JP/EN/CH/KR/ES) Yu-Gi-Oh! OCG & Master Duel latest news and 1103/1209 retro format tournament decklists.",
   "start_url": "/jp/",
   "display": "standalone",
-  "background_color": "#16254f",
+  "background_color": "#2b78ab",
   "theme_color": "#f0be52",
   "icons": [
     { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" },

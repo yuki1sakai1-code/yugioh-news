@@ -5,6 +5,8 @@ import { formatDate, getAutomationLogs } from "@/lib/content";
 import { isValidLocale } from "@/lib/i18n";
 import { buildPageMetadata } from "@/lib/seo";
 import { Locale } from "@/types/content";
+import { PageBanner } from "@/components/PageBanner";
+import { EGYPT_IMG } from "@/lib/egypt-images";
 
 export async function generateMetadata({
   params,
@@ -129,6 +131,7 @@ export default async function AutomationPage({
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 space-y-10">
+      <PageBanner src={EGYPT_IMG.edfu} />
       <header className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-10 shadow-xs">
         <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 dark:bg-emerald-500/15 px-3 py-1 text-xs font-extrabold text-emerald-700 dark:text-emerald-300">
           <Bot className="h-3.5 w-3.5" />

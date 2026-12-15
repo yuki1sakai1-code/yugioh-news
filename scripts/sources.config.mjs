@@ -21,8 +21,8 @@ export function getSources() {
       name: "スターライト速報",
       sourceType: "starlight",
       kind: "rss",
-      url: "http://yugioh-starlight.com/index.rdf",
-      fallbackUrl: "http://yugioh-starlight.com/atom.xml",
+      url: "https://yugioh-starlight.com/index.rdf",
+      fallbackUrl: "https://yugioh-starlight.com/atom.xml",
       maxItems: 5,
     },
     {

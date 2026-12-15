@@ -122,12 +122,12 @@ export default async function HomePage({
         </div>
 
         <div className="hero-symbol" aria-hidden="true">
-          <svg viewBox="0 0 140 80" fill="none" className="h-[75px] w-[130px] drop-shadow-[0_0_12px_rgba(69,201,233,0.6)] max-sm:h-[45px] max-sm:w-[75px]">
-            <path d="M5 39Q70 -5 135 39Q70 84 5 39Z" stroke="#A1EDFF" strokeWidth="2" />
+          <svg viewBox="0 0 140 80" fill="none" className="h-[75px] w-[130px] drop-shadow-[0_0_12px_rgba(92, 200, 240,0.6)] max-sm:h-[45px] max-sm:w-[75px]">
+            <path d="M5 39Q70 -5 135 39Q70 84 5 39Z" stroke="#d4f6ff" strokeWidth="2" />
             <circle cx="70" cy="39" r="17" stroke="#D6AD58" strokeWidth="2" />
-            <circle cx="70" cy="39" r="8" fill="#45C9E9" />
-            <circle cx="70" cy="39" r="3" fill="#071322" />
-            <path d="M70 56V76Q70 79 76 79" stroke="#A1EDFF" strokeWidth="2" />
+            <circle cx="70" cy="39" r="8" fill="#5cc8f0" />
+            <circle cx="70" cy="39" r="3" fill="#1f5f8c" />
+            <path d="M70 56V76Q70 79 76 79" stroke="#d4f6ff" strokeWidth="2" />
             <path d="M15 35L2 19M125 35L138 19" stroke="#D6AD58" strokeWidth="2" />
           </svg>
         </div>
@@ -147,7 +147,6 @@ export default async function HomePage({
               height={529}
               className="w-full md:w-[300px]"
             />
-            <figcaption>KEY VISUAL 01</figcaption>
           </figure>
           <figure className="kv-fig rotate-3">
             <img
@@ -157,7 +156,6 @@ export default async function HomePage({
               height={284}
               className="w-full md:w-[200px]"
             />
-            <figcaption>ARCHIVE 02</figcaption>
           </figure>
           <div className="order-first col-span-2 md:order-none md:col-span-1">
             <div className="eyebrow">{kv.label}</div>
@@ -229,7 +227,7 @@ export default async function HomePage({
               },
               {
                 id: "1209",
-                era: "#7fd8ff",
+                era: "#8fe3ff",
                 date: "2012.09 OCG",
                 cta: t.hero.cta1209,
                 img: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Wedjat_eye_amulet_MET_23.10.47_EGDP017176.jpg/1280px-Wedjat_eye_amulet_MET_23.10.47_EGDP017176.jpg",
@@ -242,14 +240,14 @@ export default async function HomePage({
                 key={f.id}
                 href={`/${lang}/formats/${f.id}`}
                 style={{ ["--era-color" as string]: f.era }}
-                className="frame group relative isolate block overflow-hidden !bg-[#0f1b45] p-6 text-[#f8f3e6] sm:p-8"
+                className="frame group relative isolate block overflow-hidden !bg-[#2b78ab] p-6 text-[#f8f3e6] sm:p-8"
               >
                 <img
                   src={f.img}
                   alt={f.alt}
                   className="absolute inset-0 -z-20 h-full w-full object-cover opacity-45 mix-blend-luminosity transition duration-700 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#0f1b45] via-[#0f1b45]/70 to-[#0f1b45]/20" />
+                <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#2b78ab] via-[#2b78ab]/70 to-[#2b78ab]/20" />
                 <div className="flex items-start justify-between">
                   <span
                     className="border px-2.5 py-1 font-brand text-[11px] font-bold tracking-[0.2em]"
@@ -261,7 +259,7 @@ export default async function HomePage({
                 </div>
                 <div className="era-numeral mt-6 text-[5.5rem] sm:text-[7rem]">{f.id}</div>
                 <h3 className="font-display mt-4 text-lg font-extrabold">{f.cta}</h3>
-                <p className="mt-2 text-xs leading-relaxed text-[#d6def2] sm:text-[13px]">{f.decks}</p>
+                <p className="mt-2 text-xs leading-relaxed text-[#e8f6ff] sm:text-[13px]">{f.decks}</p>
               </Link>
             ))}
           </div>

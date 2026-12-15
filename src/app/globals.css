@@ -14,56 +14,56 @@
 :root {
   --surface: #fffaf0;
   --surface-2: #efe3c3;
-  --ink: #17214d;
-  --muted: #55608a;
+  --ink: #12354f;
+  --muted: #4f7690;
   --line: #d3c18d;
   --gold: #9a6a12; /* main accent */
   --gold-bright: #b8841f;
-  --cyan: #0b8a9e;
+  --cyan: #0b86b3;
   --bg: #f4ecd6;
   --header-bg: rgba(244, 236, 214, 0.92);
   --footer-bg: #e8dcb8;
   --panel: rgba(255, 250, 240, 0.86);
   --hero-a: rgba(255, 250, 235, 0.45);
   --hero-b: rgba(244, 236, 214, 0.93);
-  --ink-on-gold: #17214d;
+  --ink-on-gold: #12354f;
   --hero-l1: rgba(244, 236, 214, 0.95);
   --hero-l2: rgba(244, 236, 214, 0.86);
   --hero-l3: rgba(244, 236, 214, 0.35);
   --hero-l4: rgba(244, 236, 214, 0.5);
-  --hero-h1: #17214d;
+  --hero-h1: #12354f;
   --body-glow:
     radial-gradient(circle at 50% 0%, rgba(214, 170, 80, 0.28), transparent 55%),
-    radial-gradient(circle at 90% 30%, rgba(11, 138, 158, 0.1), transparent 45%);
-  --grid-line: rgba(23, 33, 77, 0.05);
+    radial-gradient(circle at 90% 30%, rgba(11, 134, 179, 0.1), transparent 45%);
+  --grid-line: rgba(18, 53, 79, 0.05);
 }
 
 /* Lapis night (default) — a notch lighter than pure obsidian */
 .dark {
-  --surface: #1f3069;
-  --surface-2: #29407f;
+  --surface: #3a8cc2;
+  --surface-2: #4a9bd0;
   --ink: #f8f3e6;
-  --muted: #c6d0ea;
-  --line: #4b62a6;
+  --muted: #e8f6ff;
+  --line: #8cc8ea;
   --gold: #f0be52;
   --gold-bright: #ffdf8a;
-  --cyan: #5af0ff;
-  --bg: #16254f;
-  --header-bg: rgba(22, 37, 79, 0.92);
-  --footer-bg: #101d45;
-  --panel: rgba(26, 42, 92, 0.78);
-  --hero-a: rgba(33, 52, 112, 0.35);
-  --hero-b: rgba(18, 31, 70, 0.9);
-  --ink-on-gold: #0b1430;
-  --hero-l1: rgba(22, 37, 79, 0.93);
-  --hero-l2: rgba(22, 37, 79, 0.8);
-  --hero-l3: rgba(22, 37, 79, 0.22);
-  --hero-l4: rgba(22, 37, 79, 0.36);
+  --cyan: #bff4ff;
+  --bg: #2b78ab;
+  --header-bg: rgba(43, 120, 171, 0.92);
+  --footer-bg: #1f5f8c;
+  --panel: rgba(58, 140, 194, 0.78);
+  --hero-a: rgba(70, 150, 205, 0.35);
+  --hero-b: rgba(31, 95, 140, 0.9);
+  --ink-on-gold: #0d2a40;
+  --hero-l1: rgba(43, 120, 171, 0.93);
+  --hero-l2: rgba(43, 120, 171, 0.8);
+  --hero-l3: rgba(43, 120, 171, 0.22);
+  --hero-l4: rgba(43, 120, 171, 0.36);
   --hero-h1: #fff3d4;
   --body-glow:
-    radial-gradient(circle at 50% 0%, rgba(86, 134, 255, 0.3), transparent 55%),
+    radial-gradient(circle at 50% 0%, rgba(60, 170, 230, 0.3), transparent 55%),
     radial-gradient(circle at 88% 28%, rgba(240, 190, 82, 0.15), transparent 45%);
-  --grid-line: rgba(90, 240, 255, 0.032);
+  --grid-line: rgba(191, 244, 255, 0.032);
 }
 
 @theme {
@@ -78,14 +78,14 @@
   --color-slate-50: #fbf6e8;
   --color-slate-100: #f3ead2;
   --color-slate-200: #e1d5b1;
-  --color-slate-300: #bcc5e0;
-  --color-slate-400: #9aa6cc;
-  --color-slate-500: #7683ad;
-  --color-slate-600: #55608a;
-  --color-slate-700: #3b4a82;
-  --color-slate-800: #2a3b78;
-  --color-slate-900: #1f3069;
-  --color-slate-950: #16254f;
+  --color-slate-300: #d6ecf9;
+  --color-slate-400: #a9d3ee;
+  --color-slate-500: #7fb2d6;
+  --color-slate-600: #4f7690;
+  --color-slate-700: #5aa3d6;
+  --color-slate-800: #4a9bd0;
+  --color-slate-900: #3a8cc2;
+  --color-slate-950: #2b78ab;
 
   /* Gold replaces indigo as the primary accent everywhere. */
   --color-indigo-50: #fff8e4;
@@ -256,7 +256,7 @@
     background: linear-gradient(
       125deg,
       transparent 20%,
-      rgba(90, 240, 255, 0.08) 45%,
+      rgba(191, 244, 255, 0.08) 45%,
       rgba(255, 223, 138, 0.1) 55%,
       transparent 80%
     );

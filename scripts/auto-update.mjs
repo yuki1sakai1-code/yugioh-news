@@ -74,6 +74,14 @@ function decodeXmlEntities(str) {
     .trim();
 }
 
+// "… 2022/4/22" や "2026年12月14日" のような日付をタイトルから拾う（無ければ null）
+function dateFromText(text) {
+  const m = text.match(/(20\d{2})[\/.年-]\s*(\d{1,2})[\/.月-]\s*(\d{1,2})/);
+  if (!m) return null;
+  const d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], 0, 0, 0));
+  return Number.isNaN(d.getTime()) ? null : d.toISOString();
+}
+
 function parseRssOrAtom(xmlText, limit = 5) {
   const items = [];
   const blockRegex = /<(?:item|entry)[\s>][\s\S]*?<\/(?:item|entry)>/gi;
@@ -91,7 +99,9 @@ function parseRssOrAtom(xmlText, limit = 5) {
     const title = titleMatch ? decodeXmlEntities(titleMatch[1]) : "";
     const url = (linkHrefMatch?.[1] || (linkTextMatch ? decodeXmlEntities(linkTextMatch[1]) : "")).trim();
     const summary = descMatch ? decodeXmlEntities(descMatch[1]).slice(0, 600) : "";
-    const publishedAt = dateMatch ? new Date(decodeXmlEntities(dateMatch[1])).toISOString() : new Date().toISOString();
+    const parsedDate = dateMatch ? new Date(decodeXmlEntities(dateMatch[1])) : null;
+    const publishedAt =
+      parsedDate && !Number.isNaN(parsedDate.getTime()) ? parsedDate.toISOString() : null;
 
     if (title && url && url.startsWith("http")) {
       items.push({ title, url, summary, publishedAt });
@@ -115,7 +125,7 @@ function parseYuGiOhJpHtml(html, limit = 5) {
         title,
         url: fullUrl,
         summary: title,
-        publishedAt: new Date().toISOString(),
+        publishedAt: dateFromText(title),
       });
     }
   }
@@ -139,7 +149,7 @@ function parseKonamiOcgHtml(html, limit = 5) {
         title,
         url: fullUrl,
         summary: title,
-        publishedAt: new Date().toISOString(),
+        publishedAt: dateFromText(title),
       });
     }
   }
@@ -353,12 +363,12 @@ const ACCENT_BY_CATEGORY = {
 };
 
 const IMAGE_BY_CATEGORY = {
-  "ocg-news": "/images/ocg-news.jpg",
-  "master-duel": "/images/master-duel.jpg",
-  banlist: "/images/banlist-field.jpg",
-  tournament: "/images/tournament-cs.jpg",
-  product: "/images/product-binder.jpg",
-  analysis: "/images/hero-duel.jpg",
+  "ocg-news": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Book_of_the_Dead_of_Hunefer_sheet_2.jpg/1280px-Book_of_the_Dead_of_Hunefer_sheet_2.jpg",
+  "master-duel": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Wedjat_eye_amulet_MET_23.10.47_EGDP017176.jpg/1280px-Wedjat_eye_amulet_MET_23.10.47_EGDP017176.jpg",
+  banlist: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/BD_Weighing_of_the_Heart.jpg/1280px-BD_Weighing_of_the_Heart.jpg",
+  tournament: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/David_Roberts_Aboo_Simbel.jpg/1280px-David_Roberts_Aboo_Simbel.jpg",
+  product: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Temple_of_Horus_at_Edfu%2C_Edfu%2C_AG%2C_EGY_%2848022476408%29.jpg/1280px-Temple_of_Horus_at_Edfu%2C_Edfu%2C_AG%2C_EGY_%2848022476408%29.jpg",
+  analysis: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Spelterini_Pyramids.jpg/1280px-Spelterini_Pyramids.jpg",
 };
 
 function sanitizeSlug(slug) {
@@ -527,7 +537,17 @@ async function main() {
     }
   }
 
-  console.log(`[INFO] Found ${candidates.length} unseen item(s).`);
+  // 新しい順に並べ替え。日付が分かる古い記事（既定14日超）は除外。日付不明は最後尾。
+  const maxAgeDays = Number(process.env.AUTO_UPDATE_MAX_AGE_DAYS || 14);
+  const cutoff = Date.now() - maxAgeDays * 86400000;
+  const ts = (c) => (c.item.publishedAt ? new Date(c.item.publishedAt).getTime() : null);
+  const fresh = candidates.filter((c) => ts(c) === null || ts(c) >= cutoff);
+  fresh.sort((a, b) => (ts(b) ?? -Infinity) - (ts(a) ?? -Infinity));
+  console.log(
+    `[INFO] Found ${candidates.length} unseen item(s); ${fresh.length} within ${maxAgeDays} days (newest first).`
+  );
+  candidates.length = 0;
+  candidates.push(...fresh);
 
   if (isDryRun) {
     for (const c of candidates.slice(0, maxArticlesPerRun)) {
@@ -562,7 +582,7 @@ async function main() {
         impactScore: Math.min(5, Math.max(1, Number(generated.impactScore) || 3)),
         readingTimeMin: Math.max(2, Number(generated.readingTimeMin) || 3),
         accentColor: ACCENT_BY_CATEGORY[category],
-        imageUrl: IMAGE_BY_CATEGORY[category] || "/images/ocg-news.jpg",
+        imageUrl: IMAGE_BY_CATEGORY[category] || IMAGE_BY_CATEGORY["ocg-news"],
         featured: false,
         tags: Array.isArray(generated.tags) ? generated.tags.slice(0, 5) : ["遊戯王", "最新情報"],
         content: generated.content,

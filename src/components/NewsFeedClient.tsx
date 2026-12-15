@@ -65,7 +65,7 @@ export function NewsFeedClient({ locale, articles }: NewsFeedClientProps) {
             data-cat={featuredArticle.category}
             className="frame group grid overflow-hidden lg:grid-cols-12"
           >
-            <div className="relative min-h-60 overflow-hidden bg-[#0f1b45] lg:col-span-7">
+            <div className="relative min-h-60 overflow-hidden bg-[#2b78ab] lg:col-span-7">
               {featuredArticle.imageUrl && (
                 <img
                   src={featuredArticle.imageUrl}
@@ -73,7 +73,7 @@ export function NewsFeedClient({ locale, articles }: NewsFeedClientProps) {
                   className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
                 />
               )}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0f1b45]/70 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#2b78ab]/70 via-transparent to-transparent" />
               <div className="absolute bottom-0 left-0 h-1 w-full bg-[var(--cat)]" />
               <span className="cat-chip absolute left-4 top-4 backdrop-blur-sm">
                 {CATEGORY_LABELS[featuredArticle.category][locale]}
@@ -204,7 +204,7 @@ export function NewsFeedClient({ locale, articles }: NewsFeedClientProps) {
                   {article.imageUrl ? (
                     <Link
                       href={`/${locale}/news/${article.slug}`}
-                      className="relative block aspect-[16/9] w-full overflow-hidden bg-[#0f1b45]"
+                      className="relative block aspect-[16/9] w-full overflow-hidden bg-[#2b78ab]"
                       tabIndex={-1}
                       aria-hidden="true"
                     >
@@ -213,7 +213,7 @@ export function NewsFeedClient({ locale, articles }: NewsFeedClientProps) {
                         alt=""
                         className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#0f1b45]/50 to-transparent" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#2b78ab]/50 to-transparent" />
                     </Link>
                   ) : (
                     <div

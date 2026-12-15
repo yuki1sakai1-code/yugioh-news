@@ -10,10 +10,15 @@
     "impactScore": 5,
     "readingTimeMin": 4,
     "accentColor": "from-amber-500 to-orange-600",
-    "imageUrl": "/images/ocg-news.jpg",
-    "imageCredit": "Photo: Stéphane Gallay (CC BY 2.0) via Wikimedia Commons",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Book_of_the_Dead_of_Hunefer_sheet_2.jpg/1280px-Book_of_the_Dead_of_Hunefer_sheet_2.jpg",
+    "imageCredit": "Image: Wikimedia Commons (public domain / CC0)",
     "featured": true,
-    "tags": ["OCG新弾", "環境考察", "汎用カード", "エクストラデッキ"],
+    "tags": [
+      "OCG新弾",
+      "環境考察",
+      "汎用カード",
+      "エクストラデッキ"
+    ],
     "content": {
       "jp": {
         "title": "【OCG最新弾】新規汎用シンクロ＆手札誘発サポートが判明！先攻制圧と後攻捲りのバランスが一変する注目テキストを徹底解説",
@@ -38,7 +43,13 @@
           }
         ],
         "metaComment": "先攻一辺倒になりやすい環境に対して、後攻の対話性を高める良質なデザイン。発売初週からCS上位入賞リストの定番枠に入るポテンシャルがあります。",
-        "seoKeywords": ["遊戯王OCG", "新弾フラゲ", "最新情報", "汎用シンクロ", "環境考察"]
+        "seoKeywords": [
+          "遊戯王OCG",
+          "新弾フラゲ",
+          "最新情報",
+          "汎用シンクロ",
+          "環境考察"
+        ]
       },
       "en": {
         "title": "[OCG Reveal] New Generic Synchro & Hand-Trap Support Unveiled — How the Next Core Booster Reshapes Going-Second Play",
@@ -63,7 +74,12 @@
           }
         ],
         "metaComment": "A healthy, skill-rewarding release that empowers interactive midrange strategies. Strong Day-1 tournament staple potential.",
-        "seoKeywords": ["Yu-Gi-Oh OCG news", "new booster reveal", "generic synchro", "OCG meta analysis"]
+        "seoKeywords": [
+          "Yu-Gi-Oh OCG news",
+          "new booster reveal",
+          "generic synchro",
+          "OCG meta analysis"
+        ]
       },
       "ch": {
         "title": "【OCG新卡速报】全新泛用同调与手坑补强公开！深度解析新卡包如何改写先后攻博弈",
@@ -88,7 +104,12 @@
           }
         ],
         "metaComment": "兼顾竞技强度与交互体验的优秀设计，中速同调与混合轴卡组有望迎来新一轮补强。",
-        "seoKeywords": ["游戏王OCG", "新卡速报", "泛用同调", "环境解析"]
+        "seoKeywords": [
+          "游戏王OCG",
+          "新卡速报",
+          "泛用同调",
+          "环境解析"
+        ]
       },
       "kr": {
         "title": "[OCG 신팩 속보] 신규 범용 싱크로 & 패트랩 지원 공개! 선공 제압과 후공 돌파의 균형을 바꾸는 핵심 텍스트 분석",
@@ -109,7 +130,12 @@
           }
         ],
         "metaComment": "선공 일변도 환경에 건강한 상호작용을 더하는 우수한 설계. 중속 싱크로 및 혼합 축 덱의 복권 신호탄이 될 것입니다.",
-        "seoKeywords": ["유희왕 OCG", "신팩 속보", "범용 싱크로", "메타 분석"]
+        "seoKeywords": [
+          "유희왕 OCG",
+          "신팩 속보",
+          "범용 싱크로",
+          "메타 분석"
+        ]
       },
       "es": {
         "title": "[Revelación OCG] Nuevo Sincro Genérico y Soporte Hand-Trap: Cómo el Próximo Sobre Cambia el Juego yendo Segundo",
@@ -130,7 +156,12 @@
           }
         ],
         "metaComment": "Un diseño saludable que premia la habilidad y potencia estrategias midrange interactivas desde el primer torneo.",
-        "seoKeywords": ["noticias Yu-Gi-Oh OCG", "nuevo sobre", "sincro genérico", "análisis meta OCG"]
+        "seoKeywords": [
+          "noticias Yu-Gi-Oh OCG",
+          "nuevo sobre",
+          "sincro genérico",
+          "análisis meta OCG"
+        ]
       }
     }
   },
@@ -145,10 +176,15 @@
     "impactScore": 5,
     "readingTimeMin": 5,
     "accentColor": "from-rose-500 to-red-600",
-    "imageUrl": "/images/banlist-field.jpg",
-    "imageCredit": "Photo: Stéphane Gallay (CC BY 2.0) via Wikimedia Commons",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/BD_Weighing_of_the_Heart.jpg/1280px-BD_Weighing_of_the_Heart.jpg",
+    "imageCredit": "Image: Wikimedia Commons (public domain / CC0)",
     "featured": false,
-    "tags": ["リミットレギュレーション", "禁止制限改訂", "大会環境", "YouTube要約"],
+    "tags": [
+      "リミットレギュレーション",
+      "禁止制限改訂",
+      "大会環境",
+      "YouTube要約"
+    ],
     "content": {
       "jp": {
         "title": "【次回リミットレギュレーション予想】禁止・制限改訂の本命カードは？人気解説チャンネルの注目論点と環境データから徹底分析",
@@ -173,7 +209,12 @@
           }
         ],
         "metaComment": "改訂の焦点は「初動枚数の微調整」と「サイド後の理不尽ロック排除」。どのデッキを握るプレイヤーも、代替初動プランを1つ用意しておきたいタイミングです。",
-        "seoKeywords": ["遊戯王", "リミットレギュレーション", "禁止制限予想", "環境考察"]
+        "seoKeywords": [
+          "遊戯王",
+          "リミットレギュレーション",
+          "禁止制限予想",
+          "環境考察"
+        ]
       },
       "en": {
         "title": "[OCG Banlist Forecast] Top Candidates for Hits & Unlimits — Key Takeaways from Tournament Data & Creator Discussions",
@@ -198,7 +239,11 @@
           }
         ],
         "metaComment": "Expect surgical consistency trims rather than nuclear bans. Preparing backup starter ratios now will keep your deck tournament-ready on Day 1.",
-        "seoKeywords": ["Yu-Gi-Oh OCG banlist", "limit regulation prediction", "OCG meta forecast"]
+        "seoKeywords": [
+          "Yu-Gi-Oh OCG banlist",
+          "limit regulation prediction",
+          "OCG meta forecast"
+        ]
       },
       "ch": {
         "title": "【OCG禁限卡表预测】下期规制热门单卡有哪些？结合上位数据与热门解说观点深度分析",
@@ -223,7 +268,12 @@
           }
         ],
         "metaComment": "本次改表预计将以精准控稳为主，建议提前测试替代启动点以应对卡表落地。",
-        "seoKeywords": ["游戏王OCG", "禁限卡表预测", "环境分析", "上位统计"]
+        "seoKeywords": [
+          "游戏王OCG",
+          "禁限卡表预测",
+          "环境分析",
+          "上位统计"
+        ]
       },
       "kr": {
         "title": "[차기 금제 예상] 금지·제한 개정 유력 후보는? 인기 해설 채널 핵심 논점과 CS 입상 데이터 총정리",
@@ -244,7 +294,12 @@
           }
         ],
         "metaComment": "이번 금제의 핵심은 초동 매수 미세 조정과 불합리한 록 배제. 대체 초동 플랜을 미리 준비해 두는 것이 유리합니다.",
-        "seoKeywords": ["유희왕 금제", "금지 제한 예상", "OCG 메타", "대회 분석"]
+        "seoKeywords": [
+          "유희왕 금제",
+          "금지 제한 예상",
+          "OCG 메타",
+          "대회 분석"
+        ]
       },
       "es": {
         "title": "[Predicción Banlist OCG] Candidatos a Restricción y Liberación según Datos de Torneos y Creadores",
@@ -265,7 +320,11 @@
           }
         ],
         "metaComment": "Prepárate para recortes quirúrgicos de consistencia; probar ratios alternativos desde ahora te dará ventaja el día uno.",
-        "seoKeywords": ["banlist Yu-Gi-Oh OCG", "predicción lista prohibidas", "meta OCG"]
+        "seoKeywords": [
+          "banlist Yu-Gi-Oh OCG",
+          "predicción lista prohibidas",
+          "meta OCG"
+        ]
       }
     }
   },
@@ -280,10 +339,15 @@
     "impactScore": 4,
     "readingTimeMin": 3,
     "accentColor": "from-indigo-500 to-blue-600",
-    "imageUrl": "/images/master-duel.jpg",
-    "imageCredit": "Photo via Unsplash License",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Wedjat_eye_amulet_MET_23.10.47_EGDP017176.jpg/1280px-Wedjat_eye_amulet_MET_23.10.47_EGDP017176.jpg",
+    "imageCredit": "Image: Wikimedia Commons (public domain / CC0)",
     "featured": false,
-    "tags": ["マスターデュエル", "セレクションパック", "ランク戦", "UR生成優先度"],
+    "tags": [
+      "マスターデュエル",
+      "セレクションパック",
+      "ランク戦",
+      "UR生成優先度"
+    ],
     "content": {
       "jp": {
         "title": "【マスターデュエル】新セレクションパック実装！引くべきか＆優先生成すべきURカードをランク戦目線で診断",
@@ -304,7 +368,12 @@
           }
         ],
         "metaComment": "汎用出張ギミックだけでも将来性が高いため、最低限のキーURは確保しておく価値あり。",
-        "seoKeywords": ["遊戯王マスターデュエル", "セレクションパック", "最強デッキ", "UR生成"]
+        "seoKeywords": [
+          "遊戯王マスターデュエル",
+          "セレクションパック",
+          "最強デッキ",
+          "UR生成"
+        ]
       },
       "en": {
         "title": "[Master Duel] New Selection Pack Live — Pull or Craft? UR Priority & Master Rank Meta Breakdown",
@@ -325,7 +394,12 @@
           }
         ],
         "metaComment": "High long-term value for the splashable package alone—worth securing core copies even if you skip the pure build.",
-        "seoKeywords": ["Yu-Gi-Oh Master Duel", "Selection Pack guide", "UR crafting priority", "Master 1 deck"]
+        "seoKeywords": [
+          "Yu-Gi-Oh Master Duel",
+          "Selection Pack guide",
+          "UR crafting priority",
+          "Master 1 deck"
+        ]
       },
       "ch": {
         "title": "【大师决斗】全新精选卡包上线！抽卡还是合成？天梯大师段位UR优先级评测",
@@ -346,7 +420,12 @@
           }
         ],
         "metaComment": "外挂体系具备长期服役潜力，推荐至少备齐核心组件。",
-        "seoKeywords": ["游戏王大师决斗", "精选卡包", "UR合成推荐", "大师段位卡组"]
+        "seoKeywords": [
+          "游戏王大师决斗",
+          "精选卡包",
+          "UR合成推荐",
+          "大师段位卡组"
+        ]
       },
       "kr": {
         "title": "[마스터 듀얼] 신규 셀렉션 팩 출시! 뽑을까, 제작할까? 마스터 랭크 기준 UR 우선순위 진단",
@@ -367,7 +446,12 @@
           }
         ],
         "metaComment": "범용 출장 기믹만으로도 장기적인 가치가 높아 핵심 UR은 확보해 둘 만합니다.",
-        "seoKeywords": ["유희왕 마스터 듀얼", "셀렉션 팩", "UR 제작 우선순위", "마스터 1 덱"]
+        "seoKeywords": [
+          "유희왕 마스터 듀얼",
+          "셀렉션 팩",
+          "UR 제작 우선순위",
+          "마스터 1 덱"
+        ]
       },
       "es": {
         "title": "[Master Duel] Nuevo Selection Pack Disponible: ¿Abrir Sobres o Fabricar UR? Guía para Rango Maestro",
@@ -388,7 +472,12 @@
           }
         ],
         "metaComment": "Alto valor a largo plazo solo por el paquete splashable; merece la pena asegurar las copias clave.",
-        "seoKeywords": ["Yu-Gi-Oh Master Duel", "Selection Pack", "prioridad UR", "deck Maestro 1"]
+        "seoKeywords": [
+          "Yu-Gi-Oh Master Duel",
+          "Selection Pack",
+          "prioridad UR",
+          "deck Maestro 1"
+        ]
       }
     }
   },
@@ -398,15 +487,20 @@
     "category": "analysis",
     "sourceType": "editorial",
     "sourceName": "DUEL CHRONICLE 編集部オリジナル",
-    "sourceUrl": "https://duel-chronicle.example.com/jp/formats/1103",
+    "sourceUrl": "",
     "aiRewritten": false,
     "impactScore": 4,
     "readingTimeMin": 5,
     "accentColor": "from-emerald-500 to-teal-600",
-    "imageUrl": "/images/format-1103.jpg",
-    "imageCredit": "Photo: Timothy Tsui (CC BY-SA 2.0) via Wikimedia Commons",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Spelterini_Pyramids.jpg/1280px-Spelterini_Pyramids.jpg",
+    "imageCredit": "Image: Wikimedia Commons (public domain / CC0)",
     "featured": false,
-    "tags": ["1103環境", "1209環境", "ゲートボール", "デッキ考察"],
+    "tags": [
+      "1103環境",
+      "1209環境",
+      "ゲートボール",
+      "デッキ考察"
+    ],
     "content": {
       "jp": {
         "title": "なぜ今「1103環境」と「1209環境」が世界中で熱いのか？現代遊戯王プレイヤーがハマるゲートボールの魅力を徹底比較",
@@ -431,7 +525,12 @@
           }
         ],
         "metaComment": "現代OCGの合間に1103・1209を遊ぶことで、罠の踏み方やリソース管理の基礎力が自然と磨かれます。",
-        "seoKeywords": ["遊戯王1103環境", "遊戯王1209環境", "ゲートボール", "デッキレシピ"]
+        "seoKeywords": [
+          "遊戯王1103環境",
+          "遊戯王1209環境",
+          "ゲートボール",
+          "デッキレシピ"
+        ]
       },
       "en": {
         "title": "Why 1103 & 1209 OCG Retro Formats Are Booming Worldwide — Comparing Two Golden Eras of Yu-Gi-Oh!",
@@ -452,7 +551,12 @@
           }
         ],
         "metaComment": "Playing 1103 and 1209 sharpens fundamental skills—resource pacing, backrow reads, and side-decking—that directly translate back into modern Yu-Gi-Oh!.",
-        "seoKeywords": ["Yu-Gi-Oh 1103 format", "Yu-Gi-Oh 1209 format", "OCG retro format", "Gateball decks"]
+        "seoKeywords": [
+          "Yu-Gi-Oh 1103 format",
+          "Yu-Gi-Oh 1209 format",
+          "OCG retro format",
+          "Gateball decks"
+        ]
       },
       "ch": {
         "title": "为何「1103环境」与「1209环境」风靡全球？深度对比两大游戏王经典复古环境",
@@ -473,7 +577,12 @@
           }
         ],
         "metaComment": "体验1103与1209复古赛制，不仅能重温经典，更能锤炼现代游戏王同样受用的资源管理与踩坑基本功。",
-        "seoKeywords": ["游戏王1103环境", "游戏王1209环境", "复古环境", "卡组构筑"]
+        "seoKeywords": [
+          "游戏王1103环境",
+          "游戏王1209环境",
+          "复古环境",
+          "卡组构筑"
+        ]
       },
       "kr": {
         "title": "왜 지금 '1103 환경'과 '1209 환경'이 전 세계적으로 뜨거운가? 현대 유희왕 유저가 빠지는 게이트볼 매력 비교",
@@ -494,7 +603,12 @@
           }
         ],
         "metaComment": "현대 OCG 틈틈이 1103·1209를 즐기면 함정 돌파와 자원 관리 기본기가 자연스럽게 단련됩니다.",
-        "seoKeywords": ["유희왕 1103 환경", "유희왕 1209 환경", "게이트볼", "레트로 덱"]
+        "seoKeywords": [
+          "유희왕 1103 환경",
+          "유희왕 1209 환경",
+          "게이트볼",
+          "레트로 덱"
+        ]
       },
       "es": {
         "title": "Por Qué los Formatos Retro 1103 y 1209 Arrasan en Todo el Mundo: Comparando Dos Eras Doradas de Yu-Gi-Oh!",
@@ -515,7 +629,11 @@
           }
         ],
         "metaComment": "Jugar 1103 y 1209 perfecciona fundamentos de recursos y lectura de trampas que también elevan tu nivel en el Yu-Gi-Oh! moderno.",
-        "seoKeywords": ["formato 1103 Yu-Gi-Oh", "formato 1209 Yu-Gi-Oh", "formatos retro OCG"]
+        "seoKeywords": [
+          "formato 1103 Yu-Gi-Oh",
+          "formato 1209 Yu-Gi-Oh",
+          "formatos retro OCG"
+        ]
       }
     }
   },
@@ -530,10 +648,15 @@
     "impactScore": 4,
     "readingTimeMin": 4,
     "accentColor": "from-violet-500 to-purple-600",
-    "imageUrl": "/images/tournament-cs.jpg",
-    "imageCredit": "Photo via Unsplash License",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/David_Roberts_Aboo_Simbel.jpg/1280px-David_Roberts_Aboo_Simbel.jpg",
+    "imageCredit": "Image: Wikimedia Commons (public domain / CC0)",
     "featured": false,
-    "tags": ["CS入賞", "大会結果", "サイドデッキ", "メタゲーム"],
+    "tags": [
+      "CS入賞",
+      "大会結果",
+      "サイドデッキ",
+      "メタゲーム"
+    ],
     "content": {
       "jp": {
         "title": "【今週末のCS入賞トレンド】サイドデッキに異変！墓地メタ＆魔法罠除去の採用率が急上昇した理由をデータ解説",
@@ -554,7 +677,12 @@
           }
         ],
         "metaComment": "メタの回転が非常に速い週。自分のデッキの弱点に対するサイドカードが今どの程度流行しているかを把握するだけで勝率が大きく変わります。",
-        "seoKeywords": ["遊戯王CS", "大会入賞デッキ", "環境トレンド", "サイドデッキ"]
+        "seoKeywords": [
+          "遊戯王CS",
+          "大会入賞デッキ",
+          "環境トレンド",
+          "サイドデッキ"
+        ]
       },
       "en": {
         "title": "[Weekend OCG CS Meta Report] Side-Deck Shift — Why Backrow Hate & Graveyard Disruption Are Spiking",
@@ -575,7 +703,12 @@
           }
         ],
         "metaComment": "A fast-moving weekly metagame—tracking sideboard swings is currently the easiest edge you can gain before your next local or CS.",
-        "seoKeywords": ["OCG tournament report", "CS top cut", "Yu-Gi-Oh meta report", "side deck guide"]
+        "seoKeywords": [
+          "OCG tournament report",
+          "CS top cut",
+          "Yu-Gi-Oh meta report",
+          "side deck guide"
+        ]
       },
       "ch": {
         "title": "【周末CS赛事环境周报】副卡组风向突变！吹后场与墓地针对卡投入率飙升原因解析",
@@ -596,7 +729,12 @@
           }
         ],
         "metaComment": "当前周赛环境轮转极快，紧跟副卡风向是提升胜率最直接的突破口。",
-        "seoKeywords": ["游戏王CS", "上位周报", "环境分析", "副卡组构筑"]
+        "seoKeywords": [
+          "游戏王CS",
+          "上位周报",
+          "环境分析",
+          "副卡组构筑"
+        ]
       },
       "kr": {
         "title": "[주말 CS 입상 리포트] 사이드 덱 대격변! 묘지 메타 & 마함 전체 제거 채용률이 급등한 이유",
@@ -617,7 +755,12 @@
           }
         ],
         "metaComment": "메타 회전 속도가 매우 빠른 주간입니다. 최신 사이드 유행을 파악하는 것만으로도 승률이 크게 올라갑니다.",
-        "seoKeywords": ["유희왕 CS", "대회 입상 덱", "사이드 덱 트렌드", "메타 리포트"]
+        "seoKeywords": [
+          "유희왕 CS",
+          "대회 입상 덱",
+          "사이드 덱 트렌드",
+          "메타 리포트"
+        ]
       },
       "es": {
         "title": "[Reporte Semanal CS OCG] Giro en el Side Deck: Por Qué Repuntan el Odio al Cementerio y la Limpieza de Backrow",
@@ -638,7 +781,11 @@
           }
         ],
         "metaComment": "Un metajuego semanal muy cambiante: anticipar los giros del Side Deck es hoy la ventaja más directa.",
-        "seoKeywords": ["reporte torneos OCG", "meta Yu-Gi-Oh", "guía side deck"]
+        "seoKeywords": [
+          "reporte torneos OCG",
+          "meta Yu-Gi-Oh",
+          "guía side deck"
+        ]
       }
     }
   },
@@ -653,10 +800,15 @@
     "impactScore": 3,
     "readingTimeMin": 3,
     "accentColor": "from-sky-500 to-cyan-600",
-    "imageUrl": "/images/product-binder.jpg",
-    "imageCredit": "Photo: Wkiller100 (CC BY-SA 4.0) via Wikimedia Commons",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Temple_of_Horus_at_Edfu%2C_Edfu%2C_AG%2C_EGY_%2848022476408%29.jpg/1280px-Temple_of_Horus_at_Edfu%2C_Edfu%2C_AG%2C_EGY_%2848022476408%29.jpg",
+    "imageCredit": "Image: Wikimedia Commons (public domain / CC0)",
     "featured": false,
-    "tags": ["再録情報", "新商品", "イラスト違い", "コレクター向け"],
+    "tags": [
+      "再録情報",
+      "新商品",
+      "イラスト違い",
+      "コレクター向け"
+    ],
     "content": {
       "jp": {
         "title": "【新商品情報】豪華再録＆新規イラスト違いカード収録のスペシャルパックが発表！注目再録枠と予約チェックポイント",
@@ -677,7 +829,12 @@
           }
         ],
         "metaComment": "実用性とコレクション性の両面で外れにくい注目商品。続報の再録リスト公開に期待が高まります。",
-        "seoKeywords": ["遊戯王新商品", "再録パック", "イラスト違い", "予約情報"]
+        "seoKeywords": [
+          "遊戯王新商品",
+          "再録パック",
+          "イラスト違い",
+          "予約情報"
+        ]
       },
       "en": {
         "title": "[Product News] New OCG Special Reprint Pack Announced — Competitive Staples & Alternate Artworks Confirmed",
@@ -698,7 +855,12 @@
           }
         ],
         "metaComment": "A win-win release for both budget deckbuilders and collectors. Stay tuned for the full reprint checklist.",
-        "seoKeywords": ["Yu-Gi-Oh OCG product", "reprint pack", "alternate art", "pre-order"]
+        "seoKeywords": [
+          "Yu-Gi-Oh OCG product",
+          "reprint pack",
+          "alternate art",
+          "pre-order"
+        ]
       },
       "ch": {
         "title": "【新品速报】豪华复刻与全新异画特别卡包正式发表！核心复刻看点与预定指南",
@@ -719,7 +881,12 @@
           }
         ],
         "metaComment": "兼具实用复刻与高罕收藏价值的重磅新品，值得持续追踪后续预览。",
-        "seoKeywords": ["游戏王新品", "复刻卡包", "异画", "OCG情报"]
+        "seoKeywords": [
+          "游戏王新品",
+          "复刻卡包",
+          "异画",
+          "OCG情报"
+        ]
       },
       "kr": {
         "title": "[신상품 정보] 호화 재록 & 신규 일러스트 버전 수록 스페셜 팩 발표! 주목 재록 카드와 예약 포인트",
@@ -740,7 +907,12 @@
           }
         ],
         "metaComment": "실전성과 수집 가치를 모두 잡은 주목 신상품. 후속 재록 리스트 공개가 기대됩니다.",
-        "seoKeywords": ["유희왕 신상품", "재록 팩", "신규 일러스트", "예약 정보"]
+        "seoKeywords": [
+          "유희왕 신상품",
+          "재록 팩",
+          "신규 일러스트",
+          "예약 정보"
+        ]
       },
       "es": {
         "title": "[Nuevo Producto] Anunciado Pack Especial OCG con Reimpresiones Competitivas e Ilustraciones Alternativas",
@@ -761,7 +933,11 @@
           }
         ],
         "metaComment": "Un lanzamiento redondo tanto para jugadores de torneo como para coleccionistas.",
-        "seoKeywords": ["producto Yu-Gi-Oh OCG", "pack reimpresiones", "arte alternativo"]
+        "seoKeywords": [
+          "producto Yu-Gi-Oh OCG",
+          "pack reimpresiones",
+          "arte alternativo"
+        ]
       }
     }
   }
