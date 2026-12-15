@@ -6,6 +6,7 @@ import { AdSlot } from "@/components/AdSlot";
 import { MonetizeBox } from "@/components/MonetizeBox";
 import { NewsFeedClient } from "@/components/NewsFeedClient";
 import { getAllArticles } from "@/lib/content";
+import { EGYPT_IMG } from "@/lib/egypt-images";
 import { formatDate, impactDiamonds } from "@/lib/format";
 import { CATEGORY_LABELS, isValidLocale, UI_STRINGS } from "@/lib/i18n";
 import { buildItemListJsonLd, buildPageMetadata, buildWebsiteJsonLd } from "@/lib/seo";
@@ -94,7 +95,11 @@ export default async function HomePage({
       />
 
       {/* ───────── Main visual (hero) ───────── */}
-      <section className="hero-main" id="top">
+      <section
+        className="hero-main"
+        id="top"
+        style={{ ["--hero-img" as string]: `url("${EGYPT_IMG.sphinx}")` }}
+      >
         <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
           <div className="stagger relative z-[2] max-w-[720px] py-24">
             <div className="hero-eyebrow">ANCIENT KNOWLEDGE / MODERN DUEL</div>

@@ -388,8 +388,7 @@
     background:
       linear-gradient(90deg, var(--hero-l1) 0%, var(--hero-l2) 32%, var(--hero-l3) 68%, var(--hero-l4) 100%),
       linear-gradient(0deg, var(--bg) 0%, transparent 38%),
-      url("https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/The_Great_Sphinx,_Pyramids_of_Gizeh-1839%29_by_David_Roberts,_RA.jpg/1280px-The_Great_Sphinx,_Pyramids_of_Gizeh-1839%29_by_David_Roberts,_RA.jpg")
-        center 42% / cover;
+      var(--hero-img) center 42% / cover;
   }
   .hero-main::before {
     content: "";
