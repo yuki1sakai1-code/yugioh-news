@@ -143,23 +143,23 @@ export default async function HomePage({
 
       {/* ───────── Key visual band (supplied images) ───────── */}
       <section className="kv-band" aria-label={kv.label}>
-        <div className="mx-auto grid max-w-[1100px] items-center gap-5 sm:gap-[34px] grid-cols-2 md:grid-cols-[auto_auto_1fr]">
-          <figure className="kv-fig -rotate-2">
+        <div className="mx-auto grid max-w-[1100px] items-center gap-5 sm:gap-[34px] grid-cols-2 md:grid-cols-[1.4fr_auto_1fr]">
+          <figure className="kv-fig -rotate-2 col-span-2 md:col-span-1">
             <img
-              src="/images/kv-yugi.jpg"
-              alt="Yu-Gi-Oh! key visual"
-              width={378}
-              height={529}
-              className="w-full md:w-[300px]"
+              src="/images/kv-trio.webp"
+              alt="Yu-Gi-Oh! Yugi, Jaden and Yusei"
+              width={1920}
+              height={1080}
+              className="w-full rounded-lg shadow-[0_10px_40px_rgba(0,0,0,0.35)]"
             />
           </figure>
           <figure className="kv-fig rotate-3">
             <img
-              src="/images/kv-gx.jpg"
-              alt="Yu-Gi-Oh! visual archive"
-              width={200}
-              height={284}
-              className="w-full md:w-[200px]"
+              src="/images/bmg.jpg"
+              alt="Dark Magician Girl"
+              width={268}
+              height={391}
+              className="w-full md:w-[170px] rounded-lg shadow-[0_10px_40px_rgba(0,0,0,0.35)]"
             />
           </figure>
           <div className="order-first col-span-2 md:order-none md:col-span-1">
@@ -207,8 +207,14 @@ export default async function HomePage({
 
         <AdSlot locale={lang} slot="inline" />
 
-        {/* 1103 / 1209 retro hub */}
-        <section aria-labelledby="retro-heading">
+        {/* Retro Gateball Hub */}
+        <section aria-labelledby="retro-heading" className="relative">
+          <img
+            src="/images/bmg.jpg"
+            alt=""
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-4 top-10 hidden w-36 rotate-6 rounded-xl opacity-20 blur-[1px] lg:block xl:w-44"
+          />
           <div className="rule-diamond" />
           <div className="mx-auto max-w-2xl py-8 text-center">
             <div className="eyebrow">Retro Gateball Hub</div>

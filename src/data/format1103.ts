@@ -1504,7 +1504,7 @@ export const FORMAT_1103: RetroFormatData = {
           {
             "name": {
               "jp": "六武衆の師範",
-              "en": "Master of the Six Samurai",
+              "en": "Grandmaster of the Six Samurai",
               "ch": "六武衆の師範"
             },
             "count": 1
@@ -1528,7 +1528,7 @@ export const FORMAT_1103: RetroFormatData = {
           {
             "name": {
               "jp": "六武衆の影武者",
-              "en": "Shadow of the Six Samurai",
+              "en": "Kagemusha of the Six Samurai",
               "ch": "六武衆の影武者"
             },
             "count": 3
@@ -1536,7 +1536,7 @@ export const FORMAT_1103: RetroFormatData = {
           {
             "name": {
               "jp": "六武衆－ヤイチ",
-              "en": "Six Samurai - Yaichi",
+              "en": "The Six Samurai - Yaichi",
               "ch": "六武衆-ヤイチ"
             },
             "count": 1
@@ -1552,7 +1552,7 @@ export const FORMAT_1103: RetroFormatData = {
           {
             "name": {
               "jp": "六武衆のご隠居",
-              "en": "Retired Elder of the Six Samurai",
+              "en": "Elder of the Six Samurai",
               "ch": "六武衆のご隠居"
             },
             "count": 1
@@ -1578,7 +1578,7 @@ export const FORMAT_1103: RetroFormatData = {
           {
             "name": {
               "jp": "紫炎の狼煙",
-              "en": "Shi En's Smoke Signal",
+              "en": "Shien's Smoke Signal",
               "ch": "紫炎の狼煙"
             },
             "count": 3
@@ -1636,7 +1636,7 @@ export const FORMAT_1103: RetroFormatData = {
           {
             "name": {
               "jp": "諸刃の活人剣術",
-              "en": "Double-Edged Life-Giving Sword Technique",
+              "en": "Double-Edged Sword Technique",
               "ch": "諸刃の活人剣術"
             },
             "count": 3
@@ -1864,7 +1864,7 @@ export const FORMAT_1103: RetroFormatData = {
           {
             "name": {
               "jp": "六武衆－ヤイチ",
-              "en": "Six Samurai - Yaichi",
+              "en": "The Six Samurai - Yaichi",
               "ch": "六武衆-ヤイチ"
             },
             "count": 1
@@ -4127,16 +4127,16 @@ export const FORMAT_1103: RetroFormatData = {
       ],
       deckList: {
         monsters: [
-          c("六武衆の影武者", "Shadow of the Six Samurai", 3, "六武衆の影武者"),
+          c("六武衆の影武者", "Kagemusha of the Six Samurai", 3, "六武衆の影武者"),
           c("真六武衆－キザン", "Legendary Six Samurai - Kizan", 3, "真六武衆－キザン"),
           c("真六武衆－カゲキ", "Legendary Six Samurai - Kageki", 3, "真六武衆－カゲキ"),
-          c("六武衆の師範", "Master of the Six Samurai", 2, "六武衆の師範"),
+          c("六武衆の師範", "Grandmaster of the Six Samurai", 2, "六武衆の師範"),
           c("紫炎の老中 エニシ", "Enishi, Shien's Chancellor", 1, "紫炎の老中 エニシ"),
           c("六武衆の手", "Hand of the Six Samurai", 1, "六武衆の手"),
         ],
         spells: [
           c("成金ゴブリン", "Upstart Goblin", 3, "成金ゴブリン"),
-          c("紫炎の狼煙", "Shi En's Smoke Signal", 3, "紫炎の狼煙"),
+          c("紫炎の狼煙", "Shien's Smoke Signal", 3, "紫炎の狼煙"),
           c("六武衆の結束", "Six Samurai United", 3, "六武衆の結束"),
           c("サイクロン", "Mystical Space Typhoon", 2, "旋风"),
           c("ハリケーン", "Giant Trunade", 1, "飓风"),

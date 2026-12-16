@@ -1,5 +1,5 @@
 // Generates src/data/card-images.ts: map of English card name -> YGOPRODECK cropped image URL.
-// Usage: node scripts/generate-card-images.mjs
+// Usage: npx tsx scripts/generate-card-images.ts
 import { writeFileSync } from "node:fs";
 import { FORMAT_1103 } from "../src/data/format1103";
 import { FORMAT_1209 } from "../src/data/format1209";
@@ -28,21 +28,65 @@ console.log(`Resolving ${list.length} unique card names...`);
 
 const norm = (s: string) => s.toLowerCase().replace(/[‐‑‒–—―-]/g, "-").replace(/\s+/g, " ").trim();
 
+// Data-side name -> canonical YGOPRODECK name, for entries whose stored EN name
+// differs from the TCG printing name (OCG names, merged entries, typos).
+const ALIASES: Record<string, string> = {
+  // Remaining data-side names that differ from the YGOPRODECK card name
+  "Drum Demon Ten-Ten-Tempo": "Temtempo the Percussion Djinn",
+  "Barrier Tunnel to Dark World": "The Gates of Dark World",
+  "Gap to the Different Dimension": "Crevice into the Different Dimension",
+  'Karakuri Ninja mdl 919 "Kuikku"': 'Karakuri Ninja mdl 919 "Kuick"',
+  'Karakuri Guard mdl 313 "Sanichisan"': 'Karakuri Watchdog mdl 313 "Saizan"',
+  'Karakuri Supreme Shogun mdl 00 "Bureido"': 'Karakuri Steel Shogun mdl 00X "Bureido"',
+};
+
+type CardInfo = {
+  name: string;
+  fname?: string;
+  card_images?: { image_url?: string; image_url_small?: string }[];
+};
+
+async function search(query: string, param: "name" | "fname"): Promise<CardInfo[]> {
+  const url = `https://db.ygoprodeck.com/api/v7/cardinfo.php?${param}=${encodeURIComponent(query)}`;
+  const res = await fetch(url);
+  if (!res.ok) return [];
+  const json = await res.json();
+  return (json?.data || []) as CardInfo[];
+}
+
+function pickImg(card: CardInfo | undefined): string | null {
+  return card?.card_images?.[0]?.image_url || card?.card_images?.[0]?.image_url_small || null;
+}
+
 async function lookup(name: string): Promise<string | null> {
-  const url = `https://db.ygoprodeck.com/api/v7/cardinfo.php?name=${encodeURIComponent(name)}`;
+  const target = ALIASES[name] || name;
   try {
-    const res = await fetch(url);
-    if (!res.ok) return null;
-    const json = await res.json();
-    const cards = json?.data || [];
-    const exact = (cards as { name: string; card_images?: { image_url_small?: string; image_url?: string }[] }[]).find(
-      (c: { name: string }) => norm(c.name) === norm(name)
+    // 1) exact `name` match
+    const byName = await search(target, "name");
+    const exactName = byName.find((c) => norm(c.name) === norm(target));
+    if (exactName) {
+      const img = pickImg(exactName);
+      if (img) return img;
+    }
+    // 2) exact `fname` (alternate/OCG names) match
+    const byFname = await search(target, "fname");
+    const exactFname = byFname.find(
+      (c) => c.fname && norm(c.fname) === norm(target)
     );
-    const card = exact || cards[0];
-    const img = card?.card_images?.[0]?.image_url || card?.card_images?.[0]?.image_url_small;
-    if (!img) return null;
-    // Only accept exact matches to avoid wrong-card thumbnails
-    return exact ? img : null;
+    if (exactFname) {
+      const img = pickImg(exactFname);
+      if (img) return img;
+    }
+    // 3) loose fname match against the original (un-aliased) name too
+    if (target !== name) {
+      const orig = await search(name, "fname");
+      const m = orig.find((c) => c.fname && norm(c.fname) === norm(name));
+      if (m) {
+        const img = pickImg(m);
+        if (img) return img;
+      }
+    }
+    return null;
   } catch {
     return null;
   }

@@ -65,7 +65,7 @@ export interface DeckCardEntry {
 }
 
 export interface TournamentResultMeta {
-  placement: "優勝" | "準優勝" | "ベスト4" | "ベスト8" | "ベスト32";
+  placement: "優勝" | "準優勝" | "ベスト4" | "ベスト8" | "ベスト16" | "ベスト32";
   placementLocalized: LocalizedText;
   tournamentName: string;
   date: string;
@@ -78,7 +78,7 @@ export interface TournamentResultMeta {
 
 export interface RetroDeck {
   slug: string;
-  tier: "Tier 1" | "Tier 2" | "Rogue";
+  tier: "Tier 1" | "Tier 2" | "Tier 3" | "Rogue";
   /** TCG region the list was built for. Defaults to "ocg" when omitted. */
   region?: "ocg" | "tcg";
   difficulty: 1 | 2 | 3 | 4 | 5;
