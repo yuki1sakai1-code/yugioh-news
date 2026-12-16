@@ -58,9 +58,9 @@ function CardListSection({
             return (
               <li
                 key={idx}
-                className="flex items-center justify-between gap-2 rounded-lg bg-white dark:bg-slate-950/70 px-2.5 py-1.5 border border-slate-100 dark:border-slate-800/80"
+                className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1 rounded-lg bg-white dark:bg-slate-950/70 px-2.5 py-1.5 border border-slate-100 dark:border-slate-800/80"
               >
-                <span className="flex min-w-0 items-center gap-2 font-medium text-slate-800 dark:text-slate-200">
+                <span className="flex min-w-0 flex-1 basis-40 items-center gap-2 font-medium text-slate-800 dark:text-slate-200">
                   {img && (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img
@@ -70,7 +70,7 @@ function CardListSection({
                       className="h-8 w-8 shrink-0 rounded border border-slate-200 dark:border-slate-700 object-cover"
                     />
                   )}
-                  <span className="truncate">{card.name[locale] || card.name.en}</span>
+                  <span className="min-w-0 break-words">{card.name[locale] || card.name.en}</span>
                 </span>
                 <div className="flex shrink-0 items-center gap-1.5">
                   <a
