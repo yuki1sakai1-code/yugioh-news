@@ -172,6 +172,48 @@ async function fetchText(url) {
   return await res.text();
 }
 
+const UA =
+  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+
+// 公式OCGカードDB (db.yugioh-card.com) からカード名で検索し、カード画像PNGを
+// public/images/news/<slug>.png に保存してサイト内パスを返す。失敗時は null。
+async function fetchOfficialCardImage(slug, cardQuery) {
+  try {
+    if (!cardQuery || typeof cardQuery !== "string") return null;
+    const query = cardQuery.trim();
+    if (!query || query.toLowerCase() === "null") return null;
+
+    const searchUrl = `https://www.db.yugioh-card.com/yugiohdb/card_search.action?keyword=${encodeURIComponent(query)}&ope=1&sess=1`;
+    const html = await fetchText(searchUrl);
+    const m = html.match(
+      /get_image\.action\?type=1&osplang=1&cid=(\d+)&ciid=1&enc=([A-Za-z0-9_-]+)/
+    );
+    if (!m) {
+      console.warn(`[IMG] No card image found for "${query}"`);
+      return null;
+    }
+    const imgUrl = `https://www.db.yugioh-card.com/yugiohdb/get_image.action?type=1&osplang=1&cid=${m[1]}&ciid=1&enc=${m[2]}`;
+    const res = await fetch(imgUrl, {
+      headers: { "User-Agent": UA, Referer: searchUrl },
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!res.ok) return null;
+    const buf = Buffer.from(await res.arrayBuffer());
+    // PNGシグネチャを確認（公式DBはPNGを返す）
+    if (buf.length < 8 || buf.readUInt32BE(0) !== 0x89504e47) return null;
+
+    const dir = path.join(ROOT_DIR, "public", "images", "news");
+    fs.mkdirSync(dir, { recursive: true });
+    const fileName = `${slug}.png`;
+    fs.writeFileSync(path.join(dir, fileName), buf);
+    console.log(`[IMG] Saved official card image for "${query}" -> /images/news/${fileName}`);
+    return `/images/news/${fileName}`;
+  } catch (err) {
+    console.warn(`[IMG] Failed to fetch card image for "${cardQuery}": ${err.message}`);
+    return null;
+  }
+}
+
 async function fetchSourceItems(source) {
   try {
     if (source.kind === "html-konami-ocg") {
@@ -238,6 +280,7 @@ URL: ${item.url}
   "category": "ocg-news" | "master-duel" | "banlist" | "tournament" | "product" | "analysis",
   "impactScore": 1 | 2 | 3 | 4 | 5,
   "readingTimeMin": 3,
+  "cardQuery": "記事テーマに最もふさわしい遊戯王カードの英語公式カード名（例: \"Ash Blossom & Joyous Spring\"）。確信が持てなければ null",
   "tags": ["タグ1", "タグ2", "タグ3"],
   "content": {
     "jp": {
@@ -615,6 +658,15 @@ async function main() {
         ? generated.category
         : "ocg-news";
 
+      // 記事テーマに合う公式カード画像を自動取得。失敗時はカテゴリ既定画像にフォールバック
+      let imageUrl = IMAGE_BY_CATEGORY[category] || IMAGE_BY_CATEGORY["ocg-news"];
+      let imageCredit;
+      const officialImg = await fetchOfficialCardImage(slug, generated.cardQuery);
+      if (officialImg) {
+        imageUrl = officialImg;
+        imageCredit = "Card image: Konami (OCG Card Database)";
+      }
+
       const newArticle = {
         slug,
         publishedAt: item.publishedAt || new Date().toISOString(),
@@ -626,7 +678,8 @@ async function main() {
         impactScore: Math.min(5, Math.max(1, Number(generated.impactScore) || 3)),
         readingTimeMin: Math.max(2, Number(generated.readingTimeMin) || 3),
         accentColor: ACCENT_BY_CATEGORY[category],
-        imageUrl: IMAGE_BY_CATEGORY[category] || IMAGE_BY_CATEGORY["ocg-news"],
+        imageUrl,
+        imageCredit,
         featured: false,
         tags: Array.isArray(generated.tags) ? generated.tags.slice(0, 5) : ["遊戯王", "最新情報"],
         content: generated.content,
