@@ -3,7 +3,7 @@
  * DUEL CHRONICLE — AI Auto-Update Script
  *
  * 監視ソース（公式HP / スターライト速報 / ゆくらYouTube / 遊戯王の軌跡）の更新を検知し、
- * AI（Gemini または OpenAI）を使って完全にオリジナル表現へリライト＋JP/EN/CH 3言語化して
+ * AI（Gemini または OpenAI）を使って完全にオリジナル表現へリライト＋JP/EN/CH/KR/ES 5言語化して
  * data/articles.json を自動更新します。
  *
  * 使い方:
@@ -195,6 +195,12 @@ async function fetchSourceItems(source) {
       return parseRssOrAtom(feedXml, source.maxItems);
     }
 
+    // "youtube-atom" は既にフィードURLが設定済みなのでそのままRSS/Atomとして処理
+    if (source.kind !== "youtube-atom" && source.kind !== "rss" && source.kind !== undefined) {
+      // 未知のkindは警告のみ出してRSSとして試行
+      console.warn(`[WARN] Unknown source kind "${source.kind}" for ${source.name}; trying as RSS.`);
+    }
+
     // Standard RSS / Atom
     try {
       const xml = await fetchText(source.url);
@@ -353,6 +359,37 @@ async function callAiRewrite(item, source) {
   );
 }
 
+const REQUIRED_LOCALES = ["jp", "en", "ch", "kr", "es"];
+
+// AI出力の最低限の構造を検証。欠けた言語や壊れたsectionsがある記事は保存しない
+// （記事ページが article.content[lang].title で落ちるのを防ぐ）
+function validateGenerated(generated) {
+  if (!generated || typeof generated !== "object") {
+    throw new Error("AI returned a non-object payload");
+  }
+  const content = generated.content;
+  if (!content || typeof content !== "object") {
+    throw new Error("AI output missing 'content' object");
+  }
+  for (const loc of REQUIRED_LOCALES) {
+    const c = content[loc];
+    if (
+      !c ||
+      typeof c.title !== "string" ||
+      !c.title.trim() ||
+      typeof c.excerpt !== "string" ||
+      !Array.isArray(c.keyPoints) ||
+      c.keyPoints.length === 0 ||
+      !Array.isArray(c.sections) ||
+      c.sections.length === 0 ||
+      c.sections.some((s) => !s || typeof s.heading !== "string" || typeof s.body !== "string")
+    ) {
+      throw new Error(`AI output has incomplete/malformed content for locale "${loc}"`);
+    }
+  }
+  return generated;
+}
+
 const ACCENT_BY_CATEGORY = {
   "ocg-news": "from-amber-500 to-orange-600",
   "master-duel": "from-indigo-500 to-blue-600",
@@ -401,15 +438,15 @@ async function runDemo() {
     accentColor: ACCENT_BY_CATEGORY["ocg-news"],
     imageUrl: IMAGE_BY_CATEGORY["ocg-news"],
     featured: false,
-    tags: ["AI自動生成デモ", "OCG速報", "3言語対応"],
+    tags: ["AI自動生成デモ", "OCG速報", "5言語対応"],
     content: {
       jp: {
-        title: "【AI自動更新デモ】公式最新トピックを独自表現へリライト＆日・英・中3言語で即時公開",
+        title: "【AI自動更新デモ】公式最新トピックを独自表現へリライト＆日・英・中・韓・西5言語で即時公開",
         excerpt:
           "これは npm run update:demo によって自動生成されたテスト記事です。本番では GEMINI_API_KEY を設定するだけで公式HPやYouTube更新が自動でこのように記事化されます。",
         keyPoints: [
           "監視ソースの新着を検知し、重複チェック後にAIがオリジナル記事を生成",
-          "日本語・英語・中国語の3言語とSEOキーワードを1回のパイプラインで同時作成",
+          "日本語・英語・中国語・韓国語・スペイン語の5言語とSEOキーワードを1回のパイプラインで同時作成",
           "GitHub Actionsと連携することで2時間ごとの完全自動更新が可能",
         ],
         sections: [
@@ -503,7 +540,7 @@ async function runDemo() {
     sourceName: "Demo Pipeline",
     originalTitle: "AI自動更新テスト実行",
     generatedSlug: demoSlug,
-    message: "デモ記事をJP/EN/CH 3言語で生成しました",
+    message: "デモ記事を5言語で生成しました",
   });
 
   writeJson(ARTICLES_PATH, articles);
@@ -518,11 +555,17 @@ async function main() {
   }
 
   const sources = getSources();
-  const seen = readJson(SEEN_PATH, { seenUrls: [], lastRunAt: null });
+  const seen = readJson(SEEN_PATH, { seenUrls: [], lastRunAt: null, failCounts: {} });
   const seenSet = new Set(seen.seenUrls || []);
+  const failCounts = seen.failCounts || {};
   const articles = readJson(ARTICLES_PATH, []);
   const logs = readJson(LOG_PATH, []);
   const existingSlugs = new Set(articles.map((a) => a.slug));
+
+  // 既に公開済みの記事のソースURLも既読扱いにして再生成を防ぐ
+  for (const a of articles) {
+    if (a && a.sourceUrl) seenSet.add(a.sourceUrl);
+  }
 
   console.log(`[INFO] Checking ${sources.length} configured sources...`);
 
@@ -531,7 +574,8 @@ async function main() {
     const items = await fetchSourceItems(source);
     console.log(`  - ${source.name}: fetched ${items.length} item(s)`);
     for (const item of items) {
-      if (!seenSet.has(item.url)) {
+      // 失敗が3回を超えたURLはリトライを打ち切る（APIクォータ浪費・枠占有を防ぐ）
+      if (!seenSet.has(item.url) && (failCounts[item.url] || 0) < 3) {
         candidates.push({ item, source });
       }
     }
@@ -560,7 +604,7 @@ async function main() {
   for (const { item, source } of candidates.slice(0, maxArticlesPerRun)) {
     try {
       console.log(`[AI] Rewriting: ${item.title} (${source.name})...`);
-      const generated = await callAiRewrite(item, source);
+      const generated = validateGenerated(await callAiRewrite(item, source));
       let slug = sanitizeSlug(generated.slug);
       if (existingSlugs.has(slug)) {
         slug = `${slug}-${Date.now().toString().slice(-4)}`;
@@ -590,25 +634,32 @@ async function main() {
 
       articles.unshift(newArticle);
       seenSet.add(item.url);
+      delete failCounts[item.url];
       logs.unshift({
         timestamp: new Date().toISOString(),
         status: "success",
         sourceName: source.name,
         originalTitle: item.title,
         generatedSlug: slug,
-        message: "AIリライト＆JP/EN/CH 3言語記事化完了",
+        message: "AIリライト＆JP/EN/CH/KR/ES 5言語記事化完了",
       });
       createdCount++;
       console.log(`[OK] Published: ${slug}`);
     } catch (err) {
       console.error(`[ERROR] Failed on "${item.title}": ${err.message}`);
+      failCounts[item.url] = (failCounts[item.url] || 0) + 1;
+      if (failCounts[item.url] >= 3) {
+        console.warn(`[WARN] Giving up on ${item.url} after 3 failures.`);
+      }
     }
   }
 
   seen.seenUrls = Array.from(seenSet).slice(-500);
+  seen.failCounts = failCounts;
   seen.lastRunAt = new Date().toISOString();
 
-  writeJson(ARTICLES_PATH, articles);
+  // articles.json の無制限増加を防ぐため最新500件に制限
+  writeJson(ARTICLES_PATH, articles.slice(0, 500));
   writeJson(SEEN_PATH, seen);
   writeJson(LOG_PATH, logs.slice(0, 50));
 

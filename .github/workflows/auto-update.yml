@@ -36,6 +36,8 @@ jobs:
           if [ -n "$(git status --porcelain data/)" ]; then
             git add data/articles.json data/seen-sources.json data/automation-log.json
             git commit -m "chore(news): AI auto-update trilingual Yu-Gi-Oh articles"
+            # push前にリモートの進行分を取り込み、拒否時の記事ロストを防ぐ
+            git pull --rebase origin main
             git push
           else
             echo "No new articles generated."
