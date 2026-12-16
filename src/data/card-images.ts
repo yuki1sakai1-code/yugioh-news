@@ -598,7 +598,6 @@ export const CARD_IMAGES: Record<string, string> = {
   "Abyss-Sphere": "https://images.ygoprodeck.com/images/cards/60202749.jpg",
   "Thunder Break": "/images/cards/thunder-break.png",
   "Inzektor Dancer": "/images/cards/inzektor-dancer.png",
-  "Despair from the Dark": "https://images.ygoprodeck.com/images/cards/71200730.jpg",
   "Inzektor Gigamantis": "/images/cards/inzektor-gigamantis.png",
   "Inzektor Exa-Stagager": "/images/cards/inzektor-exa-stagager.png",
   "Darklord - Brron, Mad Wolf of the Dark World": "/images/cards/darklord-brron-mad-wolf-of-the-dark-world.png",

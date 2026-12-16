@@ -234,7 +234,7 @@ export const FORMAT_1209_EXTRA_DECKS: RetroDeck[] = [
         c("砂塵の大竜巻", "Dust Tornado", 1),
         c("次元幽閉", "Dimensional Prison", 1, "次元幽闭"),
         c("マクロコスモス", "Macro Cosmos", 3),
-        c("昇天の黒角笛", "The Transmigration Prophecy", 2),
+        c("転生の予言", "The Transmigration Prophecy", 2, "转生的预言"),
       ],
     },
   },
@@ -736,7 +736,7 @@ export const FORMAT_1209_EXTRA_DECKS: RetroDeck[] = [
     ],
     deckList: {
       monsters: [
-        c("魔界発現世行きデスガイド", "Despair from the Dark", 2),
+        c("魔界発現世行きデスガイド", "Tour Guide From the Underworld", 2),
         c("暗黒界の龍神 グラファ", "Grapha, Dragon Lord of Dark World", 3),
         c("暗黒界の尖兵 ベージ", "Darklord - Bebe, Scout of the Dark World", 1),
         c("暗黒界の術師 スノウ", "Darklord - Snow, Sorceress of the Dark World", 3),
@@ -821,17 +821,17 @@ export const FORMAT_1209_EXTRA_DECKS: RetroDeck[] = [
     },
     tagline: {
       jp: "《魔界発現世行きデスガイド》と《カードカー・D》で手札を回し、《発条装攻ゼンマイオー》へ繋ぐ1209期の風アップ改良型",
-      en: "Despair from the Dark and Cardcar D cycle the hand into Wind-Up Arsenal Zenmaioh setups",
+      en: "Tour Guide From the Underworld and Cardcar D cycle the hand into Wind-Up Arsenal Zenmaioh setups",
       ch: "绝望引导与卡车D循环手牌衔接发条装攻真魔王",
       kr: "디스페어와 카드카 D로 손패를 돌려 젠마이오우 세팅",
-      es: "Despair from the Dark y Cardcar D ciclan la mano hacia Zmeniaoh",
+      es: "Tour Guide From the Underworld y Cardcar D ciclan la mano hacia Zmeniaoh",
     },
     overview: {
       jp: "かもめ亭CS8準優勝・てるよし選手のゼンマイ構築。1209期の風アップはファクトリー中心から《魔界発現世行きデスガイド》と《カードカー・D》による手札循環型へ進化。《発条装攻ゼンマイオー》と《No.16 ショック・ルーラー》をエクストラに据え、墓地肥やしと展開の両立を図った改良型です。",
-      en: "Teruyoshi's runner-up Kamome CS Wind-Up — the evolved 1209 build that swapped Factory reliance for Despair from the Dark plus Cardcar D hand cycling, aiming for Wind-Up Arsenal Zenmaioh and Shock Master.",
+      en: "Teruyoshi's runner-up Kamome CS Wind-Up — the evolved 1209 build that swapped Factory reliance for Tour Guide From the Underworld plus Cardcar D hand cycling, aiming for Wind-Up Arsenal Zenmaioh and Shock Master.",
       ch: "てるよし的かもめ亭CS亚军发条——1209发条从工厂轴进化为绝望引导+卡车D手牌循环型，目标发条装攻真魔王与震击主宰。",
       kr: "테루요시의 카모메 CS 준우승 윈드업 — 1209 윈드업이 팩토리 대신 디스페어+카드카 D 순환형으로 진화. 젠마이오우·쇼크 룰러를 노리는 개량형.",
-      es: "La build subcampeona de Teruyoshi en Kamome CS — la evolución 1209 que cambió Factory por Despair from the Dark y Cardcar D para ciclar la mano hacia Zmeniaoh.",
+      es: "La build subcampeona de Teruyoshi en Kamome CS — la evolución 1209 que cambió Factory por Tour Guide From the Underworld y Cardcar D para ciclar la mano hacia Zmeniaoh.",
     },
     strengths: {
       jp: [
@@ -840,7 +840,7 @@ export const FORMAT_1209_EXTRA_DECKS: RetroDeck[] = [
         "サイドのマクロコスモスで墓地対策を厚くできる",
       ],
       en: [
-        "Despair plus Cardcar D cycles the hand and cuts dead draws",
+        "Tour Guide plus Cardcar D cycles the hand and cuts dead draws",
         "Zmeniaoh and Shock Master secure the offense",
         "Macro Cosmos in the side covers graveyard hate",
       ],
@@ -855,7 +855,7 @@ export const FORMAT_1209_EXTRA_DECKS: RetroDeck[] = [
         "사이드 매크로 코스모스로 묘지 대응 강화",
       ],
       es: [
-        "Despair + Cardcar D ciclan la mano y reducen muertes",
+        "Tour Guide + Cardcar D ciclan la mano y reducen muertes",
         "Zmeniaoh y Shock Master aseguran el ataque",
         "Macro Cosmos en el side refuerza el cementerio",
       ],
@@ -886,17 +886,17 @@ export const FORMAT_1209_EXTRA_DECKS: RetroDeck[] = [
       {
         title: {
           jp: "デスガイド + カードカー・Dで手札循環 → ゼンマイオー",
-          en: "Despair + Cardcar D cycle → Zmeniaoh",
+          en: "Tour Guide + Cardcar D cycle → Zmeniaoh",
           ch: "绝望引导+卡车D循环 → 真魔王",
           kr: "디스페어+카드카 D 순환 → 젠마이오우",
-          es: "Despair + Cardcar D ciclan → Arsenal Zenmaioh",
+          es: "Tour Guide + Cardcar D ciclan → Arsenal Zenmaioh",
         },
         steps: {
           jp: "《魔界発現世行きデスガイド》で墓地を肥やし、《カードカー・D》で手札を補充。《ゼンマイラビット》《ゼンマイマジシャン》を展開して《発条装攻ゼンマイオー》を呼び、攻撃を通します。",
-          en: "Despair from the Dark fuels the graveyard while Cardcar D refills the hand; Rabbit and Magician develop into Wind-Up Arsenal Zenmaioh for the kill.",
+          en: "Tour Guide From the Underworld fuels the graveyard while Cardcar D refills the hand; Rabbit and Magician develop into Wind-Up Arsenal Zenmaioh for the kill.",
           ch: "绝望引导堆墓、卡车D补手，兔子与魔术师展开衔接发条装攻真魔王攻击。",
           kr: "디스페어가 묘지를 쌓고 카드카 D가 손패를 채움. 래빗·매지션을 전개해 젠마이오우로 공격.",
-          es: "Despair from the Dark llena el cementerio y Cardcar D repone la mano; Rabbit y Magician desembocan en Arsenal Zenmaioh.",
+          es: "Tour Guide From the Underworld llena el cementerio y Cardcar D repone la mano; Rabbit y Magician desembocan en Arsenal Zenmaioh.",
         },
       },
     ],
@@ -926,7 +926,7 @@ export const FORMAT_1209_EXTRA_DECKS: RetroDeck[] = [
     ],
     deckList: {
       monsters: [
-        c("魔界発現世行きデスガイド", "Despair from the Dark", 2),
+        c("魔界発現世行きデスガイド", "Tour Guide From the Underworld", 2),
         c("ゼンマイラビット", "Wind-Up Rabbit", 3),
         c("ゼンマイマジシャン", "Wind-Up Magician", 3),
         c("ゼンマイネズミ", "Wind-Up Rat", 3),

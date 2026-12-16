@@ -797,7 +797,7 @@ export const FORMAT_1209: RetroFormatData = {
           c("カオスポッド", "Morphing Jar #2", 2, "混沌壶"),
           c("バトルフェーダー", "Battle Fader", 1, "消战者"),
           c("デッキロック", "Deck Lockdown", 3, "卡组封锁"),
-          c("猛突進", "Super Rush Recklessly", 1, "猛突进"),
+          c("転生の予言", "The Transmigration Prophecy", 1, "转生的预言"),
           c("ブレイクスルー・スキル", "Breakthrough Skill", 2, "突破技能"),
           c("王宮の鉄壁", "Imperial Iron Wall", 2, "王宫的铁壁"),
           c("ソウルドレイン", "Soul Drain", 2, "灵魂抽取"),
@@ -968,7 +968,7 @@ export const FORMAT_1209: RetroFormatData = {
           c("フォトン・スラッシャー", "Photon Thrasher", 1, "光子斩击者"),
           c("ブラック・ホール", "Dark Hole", 1, "黑洞"),
           c("ツイスター", "Twister", 1, "龙卷"),
-          c("猛突進", "Super Rush Recklessly", 1, "猛突进"),
+          c("転生の予言", "The Transmigration Prophecy", 1, "转生的预言"),
           c("強制脱出装置", "Compulsory Evacuation Device", 1, "强制脱出装置"),
           c("オーバースペック", "Overworked", 1, "超载"),
           c("ソウルドレイン", "Soul Drain", 1, "灵魂抽取"),
@@ -1852,7 +1852,7 @@ export const FORMAT_1209: RetroFormatData = {
       },
       "overview": {
         "jp": "第3回熱波亭mini-LIMITED-（2025/11/15）で優勝したスティーラー選手のガジェット。《ブリキンギョ》3枚と《二重召喚》3枚でランク4エクシーズを素早く成立させ、《ギアギガント X》で機械族をサーチして手札を増やします。《群雄割拠》3枚・《ソウルドレイン》3枚・《マクロコスモス》2枚をサイドに用意し、環境上位に合わせて立ち回れます。",
-        "en": "Piloted by Stealer to 1st Place at the 3rd Neppatei mini -LIMITED- (2025/11/15). 3 Tin Goldfish and 3 Gemini Summon make Rank 4 Xyz easy, and Gear Gigant X searches extra Machines to refill the hand. The Side holds 3 Gozen... 3 Ancient Rules-style tech: 3 Crowd Control (Gunsou Kakkyo), 3 Soul Drain and 2 Macro Cosmos to adapt to the top decks.",
+        "en": "Piloted by Stealer to 1st Place at the 3rd Neppatei mini -LIMITED- (2025/11/15). 3 Tin Goldfish and 3 Double Summon make Rank 4 Xyz easy, and Gear Gigant X searches extra Machines to refill the hand. The Side holds 3 Gozen... 3 Ancient Rules-style tech: 3 Crowd Control (Gunsou Kakkyo), 3 Soul Drain and 2 Macro Cosmos to adapt to the top decks.",
         "ch": "スティーラー选手夺得第3届热波亭mini-LIMITED-（2025/11/15）冠军的齿轮。3张锡金鱼与3张二重召唤快速成立阶级4超量，齿轮巨人X检索机械族补充手牌；副卡有群雄割据×3、灵魂吸取×3与宇宙旋风×2。",
         "kr": "스틸러 선수가 제3회 열파정 mini-LIMITED-(2025/11/15)에서 우승한 가젯. 양철 금붕어·쌍둥이 소환 각 3장으로 랭크4를 빠르게 완성하고 기어 기간트 X로 기계족을 서치. 사이드에 군웅할거·소울 드레인·매크로 코스모스.",
         "es": "Lista de Stealer, campeón del 3.º Neppatei mini -LIMITED- (2025/11/15). Tin Goldfish y Invocación Gemela ×3 facilitan los Xyz de Rango 4 y Gear Gigant X busca Máquinas; el Side lleva Gunsou Kakkyo ×3, Soul Drain ×3 y Macro Cosmos ×2."
@@ -2023,7 +2023,7 @@ export const FORMAT_1209: RetroFormatData = {
           {
             "name": {
               "jp": "二重召喚",
-              "en": "Gemini Summon",
+              "en": "Double Summon",
               "ch": "二重召喚"
             },
             "count": 3
@@ -5239,7 +5239,7 @@ export const FORMAT_1209: RetroFormatData = {
           c("サイクロン", "Mystical Space Typhoon", 1, "旋风"),
           c("次元幽閉", "Dimensional Prison", 2, "次元幽闭"),
           c("御前試合", "Gozen Match", 2),
-          c("The Transmigration Prophecy", "The Transmigration Prophecy", 2),
+          c("転生の予言", "The Transmigration Prophecy", 2, "转生的预言"),
           c("影を封じる魔法陣", "Shadow-Imprisoning Mirror", 2),
           c("群雄割拠", "Rivalry of Warlords", 2, "群雄割据"),
         ],
