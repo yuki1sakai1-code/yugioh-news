@@ -212,6 +212,7 @@ export const UI_STRINGS: Record<
     sharedCards: string;
     compareHowTo: string;
     compareFeatureNote: string;
+    deckViewHint: string;
     strengths: string;
     weaknesses: string;
     keyCombos: string;
@@ -287,6 +288,8 @@ export const UI_STRINGS: Record<
       "使い方：各デッキ右の⚖ボタンで2つ選ぶと、下に比較パネルが表示されます。選択は保存されるので、1103⇄1209ページを移動して環境をまたいだ比較もできます。",
     compareFeatureNote:
       "各デッキ右の⚖ボタンで2つ選ぶと、カード画像・テキストを横並びで比較できます（1103⇄1209・OCG⇄TCGも可）",
+    deckViewHint:
+      "デフォルトでは全デッキを表示します。デッキをクリックするとそのデッキだけの詳細を表示し、もう一度クリックすると全デッキ表示に戻ります。",
     strengths: "強み・勝ち筋",
     weaknesses: "弱点・メタ対策",
     keyCombos: "基本展開・重要ギミック",
@@ -363,6 +366,8 @@ export const UI_STRINGS: Record<
       "How to use: click the ⚖ button on two decks to reveal the comparison panel below. Your selection is saved, so you can also compare across the 1103 and 1209 pages.",
     compareFeatureNote:
       "Click the ⚖ button on any two decks to compare card images and lists side by side (works across 1103⇄1209 and OCG⇄TCG)",
+    deckViewHint:
+      "All decks are shown by default. Click a deck to show only its details; click it again to return to the full list.",
     strengths: "Strengths & Win Conditions",
     weaknesses: "Weaknesses & Counterplay",
     keyCombos: "Core Combos & Synergies",
@@ -439,6 +444,8 @@ export const UI_STRINGS: Record<
       "使用方法：点击两个卡组右侧的⚖按钮，下方会显示对比面板。选择会被保存，因此也可以在1103⇄1209页面之间移动进行跨环境对比。",
     compareFeatureNote:
       "点击任意两个卡组右侧的⚖按钮，即可并排对比卡片图像与卡表（支持1103⇄1209及OCG⇄TCG跨环境对比）",
+    deckViewHint:
+      "默认显示所有卡组。点击卡组仅显示该卡组详情，再次点击恢复显示全部。",
     strengths: "卡组优势与致胜点",
     weaknesses: "弱点与针对手段",
     keyCombos: "核心展开与配合",
@@ -515,6 +522,8 @@ export const UI_STRINGS: Record<
       "사용 방법: 각 덱 오른쪽의 ⚖ 버튼으로 2개를 선택하면 아래에 비교 패널이 표시됩니다. 선택이 저장되므로 1103⇄1209 페이지를 오가며 환경 간 비교도 가능합니다.",
     compareFeatureNote:
       "각 덱 오른쪽의 ⚖ 버튼으로 2개를 선택하면 카드 이미지·텍스트를 나란히 비교할 수 있습니다 (1103⇄1209·OCG⇄TCG 가능)",
+    deckViewHint:
+      "기본적으로 모든 덱을 표시합니다. 덱을 클릭하면 해당 덱만 표시되고, 다시 클릭하면 전체 목록으로 돌아갑니다.",
     strengths: "강점 · 승리 플랜",
     weaknesses: "약점 · 메타 대책",
     keyCombos: "핵심 전개 · 주요 기믹",
@@ -591,6 +600,8 @@ export const UI_STRINGS: Record<
       "Cómo usar: pulsa el botón ⚖ de dos mazos para mostrar el panel de comparación debajo. La selección se guarda, así que también puedes comparar entre las páginas 1103 y 1209.",
     compareFeatureNote:
       "Pulsa el botón ⚖ de dos mazos para comparar imágenes y listas una al lado de la otra (válido entre 1103⇄1209 y OCG⇄TCG)",
+    deckViewHint:
+      "Por defecto se muestran todos los mazos. Haz clic en un mazo para ver solo sus detalles; haz clic de nuevo para volver a la lista completa.",
     strengths: "Fortalezas y Condiciones de Victoria",
     weaknesses: "Debilidades y Respuestas",
     keyCombos: "Combos Clave y Sinergias",

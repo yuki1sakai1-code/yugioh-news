@@ -178,7 +178,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
   const hasTcg = format.decks.some((d) => d.region === "tcg");
   const [region, setRegion] = useState<"ocg" | "tcg">("ocg");
   const [banlistOpen, setBanlistOpen] = useState(false);
-  const [selectedSlug, setSelectedSlug] = useState(format.decks[0]?.slug || "");
+  const [selectedSlug, setSelectedSlug] = useState<string | null>(null);
   const [compareKeys, setCompareKeys] = useState<string[]>([]);
 
   // Restore comparison selection (survives navigation between 1103/1209 pages)
@@ -240,12 +240,15 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
 
   const switchRegion = (next: "ocg" | "tcg") => {
     setRegion(next);
-    const first = format.decks.find((d) => (d.region || "ocg") === next);
-    if (first) setSelectedSlug(first.slug);
+    setSelectedSlug(null);
   };
 
-  const activeDeck =
-    regionDecks.find((d) => d.slug === selectedSlug) || regionDecks[0];
+  const activeDeck = selectedSlug
+    ? regionDecks.find((d) => d.slug === selectedSlug) || null
+    : null;
+
+  // null selection = show every deck in the region; a slug shows only that deck
+  const detailDecks = activeDeck ? [activeDeck] : regionDecks;
 
   const compareDecks = compareEntries.map((e) => e.deck);
 
@@ -445,7 +448,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
 
         <div className="flex flex-wrap gap-2.5">
           {regionDecks.map((deck) => {
-            const active = deck.slug === activeDeck.slug;
+            const active = deck.slug === selectedSlug;
             const ckey = `${format.id}:${deck.slug}`;
             const inCompare = compareKeys.includes(ckey);
             return (
@@ -461,7 +464,9 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
               >
                 <button
                   type="button"
-                  onClick={() => setSelectedSlug(deck.slug)}
+                  onClick={() =>
+                    setSelectedSlug((cur) => (cur === deck.slug ? null : deck.slug))
+                  }
                   className={`flex cursor-pointer items-center gap-2 rounded-lg px-3 py-1.5 text-left text-sm font-bold transition-colors ${
                     active
                       ? "text-white"
@@ -508,6 +513,9 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
         </div>
 
         <p className="mt-3 text-[11px] font-semibold leading-relaxed text-slate-400 dark:text-slate-500">
+          {t.deckViewHint}
+        </p>
+        <p className="mt-1.5 text-[11px] font-semibold leading-relaxed text-slate-400 dark:text-slate-500">
           {t.compareHowTo}
         </p>
 
@@ -682,9 +690,15 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
           </div>
         )}
 
-        {/* Active Deck Detail Card */}
-        {activeDeck && (
-          <div className="mt-6 overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+        {/* Deck Detail Cards */}
+        <div className="mt-6 space-y-6">
+          {detailDecks.map((deck) => {
+            const activeDeck = deck;
+            return (
+          <div
+            key={deck.slug}
+            className="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm"
+          >
             <div className={`h-2 w-full bg-gradient-to-r ${activeDeck.accentColor}`} />
             <div className="p-6 sm:p-8 space-y-8">
               <div>
@@ -939,7 +953,9 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
               </div>
             </div>
           </div>
-        )}
+            );
+          })}
+        </div>
       </section>
 
       {/* Affiliate / Card Shop Recommendations */}
