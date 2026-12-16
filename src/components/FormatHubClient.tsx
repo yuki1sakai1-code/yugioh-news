@@ -443,7 +443,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
           </div>
         )}
 
-        <div className="flex flex-col gap-2">
+        <div className="flex flex-wrap gap-2.5">
           {regionDecks.map((deck) => {
             const active = deck.slug === activeDeck.slug;
             const ckey = `${format.id}:${deck.slug}`;
@@ -462,14 +462,14 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                 <button
                   type="button"
                   onClick={() => setSelectedSlug(deck.slug)}
-                  className={`flex min-w-0 flex-1 cursor-pointer items-center gap-2 rounded-lg px-3 py-2 text-left text-sm font-bold transition-colors ${
+                  className={`flex cursor-pointer items-center gap-2 rounded-lg px-3 py-1.5 text-left text-sm font-bold transition-colors ${
                     active
                       ? "text-white"
                       : "text-slate-700 dark:text-slate-200 hover:text-indigo-600 dark:hover:text-indigo-300"
                   }`}
                 >
                   <span
-                    className={`shrink-0 rounded px-1.5 py-0.5 text-[10px] font-extrabold ${
+                    className={`rounded px-1.5 py-0.5 text-[10px] font-extrabold ${
                       active
                         ? "bg-white/20 text-white"
                         : deck.tournamentResult?.placement === "優勝"
@@ -483,7 +483,9 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                       ? deck.tournamentResult.placementLocalized[locale]
                       : deck.tier}
                   </span>
-                  <span className="truncate">{deckName(deck)}</span>
+                  <span className="max-w-[50vw] truncate sm:max-w-[16rem] lg:max-w-none">
+                    {deckName(deck)}
+                  </span>
                 </button>
                 <button
                   type="button"
@@ -817,7 +819,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
               </div>
 
               {/* Decklist Grid */}
-              <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+              <div className="grid gap-4">
                 <CardListSection
                   title={t.monsters}
                   cards={activeDeck.deckList.monsters}
