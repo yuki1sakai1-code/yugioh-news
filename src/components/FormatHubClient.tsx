@@ -352,42 +352,60 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
                   <Layers className="h-4 w-4 text-indigo-500" />
                   {t.cardGalleryTitle}
                 </h4>
-                <div className="grid grid-cols-4 gap-2.5 sm:grid-cols-6 lg:grid-cols-8">
-                  {[
-                    ...activeDeck.deckList.monsters,
-                    ...activeDeck.deckList.spells,
-                    ...activeDeck.deckList.traps,
-                    ...activeDeck.deckList.extra,
-                    ...activeDeck.deckList.side,
-                  ]
-                    .flatMap((card) =>
+                <div className="space-y-4">
+                  {(
+                    [
+                      {
+                        title: t.mainDeck,
+                        cards: [
+                          ...activeDeck.deckList.monsters,
+                          ...activeDeck.deckList.spells,
+                          ...activeDeck.deckList.traps,
+                        ],
+                      },
+                      { title: t.extraDeck, cards: activeDeck.deckList.extra },
+                      { title: t.sideDeck, cards: activeDeck.deckList.side },
+                    ] as { title: string; cards: DeckCardEntry[] }[]
+                  ).map((group) => {
+                    const copies = group.cards.flatMap((card) =>
                       Array.from({ length: card.count }, () => card)
-                    )
-                    .map((card, idx) => {
-                      const img = CARD_IMAGES[card.name.en];
-                      const label = card.name[locale] || card.name.en;
-                      return (
-                        <div
-                          key={`gallery-${idx}`}
-                          title={label}
-                          className="group relative overflow-hidden rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 shadow-xs"
-                        >
-                          {img ? (
-                            // eslint-disable-next-line @next/next/no-img-element
-                            <img
-                              src={img}
-                              alt={label}
-                              loading="lazy"
-                              className="block aspect-[5/7] w-full object-cover transition-transform duration-200 group-hover:scale-105"
-                            />
-                          ) : (
-                            <div className="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 dark:bg-slate-800 p-1.5 text-center text-[10px] font-semibold leading-tight text-slate-500 dark:text-slate-400">
-                              {label}
-                            </div>
-                          )}
+                    );
+                    if (copies.length === 0) return null;
+                    return (
+                      <div key={group.title}>
+                        <div className="mb-2 text-xs font-extrabold text-slate-500 dark:text-slate-400">
+                          {group.title} ({copies.length})
                         </div>
-                      );
-                    })}
+                        <div className="grid grid-cols-4 gap-2.5 sm:grid-cols-6 lg:grid-cols-8">
+                          {copies.map((card, idx) => {
+                            const img = CARD_IMAGES[card.name.en];
+                            const label = card.name[locale] || card.name.en;
+                            return (
+                              <div
+                                key={`${group.title}-${idx}`}
+                                title={label}
+                                className="group relative overflow-hidden rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 shadow-xs"
+                              >
+                                {img ? (
+                                  // eslint-disable-next-line @next/next/no-img-element
+                                  <img
+                                    src={img}
+                                    alt={label}
+                                    loading="lazy"
+                                    className="block aspect-[5/7] w-full object-cover transition-transform duration-200 group-hover:scale-105"
+                                  />
+                                ) : (
+                                  <div className="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 dark:bg-slate-800 p-1.5 text-center text-[10px] font-semibold leading-tight text-slate-500 dark:text-slate-400">
+                                    {label}
+                                  </div>
+                                )}
+                              </div>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    );
+                  })}
                 </div>
               </div>
 

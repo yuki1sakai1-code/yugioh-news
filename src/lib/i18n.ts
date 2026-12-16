@@ -198,6 +198,7 @@ export const UI_STRINGS: Record<
     monsters: string;
     spells: string;
     traps: string;
+    mainDeck: string;
     extraDeck: string;
     sideDeck: string;
     cardGalleryTitle: string;
@@ -260,6 +261,7 @@ export const UI_STRINGS: Record<
     monsters: "モンスター",
     spells: "魔法",
     traps: "罠",
+    mainDeck: "メインデッキ",
     extraDeck: "エクストラデッキ",
     sideDeck: "サイドデッキ",
     cardGalleryTitle: "カード一覧ビュー",
@@ -323,6 +325,7 @@ export const UI_STRINGS: Record<
     monsters: "Monsters",
     spells: "Spells",
     traps: "Traps",
+    mainDeck: "Main Deck",
     extraDeck: "Extra Deck",
     sideDeck: "Side Deck",
     cardGalleryTitle: "Card Gallery View",
@@ -386,6 +389,7 @@ export const UI_STRINGS: Record<
     monsters: "怪兽卡",
     spells: "魔法卡",
     traps: "陷阱卡",
+    mainDeck: "主卡组",
     extraDeck: "额外卡组",
     sideDeck: "副卡组",
     cardGalleryTitle: "卡片一览视图",
@@ -449,6 +453,7 @@ export const UI_STRINGS: Record<
     monsters: "몬스터",
     spells: "마법",
     traps: "함정",
+    mainDeck: "메인 덱",
     extraDeck: "엑스트라 덱",
     sideDeck: "사이드 덱",
     cardGalleryTitle: "카드 갤러리 뷰",
@@ -512,6 +517,7 @@ export const UI_STRINGS: Record<
     monsters: "Monstruos",
     spells: "Mágicas",
     traps: "Trampas",
+    mainDeck: "Mazo Principal",
     extraDeck: "Deck Extra",
     sideDeck: "Side Deck",
     cardGalleryTitle: "Vista de Galería de Cartas",
