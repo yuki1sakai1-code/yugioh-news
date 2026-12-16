@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   AlertTriangle,
   BookOpen,
@@ -25,6 +25,7 @@ import { DeckCardEntry, Locale, RetroDeck, RetroFormatData } from "@/types/conte
 interface FormatHubClientProps {
   locale: Locale;
   format: RetroFormatData;
+  otherFormat?: RetroFormatData;
 }
 
 function CardListSection({
@@ -170,14 +171,68 @@ function CompareGallery({
   );
 }
 
-export function FormatHubClient({ locale, format }: FormatHubClientProps) {
+const COMPARE_STORAGE_KEY = "duel-compare-decks";
+
+export function FormatHubClient({ locale, format, otherFormat }: FormatHubClientProps) {
   const t = UI_STRINGS[locale];
   const hasTcg = format.decks.some((d) => d.region === "tcg");
   const [region, setRegion] = useState<"ocg" | "tcg">("ocg");
   const [banlistOpen, setBanlistOpen] = useState(false);
   const [selectedSlug, setSelectedSlug] = useState(format.decks[0]?.slug || "");
-  const [compareSlugs, setCompareSlugs] = useState<string[]>([]);
-  const [compareOpen, setCompareOpen] = useState(false);
+  const [compareKeys, setCompareKeys] = useState<string[]>([]);
+
+  // Restore comparison selection (survives navigation between 1103/1209 pages)
+  useEffect(() => {
+    try {
+      const saved = JSON.parse(localStorage.getItem(COMPARE_STORAGE_KEY) || "[]");
+      if (Array.isArray(saved)) {
+        setCompareKeys(
+          saved.filter((k): k is string => typeof k === "string").slice(0, 2)
+        );
+      }
+    } catch {
+      /* ignore */
+    }
+  }, []);
+
+  const updateCompare = (keys: string[]) => {
+    setCompareKeys(keys);
+    try {
+      localStorage.setItem(COMPARE_STORAGE_KEY, JSON.stringify(keys));
+    } catch {
+      /* ignore */
+    }
+  };
+
+  // Decks eligible for comparison: current format + the other retro format
+  const comparePool = [
+    ...format.decks.map((d) => ({
+      key: `${format.id}:${d.slug}`,
+      deck: d,
+      formatId: format.id as string,
+    })),
+    ...(otherFormat
+      ? otherFormat.decks.map((d) => ({
+          key: `${otherFormat.id}:${d.slug}`,
+          deck: d,
+          formatId: otherFormat.id as string,
+        }))
+      : []),
+  ];
+
+  const compareEntries = compareKeys
+    .map((k) => comparePool.find((e) => e.key === k))
+    .filter((e): e is NonNullable<typeof e> => Boolean(e));
+
+  const toggleCompare = (key: string) => {
+    updateCompare(
+      compareKeys.includes(key)
+        ? compareKeys.filter((k) => k !== key)
+        : compareKeys.length >= 2
+        ? [compareKeys[1], key]
+        : [...compareKeys, key]
+    );
+  };
 
   const regionDecks = format.decks.filter(
     (d) => (d.region || "ocg") === (hasTcg ? region : "ocg")
@@ -192,17 +247,7 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
   const activeDeck =
     regionDecks.find((d) => d.slug === selectedSlug) || regionDecks[0];
 
-  const compareDecks = compareSlugs
-    .map((s) => format.decks.find((d) => d.slug === s))
-    .filter((d): d is RetroDeck => Boolean(d));
-
-  const toggleCompare = (slug: string) => {
-    setCompareSlugs((prev) => {
-      if (prev.includes(slug)) return prev.filter((s) => s !== slug);
-      if (prev.length >= 2) return [prev[1], slug];
-      return [...prev, slug];
-    });
-  };
+  const compareDecks = compareEntries.map((e) => e.deck);
 
   const sharedCards =
     compareDecks.length === 2
@@ -394,37 +439,235 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
         <div className="flex flex-wrap gap-2.5">
           {regionDecks.map((deck) => {
             const active = deck.slug === activeDeck.slug;
+            const ckey = `${format.id}:${deck.slug}`;
+            const inCompare = compareKeys.includes(ckey);
             return (
-              <button
+              <div
                 key={deck.slug}
-                type="button"
-                onClick={() => setSelectedSlug(deck.slug)}
-                className={`flex items-center gap-2 rounded-xl border px-4 py-2.5 text-left text-sm font-bold transition-all cursor-pointer ${
+                className={`flex items-center gap-1 rounded-xl border py-1 pl-1 pr-1.5 transition-all ${
                   active
-                    ? "border-indigo-600 bg-indigo-600 text-white shadow-sm"
-                    : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:border-indigo-400"
+                    ? "border-indigo-600 bg-indigo-600 shadow-sm"
+                    : inCompare
+                    ? "border-emerald-500 bg-emerald-50 dark:bg-emerald-500/10"
+                    : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
                 }`}
               >
-                <span
-                  className={`rounded px-1.5 py-0.5 text-[10px] font-extrabold ${
+                <button
+                  type="button"
+                  onClick={() => setSelectedSlug(deck.slug)}
+                  className={`flex cursor-pointer items-center gap-2 rounded-lg px-3 py-1.5 text-left text-sm font-bold transition-colors ${
                     active
-                      ? "bg-white/20 text-white"
-                      : deck.tournamentResult?.placement === "優勝"
-                      ? "bg-amber-100 text-amber-800 dark:bg-amber-500/20 dark:text-amber-300"
-                      : deck.tournamentResult?.placement === "準優勝"
-                      ? "bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-200"
-                      : "bg-indigo-100 text-indigo-800 dark:bg-indigo-500/20 dark:text-indigo-300"
+                      ? "text-white"
+                      : "text-slate-700 dark:text-slate-200 hover:text-indigo-600 dark:hover:text-indigo-300"
                   }`}
                 >
-                  {deck.tournamentResult
-                    ? deck.tournamentResult.placementLocalized[locale]
-                    : deck.tier}
-                </span>
-                <span>{deck.name[locale]}</span>
-              </button>
+                  <span
+                    className={`rounded px-1.5 py-0.5 text-[10px] font-extrabold ${
+                      active
+                        ? "bg-white/20 text-white"
+                        : deck.tournamentResult?.placement === "優勝"
+                        ? "bg-amber-100 text-amber-800 dark:bg-amber-500/20 dark:text-amber-300"
+                        : deck.tournamentResult?.placement === "準優勝"
+                        ? "bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-200"
+                        : "bg-indigo-100 text-indigo-800 dark:bg-indigo-500/20 dark:text-indigo-300"
+                    }`}
+                  >
+                    {deck.tournamentResult
+                      ? deck.tournamentResult.placementLocalized[locale]
+                      : deck.tier}
+                  </span>
+                  <span>{deck.name[locale]}</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => toggleCompare(ckey)}
+                  title={inCompare ? t.compareRemove : t.compareAdd}
+                  aria-label={inCompare ? t.compareRemove : t.compareAdd}
+                  className={`flex h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-lg transition-colors ${
+                    inCompare
+                      ? "bg-emerald-500 text-white"
+                      : active
+                      ? "bg-white/15 text-white/80 hover:bg-white/25"
+                      : "text-slate-400 hover:bg-indigo-50 hover:text-indigo-600 dark:hover:bg-indigo-500/15 dark:hover:text-indigo-300"
+                  }`}
+                >
+                  <Scale className="h-4 w-4" />
+                </button>
+              </div>
             );
           })}
         </div>
+
+        {/* Inline Deck Comparison */}
+        {compareEntries.length > 0 && (
+          <div className="mt-6 overflow-hidden rounded-2xl border border-emerald-300/70 dark:border-emerald-500/30 bg-white dark:bg-slate-900 shadow-sm">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-emerald-200/60 dark:border-emerald-500/20 bg-emerald-50/60 dark:bg-emerald-500/5 px-5 py-3.5">
+              <div className="flex items-center gap-2 text-sm font-extrabold text-slate-900 dark:text-white">
+                <Scale className="h-4 w-4 text-emerald-500" />
+                {t.compareTitle}
+                <span className="text-xs font-bold text-slate-400">
+                  {compareEntries.length}/2
+                </span>
+              </div>
+              <div className="flex items-center gap-2">
+                {compareEntries.map((e) => (
+                  <span
+                    key={e.key}
+                    className="inline-flex items-center gap-1.5 rounded-full bg-emerald-100 dark:bg-emerald-500/20 px-3 py-1 text-xs font-bold text-emerald-900 dark:text-emerald-200"
+                  >
+                    <span className="rounded bg-emerald-600/15 px-1 font-mono text-[9px] font-extrabold">
+                      {e.formatId}
+                    </span>
+                    {e.deck.name[locale]}
+                    <button
+                      type="button"
+                      onClick={() => toggleCompare(e.key)}
+                      className="cursor-pointer text-emerald-500 hover:text-rose-500"
+                      aria-label={t.compareRemove}
+                    >
+                      <X className="h-3.5 w-3.5" />
+                    </button>
+                  </span>
+                ))}
+                {compareEntries.length < 2 && (
+                  <span className="text-[11px] font-semibold text-slate-400">
+                    {t.compareNeedTwo}
+                  </span>
+                )}
+                <button
+                  type="button"
+                  onClick={() => updateCompare([])}
+                  className="cursor-pointer rounded-lg border border-slate-200 dark:border-slate-700 px-3 py-1 text-xs font-bold text-slate-500 dark:text-slate-400 hover:border-rose-300 hover:text-rose-500"
+                >
+                  {t.compareClear}
+                </button>
+              </div>
+            </div>
+
+            {compareEntries.length === 2 ? (
+              <div className="p-5">
+                {sharedCards.length > 0 && (
+                  <div className="mb-5 rounded-xl border border-emerald-200/70 dark:border-emerald-500/20 bg-emerald-50/50 dark:bg-emerald-500/5 p-4">
+                    <div className="mb-2 text-xs font-extrabold text-emerald-700 dark:text-emerald-400">
+                      {t.sharedCards} ({sharedCards.length})
+                    </div>
+                    <div className="grid grid-cols-6 gap-2 sm:grid-cols-8 lg:grid-cols-10">
+                      {sharedCards.map((card) => {
+                        const img = CARD_IMAGES[card.name.en];
+                        const label = card.name[locale] || card.name.en;
+                        return (
+                          <div
+                            key={card.name.en}
+                            title={label}
+                            className="overflow-hidden rounded-md border border-emerald-200/60 dark:border-emerald-500/20 bg-white dark:bg-slate-950"
+                          >
+                            {img ? (
+                              // eslint-disable-next-line @next/next/no-img-element
+                              <img
+                                src={img}
+                                alt={label}
+                                loading="lazy"
+                                className="block aspect-[5/7] w-full object-cover"
+                              />
+                            ) : (
+                              <div className="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 dark:bg-slate-800 p-1 text-center text-[8px] font-semibold text-slate-500 dark:text-slate-400">
+                                {label}
+                              </div>
+                            )}
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
+
+                <div className="grid gap-5 lg:grid-cols-2">
+                  {compareDecks.map((deck, i) => {
+                    const entry = compareEntries[i];
+                    return (
+                      <div
+                        key={entry.key}
+                        className="overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800"
+                      >
+                        <div className={`h-1.5 w-full bg-gradient-to-r ${deck.accentColor}`} />
+                        <div className="p-4 sm:p-5">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className="rounded bg-slate-900 dark:bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] font-extrabold text-white dark:text-slate-900">
+                              {entry.formatId}
+                            </span>
+                            {deck.tournamentResult && (
+                              <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 dark:bg-amber-500/20 px-2.5 py-0.5 text-[11px] font-extrabold text-amber-900 dark:text-amber-300">
+                                <Trophy className="h-3 w-3" />
+                                {deck.tournamentResult.placementLocalized[locale]}
+                              </span>
+                            )}
+                            <span className="rounded-full bg-indigo-100 dark:bg-indigo-500/20 px-2.5 py-0.5 text-[11px] font-extrabold text-indigo-800 dark:text-indigo-300">
+                              {deck.tier}
+                            </span>
+                          </div>
+                          <h4 className="mt-1.5 text-base font-extrabold text-slate-900 dark:text-white">
+                            {deck.name[locale]}
+                          </h4>
+                          {deck.tournamentResult && (
+                            <p className="mt-0.5 text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                              {deck.tournamentResult.tournamentName} ({deck.tournamentResult.date}) —{" "}
+                              {deck.tournamentResult.pilot}
+                            </p>
+                          )}
+                          <div className="mt-4">
+                            <CompareGallery
+                              deck={deck}
+                              locale={locale}
+                              groupTitle={(key) =>
+                                key === "main" ? t.mainDeck : key === "extra" ? t.extraDeck : t.sideDeck
+                              }
+                            />
+                          </div>
+                          <div className="mt-4 grid gap-3">
+                            <CardListSection
+                              title={t.monsters}
+                              cards={deck.deckList.monsters}
+                              locale={locale}
+                              badgeClass="bg-amber-100 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300"
+                            />
+                            <CardListSection
+                              title={t.spells}
+                              cards={deck.deckList.spells}
+                              locale={locale}
+                              badgeClass="bg-emerald-100 text-emerald-900 dark:bg-emerald-500/20 dark:text-emerald-300"
+                            />
+                            <CardListSection
+                              title={t.traps}
+                              cards={deck.deckList.traps}
+                              locale={locale}
+                              badgeClass="bg-fuchsia-100 text-fuchsia-900 dark:bg-fuchsia-500/20 dark:text-fuchsia-300"
+                            />
+                            <CardListSection
+                              title={t.extraDeck}
+                              cards={deck.deckList.extra}
+                              locale={locale}
+                              badgeClass="bg-indigo-100 text-indigo-900 dark:bg-indigo-500/20 dark:text-indigo-300"
+                            />
+                            <CardListSection
+                              title={t.sideDeck}
+                              cards={deck.deckList.side}
+                              locale={locale}
+                              badgeClass="bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-200"
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            ) : (
+              <p className="px-5 py-4 text-xs font-semibold text-slate-500 dark:text-slate-400">
+                {t.compareHint}
+              </p>
+            )}
+          </div>
+        )}
 
         {/* Active Deck Detail Card */}
         {activeDeck && (
@@ -448,15 +691,15 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
                   </span>
                   <button
                     type="button"
-                    onClick={() => toggleCompare(activeDeck.slug)}
+                    onClick={() => toggleCompare(`${format.id}:${activeDeck.slug}`)}
                     className={`inline-flex cursor-pointer items-center gap-1 rounded-full border px-3 py-0.5 text-xs font-extrabold transition-colors ${
-                      compareSlugs.includes(activeDeck.slug)
-                        ? "border-indigo-500 bg-indigo-600 text-white"
-                        : "border-slate-300 dark:border-slate-600 text-slate-600 dark:text-slate-300 hover:border-indigo-400 hover:text-indigo-600 dark:hover:text-indigo-300"
+                      compareKeys.includes(`${format.id}:${activeDeck.slug}`)
+                        ? "border-emerald-500 bg-emerald-500 text-white"
+                        : "border-slate-300 dark:border-slate-600 text-slate-600 dark:text-slate-300 hover:border-emerald-400 hover:text-emerald-600 dark:hover:text-emerald-300"
                     }`}
                   >
                     <Scale className="h-3.5 w-3.5" />
-                    {compareSlugs.includes(activeDeck.slug) ? t.compareRemove : t.compareAdd}
+                    {compareKeys.includes(`${format.id}:${activeDeck.slug}`) ? t.compareRemove : t.compareAdd}
                   </button>
                 </div>
                 <h3 className="mt-2 text-2xl font-extrabold text-slate-900 dark:text-white">
@@ -685,162 +928,6 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
           </div>
         )}
       </section>
-
-      {/* Compare Tray */}
-      {compareSlugs.length > 0 && (
-        <div className="sticky bottom-4 z-30 mx-auto flex w-fit max-w-full flex-wrap items-center justify-center gap-2 rounded-2xl border border-indigo-200 dark:border-indigo-500/30 bg-white/95 dark:bg-slate-900/95 px-4 py-2.5 shadow-lg backdrop-blur">
-          <Scale className="h-4 w-4 text-indigo-500" />
-          <span className="text-xs font-extrabold text-slate-700 dark:text-slate-200">
-            {t.compareTitle}
-          </span>
-          {compareSlugs.map((slug) => {
-            const d = format.decks.find((x) => x.slug === slug);
-            return (
-              <span
-                key={slug}
-                className="inline-flex items-center gap-1.5 rounded-full bg-indigo-50 dark:bg-indigo-500/15 px-3 py-1 text-xs font-bold text-indigo-800 dark:text-indigo-200"
-              >
-                {d?.name[locale]}
-                <button
-                  type="button"
-                  onClick={() => toggleCompare(slug)}
-                  className="cursor-pointer text-indigo-400 hover:text-rose-500"
-                  aria-label={t.compareRemove}
-                >
-                  <X className="h-3.5 w-3.5" />
-                </button>
-              </span>
-            );
-          })}
-          {compareSlugs.length < 2 && (
-            <span className="text-[11px] font-semibold text-slate-400">{t.compareNeedTwo}</span>
-          )}
-          <button
-            type="button"
-            onClick={() => setCompareOpen(true)}
-            disabled={compareSlugs.length < 2}
-            className="cursor-pointer rounded-lg bg-indigo-600 px-4 py-1.5 text-xs font-extrabold text-white transition-colors hover:bg-indigo-500 disabled:cursor-not-allowed disabled:opacity-40"
-          >
-            {t.compareOpen}
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              setCompareSlugs([]);
-              setCompareOpen(false);
-            }}
-            className="cursor-pointer rounded-lg border border-slate-200 dark:border-slate-700 px-3 py-1.5 text-xs font-bold text-slate-500 dark:text-slate-400 hover:border-rose-300 hover:text-rose-500"
-          >
-            {t.compareClear}
-          </button>
-        </div>
-      )}
-
-      {/* Compare Modal */}
-      {compareOpen && compareDecks.length === 2 && (
-        <div
-          className="fixed inset-0 z-50 overflow-y-auto bg-slate-950/60 p-4 backdrop-blur-sm"
-          onClick={() => setCompareOpen(false)}
-        >
-          <div
-            className="mx-auto my-6 max-w-6xl rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-2xl sm:p-7"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <div className="mb-5 flex items-center justify-between gap-3">
-              <h3 className="flex items-center gap-2 text-lg font-extrabold text-slate-900 dark:text-white">
-                <Scale className="h-5 w-5 text-indigo-500" />
-                {t.compareTitle}
-              </h3>
-              <button
-                type="button"
-                onClick={() => setCompareOpen(false)}
-                className="cursor-pointer rounded-lg border border-slate-200 dark:border-slate-700 p-2 text-slate-500 hover:border-rose-300 hover:text-rose-500"
-                aria-label="Close"
-              >
-                <X className="h-4 w-4" />
-              </button>
-            </div>
-
-            {/* Shared cards */}
-            {sharedCards.length > 0 && (
-              <div className="mb-6 rounded-xl border border-emerald-200/70 dark:border-emerald-500/20 bg-emerald-50/50 dark:bg-emerald-500/5 p-4">
-                <div className="mb-2 text-xs font-extrabold text-emerald-700 dark:text-emerald-400">
-                  {t.sharedCards} ({sharedCards.length})
-                </div>
-                <div className="grid grid-cols-6 gap-2 sm:grid-cols-8 lg:grid-cols-10">
-                  {sharedCards.map((card) => {
-                    const img = CARD_IMAGES[card.name.en];
-                    const label = card.name[locale] || card.name.en;
-                    return (
-                      <div
-                        key={card.name.en}
-                        title={label}
-                        className="overflow-hidden rounded-md border border-emerald-200/60 dark:border-emerald-500/20 bg-white dark:bg-slate-950"
-                      >
-                        {img ? (
-                          // eslint-disable-next-line @next/next/no-img-element
-                          <img
-                            src={img}
-                            alt={label}
-                            loading="lazy"
-                            className="block aspect-[5/7] w-full object-cover"
-                          />
-                        ) : (
-                          <div className="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 dark:bg-slate-800 p-1 text-center text-[8px] font-semibold text-slate-500 dark:text-slate-400">
-                            {label}
-                          </div>
-                        )}
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
-            )}
-
-            <div className="grid gap-6 lg:grid-cols-2">
-              {compareDecks.map((deck) => (
-                <div
-                  key={deck.slug}
-                  className="overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800"
-                >
-                  <div className={`h-1.5 w-full bg-gradient-to-r ${deck.accentColor}`} />
-                  <div className="p-4 sm:p-5">
-                    <div className="flex flex-wrap items-center gap-2">
-                      {deck.tournamentResult && (
-                        <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 dark:bg-amber-500/20 px-2.5 py-0.5 text-[11px] font-extrabold text-amber-900 dark:text-amber-300">
-                          <Trophy className="h-3 w-3" />
-                          {deck.tournamentResult.placementLocalized[locale]}
-                        </span>
-                      )}
-                      <span className="rounded-full bg-indigo-100 dark:bg-indigo-500/20 px-2.5 py-0.5 text-[11px] font-extrabold text-indigo-800 dark:text-indigo-300">
-                        {deck.tier}
-                      </span>
-                    </div>
-                    <h4 className="mt-1.5 text-base font-extrabold text-slate-900 dark:text-white">
-                      {deck.name[locale]}
-                    </h4>
-                    {deck.tournamentResult && (
-                      <p className="mt-0.5 text-[11px] font-semibold text-slate-500 dark:text-slate-400">
-                        {deck.tournamentResult.tournamentName} ({deck.tournamentResult.date}) —{" "}
-                        {deck.tournamentResult.pilot}
-                      </p>
-                    )}
-                    <div className="mt-4">
-                      <CompareGallery
-                        deck={deck}
-                        locale={locale}
-                        groupTitle={(key) =>
-                          key === "main" ? t.mainDeck : key === "extra" ? t.extraDeck : t.sideDeck
-                        }
-                      />
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      )}
 
       {/* Affiliate / Card Shop Recommendations */}
       <MonetizeBox locale={locale} />
