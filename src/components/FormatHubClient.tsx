@@ -833,7 +833,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
               </div>
 
               {/* Decklist Grid */}
-              <div className="grid gap-4">
+              <div className="grid gap-4 md:grid-cols-2">
                 <CardListSection
                   title={t.monsters}
                   cards={activeDeck.deckList.monsters}
