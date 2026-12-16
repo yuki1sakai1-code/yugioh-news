@@ -87,38 +87,6 @@ function CardListSection({
           })}
         </ul>
       )}
-      {cards.length > 0 && (
-        <div className="mt-3 grid grid-cols-4 gap-2 sm:grid-cols-6 lg:grid-cols-8">
-          {cards.map((card, idx) => {
-            const img = CARD_IMAGES[card.name.en];
-            const label = card.name[locale] || card.name.en;
-            return (
-              <div
-                key={`img-${idx}`}
-                title={`${label} ×${card.count}`}
-                className="group relative overflow-hidden rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 shadow-xs"
-              >
-                {img ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
-                    src={img}
-                    alt={label}
-                    loading="lazy"
-                    className="block aspect-[5/7] w-full object-cover transition-transform duration-200 group-hover:scale-105"
-                  />
-                ) : (
-                  <div className="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 dark:bg-slate-800 p-1 text-center text-[9px] font-semibold leading-tight text-slate-500 dark:text-slate-400">
-                    {label}
-                  </div>
-                )}
-                <span className="absolute right-1 top-1 rounded bg-black/70 px-1.5 py-0.5 text-[10px] font-extrabold text-white">
-                  ×{card.count}
-                </span>
-              </div>
-            );
-          })}
-        </div>
-      )}
     </div>
   );
 }
@@ -410,6 +378,50 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
                   locale={locale}
                   badgeClass="bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-200"
                 />
+              </div>
+
+              {/* Card Gallery (cards only) */}
+              <div>
+                <h4 className="mb-3 flex items-center gap-2 text-sm font-extrabold text-slate-900 dark:text-white">
+                  <Layers className="h-4 w-4 text-indigo-500" />
+                  {t.cardGalleryTitle}
+                </h4>
+                <div className="grid grid-cols-4 gap-2.5 sm:grid-cols-6 lg:grid-cols-8">
+                  {[
+                    ...activeDeck.deckList.monsters,
+                    ...activeDeck.deckList.spells,
+                    ...activeDeck.deckList.traps,
+                    ...activeDeck.deckList.extra,
+                    ...activeDeck.deckList.side,
+                  ].map((card, idx) => {
+                    const img = CARD_IMAGES[card.name.en];
+                    const label = card.name[locale] || card.name.en;
+                    return (
+                      <div
+                        key={`gallery-${idx}`}
+                        title={`${label} ×${card.count}`}
+                        className="group relative overflow-hidden rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 shadow-xs"
+                      >
+                        {img ? (
+                          // eslint-disable-next-line @next/next/no-img-element
+                          <img
+                            src={img}
+                            alt={label}
+                            loading="lazy"
+                            className="block aspect-[5/7] w-full object-cover transition-transform duration-200 group-hover:scale-105"
+                          />
+                        ) : (
+                          <div className="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 dark:bg-slate-800 p-1.5 text-center text-[10px] font-semibold leading-tight text-slate-500 dark:text-slate-400">
+                            {label}
+                          </div>
+                        )}
+                        <span className="absolute right-1 top-1 rounded bg-black/70 px-1.5 py-0.5 text-[10px] font-extrabold text-white">
+                          ×{card.count}
+                        </span>
+                      </div>
+                    );
+                  })}
+                </div>
               </div>
 
               {/* Overview (below the decklist) */}

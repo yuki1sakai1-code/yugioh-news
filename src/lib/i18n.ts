@@ -200,6 +200,7 @@ export const UI_STRINGS: Record<
     traps: string;
     extraDeck: string;
     sideDeck: string;
+    cardGalleryTitle: string;
     strengths: string;
     weaknesses: string;
     keyCombos: string;
@@ -261,6 +262,7 @@ export const UI_STRINGS: Record<
     traps: "罠",
     extraDeck: "エクストラデッキ",
     sideDeck: "サイドデッキ",
+    cardGalleryTitle: "カード一覧ビュー",
     strengths: "強み・勝ち筋",
     weaknesses: "弱点・メタ対策",
     keyCombos: "基本展開・重要ギミック",
@@ -323,6 +325,7 @@ export const UI_STRINGS: Record<
     traps: "Traps",
     extraDeck: "Extra Deck",
     sideDeck: "Side Deck",
+    cardGalleryTitle: "Card Gallery View",
     strengths: "Strengths & Win Conditions",
     weaknesses: "Weaknesses & Counterplay",
     keyCombos: "Core Combos & Synergies",
@@ -385,6 +388,7 @@ export const UI_STRINGS: Record<
     traps: "陷阱卡",
     extraDeck: "额外卡组",
     sideDeck: "副卡组",
+    cardGalleryTitle: "卡片一览视图",
     strengths: "卡组优势与致胜点",
     weaknesses: "弱点与针对手段",
     keyCombos: "核心展开与配合",
@@ -447,6 +451,7 @@ export const UI_STRINGS: Record<
     traps: "함정",
     extraDeck: "엑스트라 덱",
     sideDeck: "사이드 덱",
+    cardGalleryTitle: "카드 갤러리 뷰",
     strengths: "강점 · 승리 플랜",
     weaknesses: "약점 · 메타 대책",
     keyCombos: "핵심 전개 · 주요 기믹",
@@ -509,6 +514,7 @@ export const UI_STRINGS: Record<
     traps: "Trampas",
     extraDeck: "Deck Extra",
     sideDeck: "Side Deck",
+    cardGalleryTitle: "Vista de Galería de Cartas",
     strengths: "Fortalezas y Condiciones de Victoria",
     weaknesses: "Debilidades y Respuestas",
     keyCombos: "Combos Clave y Sinergias",
