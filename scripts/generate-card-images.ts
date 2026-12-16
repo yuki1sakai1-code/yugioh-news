@@ -34,7 +34,7 @@ async function lookup(name: string): Promise<string | null> {
       (c: { name: string }) => norm(c.name) === norm(name)
     );
     const card = exact || cards[0];
-    const img = card?.card_images?.[0]?.image_url_small || card?.card_images?.[0]?.image_url;
+    const img = card?.card_images?.[0]?.image_url || card?.card_images?.[0]?.image_url_small;
     if (!img) return null;
     // Only accept exact matches to avoid wrong-card thumbnails
     return exact ? img : null;
