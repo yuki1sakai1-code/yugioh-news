@@ -2439,7 +2439,7 @@ export const FORMAT_1103: RetroFormatData = {
           {
             "name": {
               "jp": "御前試合",
-              "en": "Imperial Tournament",
+              "en": "Gozen Match",
               "ch": "御前試合"
             },
             "count": 2
@@ -2950,7 +2950,7 @@ export const FORMAT_1103: RetroFormatData = {
           {
             "name": {
               "jp": "御前試合",
-              "en": "Imperial Tournament",
+              "en": "Gozen Match",
               "ch": "御前試合"
             },
             "count": 2

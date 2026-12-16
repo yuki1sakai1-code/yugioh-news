@@ -1952,10 +1952,10 @@ export const FORMAT_1209: RetroFormatData = {
           "rating": "Favored",
           "note": {
             "jp": "御前試合などの対策札を採用しやすい。",
-            "en": "Tech like Imperial Tournament is easy to run against it.",
+            "en": "Tech like Gozen Match is easy to run against it.",
             "ch": "易于投入御前比试等针对牌。",
             "kr": "어전 시합 등 대책 카드를 넣기 쉬움.",
-            "es": "Es fácil meter hate como Imperial Tournament."
+            "es": "Es fácil meter hate como Gozen Match."
           }
         }
       ],
@@ -3833,7 +3833,7 @@ export const FORMAT_1209: RetroFormatData = {
           {
             "name": {
               "jp": "御前試合",
-              "en": "Imperial Tournament",
+              "en": "Gozen Match",
               "ch": "御前試合"
             },
             "count": 1
