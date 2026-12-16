@@ -1,7 +1,16 @@
 {
   "seenUrls": [
     "https://yu-gi-oh.jp/#initial-seed-1",
-    "https://www.youtube.com/#initial-seed-2"
+    "https://www.youtube.com/#initial-seed-2",
+    "https://yu-gi-oh.jp/",
+    "https://www.youtube.com/",
+    "http://yugioh-starlight.com/",
+    "https://yugioh-kiseki.com/"
   ],
-  "lastRunAt": "2026-12-15T09:05:35.740Z"
+  "lastRunAt": "2026-12-16T04:35:56.791Z",
+  "failCounts": {
+    "https://yugioh-starlight.com/archives/60172708.html": 1,
+    "https://yugioh-starlight.com/archives/60171371.html": 1,
+    "https://yugioh-starlight.com/archives/60172720.html": 1
+  }
 }
