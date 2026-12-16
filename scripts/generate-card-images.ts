@@ -15,6 +15,11 @@ for (const f of formats) {
       }
     }
   }
+  for (const group of Object.values(f.banlistNotes)) {
+    for (const card of group) {
+      if (card?.en) names.add(card.en);
+    }
+  }
 }
 
 async function main() {

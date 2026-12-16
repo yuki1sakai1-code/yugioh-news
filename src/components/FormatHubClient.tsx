@@ -5,6 +5,7 @@ import {
   AlertTriangle,
   BookOpen,
   CheckCircle2,
+  ChevronDown,
   ExternalLink,
   Layers,
   Shield,
@@ -95,6 +96,7 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
   const t = UI_STRINGS[locale];
   const hasTcg = format.decks.some((d) => d.region === "tcg");
   const [region, setRegion] = useState<"ocg" | "tcg">("ocg");
+  const [banlistOpen, setBanlistOpen] = useState(false);
   const [selectedSlug, setSelectedSlug] = useState(format.decks[0]?.slug || "");
 
   const regionDecks = format.decks.filter(
@@ -153,64 +155,100 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
           </ul>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-xs">
-          <div className="flex items-center gap-2 text-sm font-extrabold text-slate-900 dark:text-white">
-            <Shield className="h-4 w-4 text-rose-500" />
-            <span>{t.banlistSnapshot}</span>
+        <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
+          <button
+            type="button"
+            onClick={() => setBanlistOpen((v) => !v)}
+            className="flex w-full cursor-pointer items-center justify-between gap-3 p-6 text-left"
+            aria-expanded={banlistOpen}
+          >
+            <div className="flex items-center gap-2 text-sm font-extrabold text-slate-900 dark:text-white">
+              <Shield className="h-4 w-4 text-rose-500" />
+              <span>{t.banlistSnapshot}</span>
+              <span className="font-mono text-xs font-semibold text-slate-400">
+                ({format.banlistNotes.forbidden.length + format.banlistNotes.limited.length + format.banlistNotes.semiLimited.length})
+              </span>
+            </div>
+            <ChevronDown
+              className={`h-4 w-4 shrink-0 text-slate-400 transition-transform ${banlistOpen ? "rotate-180" : ""}`}
+            />
+          </button>
+
+          {banlistOpen && (
+          <div className="space-y-5 px-6 pb-6 text-xs">
+            {(
+              [
+                {
+                  key: "forbidden",
+                  label: t.forbidden,
+                  labelClass: "text-rose-600 dark:text-rose-400",
+                  chipClass: "bg-rose-50 dark:bg-rose-500/15 text-rose-700 dark:text-rose-300",
+                  cards: format.banlistNotes.forbidden,
+                },
+                {
+                  key: "limited",
+                  label: t.limited,
+                  labelClass: "text-amber-600 dark:text-amber-400",
+                  chipClass: "bg-amber-50 dark:bg-amber-500/15 text-amber-800 dark:text-amber-300",
+                  cards: format.banlistNotes.limited,
+                },
+                {
+                  key: "semiLimited",
+                  label: t.semiLimited,
+                  labelClass: "text-sky-600 dark:text-sky-400",
+                  chipClass: "bg-sky-50 dark:bg-sky-500/15 text-sky-800 dark:text-sky-300",
+                  cards: format.banlistNotes.semiLimited,
+                },
+              ] as const
+            ).map((group) => (
+              <div key={group.key}>
+                <div className={`mb-1.5 font-bold ${group.labelClass}`}>
+                  {group.label}{" "}
+                  <span className="font-mono opacity-70">({group.cards.length})</span>
+                </div>
+                <div className="flex flex-wrap gap-1.5">
+                  {group.cards.map((c, i) => (
+                    <span
+                      key={i}
+                      className={`rounded-md px-2 py-0.5 text-[11px] sm:text-xs font-semibold ${group.chipClass}`}
+                    >
+                      {c[locale] || c.en}
+                    </span>
+                  ))}
+                </div>
+                <div className="mt-3 grid grid-cols-5 gap-2 sm:grid-cols-7 lg:grid-cols-9">
+                  {group.cards.map((c, i) => {
+                    const img = CARD_IMAGES[c.en];
+                    const label = c[locale] || c.en;
+                    return (
+                      <div
+                        key={`ban-${group.key}-${i}`}
+                        title={label}
+                        className="group relative overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950"
+                      >
+                        {img ? (
+                          // eslint-disable-next-line @next/next/no-img-element
+                          <img
+                            src={img}
+                            alt={label}
+                            loading="lazy"
+                            decoding="async"
+                            draggable={false}
+                            className="block aspect-[5/7] w-full object-cover transition-[filter] duration-200 group-hover:brightness-110"
+                          />
+                        ) : (
+                          <div className="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 dark:bg-slate-800 p-1 text-center text-[8px] font-semibold leading-tight text-slate-500 dark:text-slate-400">
+                            {label}
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            ))}
           </div>
-
-          <div className="mt-4 space-y-4 text-xs">
-            <div>
-              <div className="mb-1.5 font-bold text-rose-600 dark:text-rose-400">
-                {t.forbidden}{" "}
-                <span className="font-mono opacity-70">({format.banlistNotes.forbidden.length})</span>
-              </div>
-              <div className="flex flex-wrap gap-1.5">
-                {format.banlistNotes.forbidden.map((c, i) => (
-                  <span
-                    key={i}
-                    className="rounded-md bg-rose-50 dark:bg-rose-500/15 px-2 py-0.5 text-[11px] sm:text-xs font-semibold text-rose-700 dark:text-rose-300"
-                  >
-                    {c[locale] || c.en}
-                  </span>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <div className="mb-1.5 font-bold text-amber-600 dark:text-amber-400">
-                {t.limited}{" "}
-                <span className="font-mono opacity-70">({format.banlistNotes.limited.length})</span>
-              </div>
-              <div className="flex flex-wrap gap-1.5">
-                {format.banlistNotes.limited.map((c, i) => (
-                  <span
-                    key={i}
-                    className="rounded-md bg-amber-50 dark:bg-amber-500/15 px-2 py-0.5 text-[11px] sm:text-xs font-semibold text-amber-800 dark:text-amber-300"
-                  >
-                    {c[locale] || c.en}
-                  </span>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <div className="mb-1.5 font-bold text-sky-600 dark:text-sky-400">
-                {t.semiLimited}{" "}
-                <span className="font-mono opacity-70">({format.banlistNotes.semiLimited.length})</span>
-              </div>
-              <div className="flex flex-wrap gap-1.5">
-                {format.banlistNotes.semiLimited.map((c, i) => (
-                  <span
-                    key={i}
-                    className="rounded-md bg-sky-50 dark:bg-sky-500/15 px-2 py-0.5 text-[11px] sm:text-xs font-semibold text-sky-800 dark:text-sky-300"
-                  >
-                    {c[locale] || c.en}
-                  </span>
-                ))}
-              </div>
-            </div>
-          </div>
+          )}
         </div>
       </section>
 
@@ -392,7 +430,9 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
                                     src={img}
                                     alt={label}
                                     loading="lazy"
-                                    className="block aspect-[5/7] w-full object-cover transition-transform duration-200 group-hover:scale-105"
+                                    decoding="async"
+                                    draggable={false}
+                                    className="block aspect-[5/7] w-full object-cover transition-[filter] duration-200 group-hover:brightness-110"
                                   />
                                 ) : (
                                   <div className="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 dark:bg-slate-800 p-1.5 text-center text-[10px] font-semibold leading-tight text-slate-500 dark:text-slate-400">
