@@ -202,6 +202,14 @@ export const UI_STRINGS: Record<
     extraDeck: string;
     sideDeck: string;
     cardGalleryTitle: string;
+    compareAdd: string;
+    compareRemove: string;
+    compareTitle: string;
+    compareHint: string;
+    compareClear: string;
+    compareOpen: string;
+    compareNeedTwo: string;
+    sharedCards: string;
     strengths: string;
     weaknesses: string;
     keyCombos: string;
@@ -265,6 +273,14 @@ export const UI_STRINGS: Record<
     extraDeck: "エクストラデッキ",
     sideDeck: "サイドデッキ",
     cardGalleryTitle: "カード一覧ビュー",
+    compareAdd: "比較に追加",
+    compareRemove: "比較から外す",
+    compareTitle: "デッキ比較",
+    compareHint: "デッキ詳細の「比較に追加」で2つ選ぶと横並びで見比べられます",
+    compareClear: "クリア",
+    compareOpen: "比較ビューを開く",
+    compareNeedTwo: "あと1つ選択してください",
+    sharedCards: "共通カード",
     strengths: "強み・勝ち筋",
     weaknesses: "弱点・メタ対策",
     keyCombos: "基本展開・重要ギミック",
@@ -329,6 +345,14 @@ export const UI_STRINGS: Record<
     extraDeck: "Extra Deck",
     sideDeck: "Side Deck",
     cardGalleryTitle: "Card Gallery View",
+    compareAdd: "Add to Compare",
+    compareRemove: "Remove from Compare",
+    compareTitle: "Deck Comparison",
+    compareHint: "Pick two decks via \"Add to Compare\" in the deck detail to view them side by side",
+    compareClear: "Clear",
+    compareOpen: "Open Comparison",
+    compareNeedTwo: "Select 1 more deck",
+    sharedCards: "Shared Cards",
     strengths: "Strengths & Win Conditions",
     weaknesses: "Weaknesses & Counterplay",
     keyCombos: "Core Combos & Synergies",
@@ -393,6 +417,14 @@ export const UI_STRINGS: Record<
     extraDeck: "额外卡组",
     sideDeck: "副卡组",
     cardGalleryTitle: "卡片一览视图",
+    compareAdd: "加入对比",
+    compareRemove: "从对比中移除",
+    compareTitle: "卡组对比",
+    compareHint: "在卡组详情中点击“加入对比”选择两个卡组，即可并排对比",
+    compareClear: "清除",
+    compareOpen: "打开对比视图",
+    compareNeedTwo: "还需选择1个卡组",
+    sharedCards: "共用卡片",
     strengths: "卡组优势与致胜点",
     weaknesses: "弱点与针对手段",
     keyCombos: "核心展开与配合",
@@ -457,6 +489,14 @@ export const UI_STRINGS: Record<
     extraDeck: "엑스트라 덱",
     sideDeck: "사이드 덱",
     cardGalleryTitle: "카드 갤러리 뷰",
+    compareAdd: "비교에 추가",
+    compareRemove: "비교에서 제거",
+    compareTitle: "덱 비교",
+    compareHint: "덱 상세에서 '비교에 추가'를 눌러 2개를 선택하면 나란히 비교할 수 있습니다",
+    compareClear: "지우기",
+    compareOpen: "비교 보기 열기",
+    compareNeedTwo: "1개 더 선택하세요",
+    sharedCards: "공통 카드",
     strengths: "강점 · 승리 플랜",
     weaknesses: "약점 · 메타 대책",
     keyCombos: "핵심 전개 · 주요 기믹",
@@ -521,6 +561,14 @@ export const UI_STRINGS: Record<
     extraDeck: "Deck Extra",
     sideDeck: "Side Deck",
     cardGalleryTitle: "Vista de Galería de Cartas",
+    compareAdd: "Añadir a comparar",
+    compareRemove: "Quitar de comparar",
+    compareTitle: "Comparar Mazos",
+    compareHint: "Pulsa \"Añadir a comparar\" en el detalle del mazo para elegir dos y verlos lado a lado",
+    compareClear: "Limpiar",
+    compareOpen: "Abrir comparación",
+    compareNeedTwo: "Selecciona 1 mazo más",
+    sharedCards: "Cartas en común",
     strengths: "Fortalezas y Condiciones de Victoria",
     weaknesses: "Debilidades y Respuestas",
     keyCombos: "Combos Clave y Sinergias",
