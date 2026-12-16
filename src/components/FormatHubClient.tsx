@@ -16,6 +16,7 @@ import {
 import { UI_STRINGS } from "@/lib/i18n";
 import { buildCardShopUrl } from "@/lib/monetize";
 import { MonetizeBox } from "@/components/MonetizeBox";
+import { CARD_IMAGES } from "@/data/card-images";
 import { DeckCardEntry, Locale, RetroFormatData } from "@/types/content";
 
 interface FormatHubClientProps {
@@ -49,13 +50,23 @@ function CardListSection({
         <ul className="space-y-1.5 text-xs sm:text-sm">
           {cards.map((card, idx) => {
             const shop = buildCardShopUrl(card.name, locale);
+            const img = CARD_IMAGES[card.name.en];
             return (
               <li
                 key={idx}
                 className="flex items-center justify-between gap-2 rounded-lg bg-white dark:bg-slate-950/70 px-2.5 py-1.5 border border-slate-100 dark:border-slate-800/80"
               >
-                <span className="font-medium text-slate-800 dark:text-slate-200 truncate">
-                  {card.name[locale] || card.name.en}
+                <span className="flex min-w-0 items-center gap-2 font-medium text-slate-800 dark:text-slate-200">
+                  {img && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      src={img}
+                      alt={card.name.en}
+                      loading="lazy"
+                      className="h-8 w-8 shrink-0 rounded border border-slate-200 dark:border-slate-700 object-cover"
+                    />
+                  )}
+                  <span className="truncate">{card.name[locale] || card.name.en}</span>
                 </span>
                 <div className="flex shrink-0 items-center gap-1.5">
                   <a
@@ -82,10 +93,22 @@ function CardListSection({
 
 export function FormatHubClient({ locale, format }: FormatHubClientProps) {
   const t = UI_STRINGS[locale];
+  const hasTcg = format.decks.some((d) => d.region === "tcg");
+  const [region, setRegion] = useState<"ocg" | "tcg">("ocg");
   const [selectedSlug, setSelectedSlug] = useState(format.decks[0]?.slug || "");
 
+  const regionDecks = format.decks.filter(
+    (d) => (d.region || "ocg") === (hasTcg ? region : "ocg")
+  );
+
+  const switchRegion = (next: "ocg" | "tcg") => {
+    setRegion(next);
+    const first = format.decks.find((d) => (d.region || "ocg") === next);
+    if (first) setSelectedSlug(first.slug);
+  };
+
   const activeDeck =
-    format.decks.find((d) => d.slug === selectedSlug) || format.decks[0];
+    regionDecks.find((d) => d.slug === selectedSlug) || regionDecks[0];
 
   const ratingStyle = (rating: "Favored" | "Even" | "Unfavored") => {
     if (rating === "Favored")
@@ -203,8 +226,34 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
           </h2>
         </div>
 
+        {hasTcg && (
+          <div className="flex flex-wrap items-center gap-2">
+            <div className="flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-1 text-xs font-extrabold">
+              {(["ocg", "tcg"] as const).map((r) => (
+                <button
+                  key={r}
+                  type="button"
+                  onClick={() => switchRegion(r)}
+                  className={`cursor-pointer rounded-lg px-3.5 py-1.5 transition-colors ${
+                    region === r
+                      ? "bg-indigo-600 text-white"
+                      : "text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+                  }`}
+                >
+                  {r === "ocg" ? t.regionOcg : t.regionTcg}
+                </button>
+              ))}
+            </div>
+            {region === "tcg" && (
+              <span className="text-[11px] leading-snug text-slate-500 dark:text-slate-400 max-w-md">
+                {t.regionNote}
+              </span>
+            )}
+          </div>
+        )}
+
         <div className="flex flex-wrap gap-2.5">
-          {format.decks.map((deck) => {
+          {regionDecks.map((deck) => {
             const active = deck.slug === activeDeck.slug;
             return (
               <button

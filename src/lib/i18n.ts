@@ -192,6 +192,9 @@ export const UI_STRINGS: Record<
     retroBannerDesc: string;
     exploreFormat: string;
     deckListTitle: string;
+    regionOcg: string;
+    regionTcg: string;
+    regionNote: string;
     monsters: string;
     spells: string;
     traps: string;
@@ -249,6 +252,10 @@ export const UI_STRINGS: Record<
       "今なお世界中で愛される2大レガシー環境。Tier別デッキレシピ、採用理由、主要対面相性、環境メタ考察を日・英・中の3言語で完全網羅。",
     exploreFormat: "環境ページを見る",
     deckListTitle: "サンプル構築・採用カード",
+    regionOcg: "OCG（日本）",
+    regionTcg: "TCG（海外）",
+    regionNote:
+      "TCG欄は英語版カード・海外イベントの実戦レシピです。禁止・制限は当時のTCGリストに基づき、OCGとは一部異なります。",
     monsters: "モンスター",
     spells: "魔法",
     traps: "罠",
@@ -307,6 +314,10 @@ export const UI_STRINGS: Record<
       "Explore two of the most beloved OCG retro formats. Complete with Tier lists, sample Main/Extra/Side decklists, combo lines, and matchup charts in JP, EN, and CH.",
     exploreFormat: "Explore Format",
     deckListTitle: "Sample Decklist & Core Cards",
+    regionOcg: "OCG (Japan)",
+    regionTcg: "TCG (International)",
+    regionNote:
+      "The TCG tab lists English-card builds from overseas events. Legality follows the contemporary TCG banlist, which differs slightly from OCG.",
     monsters: "Monsters",
     spells: "Spells",
     traps: "Traps",
@@ -365,6 +376,10 @@ export const UI_STRINGS: Record<
       "深受全球玩家喜爱的两大经典OCG复古环境。涵盖主流梯队、主卡/额外/副卡范例构筑、核心展开路线与对局思路，支持中日英三语切换。",
     exploreFormat: "进入环境专区",
     deckListTitle: "范例卡组构筑与核心单卡",
+    regionOcg: "OCG（日版）",
+    regionTcg: "TCG（国际版）",
+    regionNote:
+      "TCG栏目收录英文版卡牌与海外赛事实战卡表，合法性以当时TCG禁限卡表为准，与OCG略有差异。",
     monsters: "怪兽卡",
     spells: "魔法卡",
     traps: "陷阱卡",
@@ -423,6 +438,10 @@ export const UI_STRINGS: Record<
       "전 세계 듀얼리스트에게 사랑받는 두 대표 레트로 환경. 티어별 덱 레시피, 핵심 전개, 주요 상성, 메타 고찰을 5개국어로 제공합니다.",
     exploreFormat: "환경 페이지 보기",
     deckListTitle: "샘플 덱 레시피 & 채용 카드",
+    regionOcg: "OCG (일본)",
+    regionTcg: "TCG (해외)",
+    regionNote:
+      "TCG 탭은 영어판 카드와 해외 이벤트 실전 레시피입니다. 당대 TCG 금지·제한 리스트 기준이며 OCG와 일부 다릅니다.",
     monsters: "몬스터",
     spells: "마법",
     traps: "함정",
@@ -481,6 +500,10 @@ export const UI_STRINGS: Record<
       "Explora dos de los formatos retro de OCG más queridos del mundo. Incluye listas de decks (Main/Extra/Side), combos, emparejamientos y teoría en 5 idiomas.",
     exploreFormat: "Explorar Formato",
     deckListTitle: "Lista de Deck y Cartas Clave",
+    regionOcg: "OCG (Japón)",
+    regionTcg: "TCG (Internacional)",
+    regionNote:
+      "La pestaña TCG muestra builds con cartas en inglés de eventos internacionales. La legalidad sigue la banlist TCG de la época, que difiere ligeramente de la OCG.",
     monsters: "Monstruos",
     spells: "Mágicas",
     traps: "Trampas",
