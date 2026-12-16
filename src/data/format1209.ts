@@ -4248,7 +4248,7 @@ export const FORMAT_1209: RetroFormatData = {
           c("ニードル・セーリング", "Needle Ceiling", 2),
           c("マックス・\"C\"", "Maxx \"C\"", 1),
           c("サイクロン", "Mystical Space Typhoon", 1, "旋风"),
-          c("キネティック・ソルジャー", "Kinetic Soldier", 1),
+          c("サイファー・スカウター", "Kinetic Soldier", 1),
           c("キメラテック・フォートレス・ドラゴン", "Chimeratech Fortress Dragon", 1, "混沌战士 -开辟的使者-"),
         ],
       },

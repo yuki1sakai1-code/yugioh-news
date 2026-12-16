@@ -553,5 +553,6 @@ export const CARD_IMAGES: Record<string, string> = {
   "Hatching": "/images/cards/hatching.png",
   "Forced Termination": "/images/cards/forced-termination.png",
   "Trance Demon": "/images/cards/trance-demon.png",
-  "Hieratic Sacred Dragon - Ennead": "/images/cards/hieratic-sacred-dragon-ennead.png"
+  "Hieratic Sacred Dragon - Ennead": "/images/cards/hieratic-sacred-dragon-ennead.png" ,
+  "Kinetic Soldier": "/images/cards/kinetic-soldier.png"
 };
