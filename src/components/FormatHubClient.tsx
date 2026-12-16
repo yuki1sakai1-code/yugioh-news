@@ -258,6 +258,10 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
         })()
       : [];
 
+  // TCG（海外）デッキは英語圏のデッキ名をそのまま表示する
+  const deckName = (deck: RetroDeck) =>
+    deck.region === "tcg" ? deck.name.en : deck.name[locale] || deck.name.en;
+
   const ratingStyle = (rating: "Favored" | "Even" | "Unfavored") => {
     if (rating === "Favored")
       return "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-500/15 dark:text-emerald-300 dark:border-emerald-500/30";
@@ -476,7 +480,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                       ? deck.tournamentResult.placementLocalized[locale]
                       : deck.tier}
                   </span>
-                  <span>{deck.name[locale]}</span>
+                  <span>{deckName(deck)}</span>
                 </button>
                 <button
                   type="button"
@@ -498,6 +502,10 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
           })}
         </div>
 
+        <p className="mt-3 text-[11px] font-semibold leading-relaxed text-slate-400 dark:text-slate-500">
+          {t.compareHowTo}
+        </p>
+
         {/* Inline Deck Comparison */}
         {compareEntries.length > 0 && (
           <div className="mt-6 overflow-hidden rounded-2xl border border-emerald-300/70 dark:border-emerald-500/30 bg-white dark:bg-slate-900 shadow-sm">
@@ -518,7 +526,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                     <span className="rounded bg-emerald-600/15 px-1 font-mono text-[9px] font-extrabold">
                       {e.formatId}
                     </span>
-                    {e.deck.name[locale]}
+                    {deckName(e.deck)}
                     <button
                       type="button"
                       onClick={() => toggleCompare(e.key)}
@@ -546,41 +554,6 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
 
             {compareEntries.length === 2 ? (
               <div className="p-5">
-                {sharedCards.length > 0 && (
-                  <div className="mb-5 rounded-xl border border-emerald-200/70 dark:border-emerald-500/20 bg-emerald-50/50 dark:bg-emerald-500/5 p-4">
-                    <div className="mb-2 text-xs font-extrabold text-emerald-700 dark:text-emerald-400">
-                      {t.sharedCards} ({sharedCards.length})
-                    </div>
-                    <div className="grid grid-cols-6 gap-2 sm:grid-cols-8 lg:grid-cols-10">
-                      {sharedCards.map((card) => {
-                        const img = CARD_IMAGES[card.name.en];
-                        const label = card.name[locale] || card.name.en;
-                        return (
-                          <div
-                            key={card.name.en}
-                            title={label}
-                            className="overflow-hidden rounded-md border border-emerald-200/60 dark:border-emerald-500/20 bg-white dark:bg-slate-950"
-                          >
-                            {img ? (
-                              // eslint-disable-next-line @next/next/no-img-element
-                              <img
-                                src={img}
-                                alt={label}
-                                loading="lazy"
-                                className="block aspect-[5/7] w-full object-cover"
-                              />
-                            ) : (
-                              <div className="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 dark:bg-slate-800 p-1 text-center text-[8px] font-semibold text-slate-500 dark:text-slate-400">
-                                {label}
-                              </div>
-                            )}
-                          </div>
-                        );
-                      })}
-                    </div>
-                  </div>
-                )}
-
                 <div className="grid gap-5 lg:grid-cols-2">
                   {compareDecks.map((deck, i) => {
                     const entry = compareEntries[i];
@@ -606,7 +579,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                             </span>
                           </div>
                           <h4 className="mt-1.5 text-base font-extrabold text-slate-900 dark:text-white">
-                            {deck.name[locale]}
+                            {deckName(deck)}
                           </h4>
                           {deck.tournamentResult && (
                             <p className="mt-0.5 text-[11px] font-semibold text-slate-500 dark:text-slate-400">
@@ -660,6 +633,41 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                     );
                   })}
                 </div>
+
+                {sharedCards.length > 0 && (
+                  <div className="mt-5 rounded-xl border border-emerald-200/70 dark:border-emerald-500/20 bg-emerald-50/50 dark:bg-emerald-500/5 p-4">
+                    <div className="mb-2 text-xs font-extrabold text-emerald-700 dark:text-emerald-400">
+                      {t.sharedCards} ({sharedCards.length})
+                    </div>
+                    <div className="grid grid-cols-6 gap-2 sm:grid-cols-8 lg:grid-cols-10">
+                      {sharedCards.map((card) => {
+                        const img = CARD_IMAGES[card.name.en];
+                        const label = card.name[locale] || card.name.en;
+                        return (
+                          <div
+                            key={card.name.en}
+                            title={label}
+                            className="overflow-hidden rounded-md border border-emerald-200/60 dark:border-emerald-500/20 bg-white dark:bg-slate-950"
+                          >
+                            {img ? (
+                              // eslint-disable-next-line @next/next/no-img-element
+                              <img
+                                src={img}
+                                alt={label}
+                                loading="lazy"
+                                className="block aspect-[5/7] w-full object-cover"
+                              />
+                            ) : (
+                              <div className="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 dark:bg-slate-800 p-1 text-center text-[8px] font-semibold text-slate-500 dark:text-slate-400">
+                                {label}
+                              </div>
+                            )}
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
               </div>
             ) : (
               <p className="px-5 py-4 text-xs font-semibold text-slate-500 dark:text-slate-400">
@@ -703,7 +711,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                   </button>
                 </div>
                 <h3 className="mt-2 text-2xl font-extrabold text-slate-900 dark:text-white">
-                  {activeDeck.name[locale]}
+                  {deckName(activeDeck)}
                 </h3>
                 <p className="mt-1 text-sm font-semibold text-indigo-600 dark:text-indigo-400">
                   {activeDeck.tagline[locale]}

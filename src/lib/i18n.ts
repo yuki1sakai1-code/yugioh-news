@@ -210,6 +210,7 @@ export const UI_STRINGS: Record<
     compareOpen: string;
     compareNeedTwo: string;
     sharedCards: string;
+    compareHowTo: string;
     strengths: string;
     weaknesses: string;
     keyCombos: string;
@@ -281,6 +282,8 @@ export const UI_STRINGS: Record<
     compareOpen: "比較ビューを開く",
     compareNeedTwo: "あと1つ選択してください",
     sharedCards: "共通カード",
+    compareHowTo:
+      "使い方：各デッキ右の⚖ボタンで2つ選ぶと、下に比較パネルが表示されます。選択は保存されるので、1103⇄1209ページを移動して環境をまたいだ比較もできます。",
     strengths: "強み・勝ち筋",
     weaknesses: "弱点・メタ対策",
     keyCombos: "基本展開・重要ギミック",
@@ -353,6 +356,8 @@ export const UI_STRINGS: Record<
     compareOpen: "Open Comparison",
     compareNeedTwo: "Select 1 more deck",
     sharedCards: "Shared Cards",
+    compareHowTo:
+      "How to use: click the ⚖ button on two decks to reveal the comparison panel below. Your selection is saved, so you can also compare across the 1103 and 1209 pages.",
     strengths: "Strengths & Win Conditions",
     weaknesses: "Weaknesses & Counterplay",
     keyCombos: "Core Combos & Synergies",
@@ -425,6 +430,8 @@ export const UI_STRINGS: Record<
     compareOpen: "打开对比视图",
     compareNeedTwo: "还需选择1个卡组",
     sharedCards: "共用卡片",
+    compareHowTo:
+      "使用方法：点击两个卡组右侧的⚖按钮，下方会显示对比面板。选择会被保存，因此也可以在1103⇄1209页面之间移动进行跨环境对比。",
     strengths: "卡组优势与致胜点",
     weaknesses: "弱点与针对手段",
     keyCombos: "核心展开与配合",
@@ -497,6 +504,8 @@ export const UI_STRINGS: Record<
     compareOpen: "비교 보기 열기",
     compareNeedTwo: "1개 더 선택하세요",
     sharedCards: "공통 카드",
+    compareHowTo:
+      "사용 방법: 각 덱 오른쪽의 ⚖ 버튼으로 2개를 선택하면 아래에 비교 패널이 표시됩니다. 선택이 저장되므로 1103⇄1209 페이지를 오가며 환경 간 비교도 가능합니다.",
     strengths: "강점 · 승리 플랜",
     weaknesses: "약점 · 메타 대책",
     keyCombos: "핵심 전개 · 주요 기믹",
@@ -569,6 +578,8 @@ export const UI_STRINGS: Record<
     compareOpen: "Abrir comparación",
     compareNeedTwo: "Selecciona 1 mazo más",
     sharedCards: "Cartas en común",
+    compareHowTo:
+      "Cómo usar: pulsa el botón ⚖ de dos mazos para mostrar el panel de comparación debajo. La selección se guarda, así que también puedes comparar entre las páginas 1103 y 1209.",
     strengths: "Fortalezas y Condiciones de Victoria",
     weaknesses: "Debilidades y Respuestas",
     keyCombos: "Combos Clave y Sinergias",
