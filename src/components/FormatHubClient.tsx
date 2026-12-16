@@ -480,7 +480,9 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                       ? deck.tournamentResult.placementLocalized[locale]
                       : deck.tier}
                   </span>
-                  <span>{deckName(deck)}</span>
+                  <span className="max-w-[50vw] truncate sm:max-w-[16rem] lg:max-w-none">
+                    {deckName(deck)}
+                  </span>
                 </button>
                 <button
                   type="button"
