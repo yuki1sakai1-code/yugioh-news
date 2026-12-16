@@ -46,11 +46,6 @@ export function Footer({ locale }: { locale: Locale }) {
                   {t.nav.format1209}
                 </Link>
               </li>
-              <li>
-                <Link href={`/${locale}/automation`} className={linkCls}>
-                  {t.nav.automation}
-                </Link>
-              </li>
             </ul>
           </div>
 

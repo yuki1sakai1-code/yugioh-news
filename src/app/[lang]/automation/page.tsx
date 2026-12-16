@@ -14,7 +14,7 @@ export async function generateMetadata({
   params: Promise<{ lang: string }>;
 }): Promise<Metadata> {
   const { lang } = await params;
-  if (!isValidLocale(lang)) return {};
+  if (!isValidLocale(lang) || process.env.SHOW_AUTOMATION !== "true") return {};
   return buildPageMetadata({
     locale: lang,
     title:
@@ -97,7 +97,7 @@ export default async function AutomationPage({
   params: Promise<{ lang: string }>;
 }) {
   const { lang } = await params;
-  if (!isValidLocale(lang)) notFound();
+  if (!isValidLocale(lang) || process.env.SHOW_AUTOMATION !== "true") notFound();
 
   const c = COPY[lang];
   const logs = getAutomationLogs();

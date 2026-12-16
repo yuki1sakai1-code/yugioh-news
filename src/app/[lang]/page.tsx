@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { ArrowRight, Bot } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { AdSlot } from "@/components/AdSlot";
 import { MonetizeBox } from "@/components/MonetizeBox";
 import { NewsFeedClient } from "@/components/NewsFeedClient";
@@ -271,15 +271,6 @@ export default async function HomePage({
         </section>
 
         <MonetizeBox locale={lang} />
-
-        <Link
-          href={`/${lang}/automation`}
-          className="mx-auto flex w-fit items-center gap-2 text-xs font-bold text-muted transition-colors hover:text-gold"
-        >
-          <Bot className="h-4 w-4 text-emerald-400" />
-          {t.aiPipelineBadge}
-          <ArrowRight className="h-3.5 w-3.5" />
-        </Link>
       </div>
     </>
   );

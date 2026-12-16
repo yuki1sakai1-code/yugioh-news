@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { Bot, Menu, Moon, Sun, X } from "lucide-react";
+import { Menu, Moon, Sun, X } from "lucide-react";
 import { isValidLocale, LOCALE_META, LOCALES, UI_STRINGS } from "@/lib/i18n";
 import { Locale } from "@/types/content";
 
@@ -61,7 +61,6 @@ export function Header({ locale }: HeaderProps) {
     { href: `/${locale}/#latest-news`, label: t.nav.news, exact: false },
     { href: `/${locale}/formats/1103`, label: t.nav.format1103, exact: false, era: "#ffa24d" },
     { href: `/${locale}/formats/1209`, label: t.nav.format1209, exact: false, era: "#8fe3ff" },
-    { href: `/${locale}/automation`, label: t.nav.automation, exact: false, isAi: true },
   ];
 
   const isActive = (href: string, exact: boolean) => {
@@ -107,7 +106,6 @@ export function Header({ locale }: HeaderProps) {
                     aria-hidden="true"
                   />
                 )}
-                {item.isAi && <Bot className="h-3.5 w-3.5 text-emerald-400" />}
                 {item.label}
               </Link>
             );
@@ -186,7 +184,6 @@ export function Header({ locale }: HeaderProps) {
                 {item.era && (
                   <span className="h-2 w-2 rotate-45" style={{ background: item.era }} aria-hidden="true" />
                 )}
-                {item.isAi && <Bot className="h-4 w-4 text-emerald-400" />}
                 {item.label}
               </Link>
             ))}

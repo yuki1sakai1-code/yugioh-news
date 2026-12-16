@@ -31,12 +31,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.95,
       },
       {
-        url: buildLocalizedUrl(locale, "/automation"),
-        lastModified: now,
-        changeFrequency: "daily",
-        priority: 0.6,
-      },
-      {
         url: buildLocalizedUrl(locale, "/about"),
         lastModified: now,
         changeFrequency: "monthly",
