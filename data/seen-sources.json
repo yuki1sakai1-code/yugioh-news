@@ -7,13 +7,16 @@
     "http://yugioh-starlight.com/",
     "https://yugioh-kiseki.com/"
   ],
-  "lastRunAt": "2026-12-16T16:27:34.512Z",
+  "lastRunAt": "2026-12-16T23:38:31.637Z",
   "failCounts": {
     "https://yugioh-starlight.com/archives/60172708.html": 1,
     "https://yugioh-starlight.com/archives/60171371.html": 1,
     "https://yugioh-starlight.com/archives/60172720.html": 1,
     "https://yugioh-starlight.com/archives/60173634.html": 1,
     "https://www.youtube.com/watch?v=xeD-4pe2LB4": 1,
-    "https://yu-gi-oh.xyz/%e6%96%b0%e3%82%ab%e3%83%bc%e3%83%89%e6%83%85%e5%a0%b1/%e3%80%90ocg%e3%80%91%e3%80%8c%e5%b9%bb%e6%83%b3%e3%81%ae%e5%ae%88%e8%ad%b7%e7%a5%9e%e5%ae%98%e3%83%9e%e3%83%8f%e3%83%bc%e3%83%89%e3%80%8d%e5%8a%b9%e6%9e%9c%ef%bc%86%e3%82%ab%e3%83%bc%e3%83%89/": 1
+    "https://yu-gi-oh.xyz/%e6%96%b0%e3%82%ab%e3%83%bc%e3%83%89%e6%83%85%e5%a0%b1/%e3%80%90ocg%e3%80%91%e3%80%8c%e5%b9%bb%e6%83%b3%e3%81%ae%e5%ae%88%e8%ad%b7%e7%a5%9e%e5%ae%98%e3%83%9e%e3%83%8f%e3%83%bc%e3%83%89%e3%80%8d%e5%8a%b9%e6%9e%9c%ef%bc%86%e3%82%ab%e3%83%bc%e3%83%89/": 1,
+    "https://yugioh-starlight.com/archives/60173287.html": 1,
+    "https://yugioh-starlight.com/archives/60173624.html": 1,
+    "https://yugioh-starlight.com/archives/60173560.html": 1
   }
 }
