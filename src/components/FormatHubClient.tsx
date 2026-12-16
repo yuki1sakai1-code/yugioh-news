@@ -512,10 +512,10 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
           })}
         </div>
 
-        <p className="mt-3 text-[11px] font-semibold leading-relaxed text-slate-400 dark:text-slate-500">
+        <p className="mt-3 text-[11px] font-semibold leading-relaxed text-slate-600 dark:text-slate-300">
           {t.deckViewHint}
         </p>
-        <p className="mt-1.5 text-[11px] font-semibold leading-relaxed text-slate-400 dark:text-slate-500">
+        <p className="mt-1.5 text-[11px] font-semibold leading-relaxed text-slate-600 dark:text-slate-300">
           {t.compareHowTo}
         </p>
 
