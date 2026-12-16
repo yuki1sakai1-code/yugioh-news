@@ -265,7 +265,7 @@ export function FormatHubClient({ locale, format }: FormatHubClientProps) {
         </div>
 
         {hasTcg && (
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="mb-5 flex flex-wrap items-center gap-2">
             <div className="flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-1 text-xs font-extrabold">
               {(["ocg", "tcg"] as const).map((r) => (
                 <button
