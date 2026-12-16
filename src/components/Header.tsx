@@ -28,13 +28,13 @@ export function Header({ locale }: HeaderProps) {
   const pathname = usePathname();
   const t = UI_STRINGS[locale];
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [dark, setDark] = useState(true);
+  const [dark, setDark] = useState(false);
 
-  // Lapis night is the default (html.dark is set in layout); users can switch to papyrus and we remember it.
+  // Papyrus (light) is the default; users can switch to lapis and we remember it.
   useEffect(() => {
-    if (localStorage.getItem("dc-theme") === "light") {
-      document.documentElement.classList.remove("dark");
-      setDark(false);
+    if (localStorage.getItem("dc-theme") === "dark") {
+      document.documentElement.classList.add("dark");
+      setDark(true);
     }
   }, []);
 

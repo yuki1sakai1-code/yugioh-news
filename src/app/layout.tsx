@@ -40,7 +40,15 @@ export default function RootLayout({
   const orgJsonLd = buildOrganizationJsonLd();
 
   return (
-    <html lang="ja" className="dark" suppressHydrationWarning>
+    <html lang="ja" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(localStorage.getItem('dc-theme')==='dark'){document.documentElement.classList.add('dark')}}catch(e){}",
+          }}
+        />
+      </head>
       <body className="min-h-screen bg-[var(--bg)] text-ink transition-colors">
         <script
           type="application/ld+json"
