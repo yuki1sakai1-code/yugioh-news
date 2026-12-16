@@ -3947,9 +3947,9 @@ export const FORMAT_1103: RetroFormatData = {
           },
           {
             "name": {
-              "jp": "鳳凰",
-              "en": "Hou-ou (Phoenix)",
-              "ch": "鳳凰"
+              "jp": "鳳翼の爆風",
+              "en": "Phoenix Wing Wind Blast",
+              "ch": "鳳翼の爆風"
             },
             "count": 1
           },

@@ -546,7 +546,6 @@ export const CARD_IMAGES: Record<string, string> = {
   "Carbonara Warrior": "/images/cards/carbonara-warrior.png",
   "Killer Tomato": "/images/cards/killer-tomato.png",
   "Dark Deck-Destruction Virus": "/images/cards/dark-deck-destruction-virus.png",
-  "Hou-ou (Phoenix)": "/images/cards/hou-ou-phoenix.png",
   "Ascending Spiritualist Jogen": "/images/cards/ascending-spiritualist-jogen.png",
   "Sefer Spellbook": "/images/cards/sefer-spellbook.png",
   "Inzektor Gulf": "/images/cards/inzektor-gulf.png",
@@ -554,5 +553,6 @@ export const CARD_IMAGES: Record<string, string> = {
   "Forced Termination": "/images/cards/forced-termination.png",
   "Trance Demon": "/images/cards/trance-demon.png",
   "Hieratic Sacred Dragon - Ennead": "/images/cards/hieratic-sacred-dragon-ennead.png" ,
-  "Kinetic Soldier": "/images/cards/kinetic-soldier.png"
+  "Kinetic Soldier": "/images/cards/kinetic-soldier.png" ,
+  "Phoenix Wing Wind Blast": "https://images.ygoprodeck.com/images/cards/63356631.jpg"
 };
