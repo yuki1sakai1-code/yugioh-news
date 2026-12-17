@@ -135,7 +135,7 @@ function CompareGallery({
             <div className="mb-1.5 text-[11px] font-extrabold text-slate-500 dark:text-slate-400">
               {groupTitle(group.title as "main" | "extra" | "side")} ({copies.length})
             </div>
-            <div className="grid grid-cols-6 gap-1.5 sm:grid-cols-8">
+            <div className="grid grid-cols-4 gap-1.5 sm:grid-cols-6">
               {copies.map((card, idx) => {
                 const img = CARD_IMAGES[card.name.en];
                 const label = card.name[locale] || card.name.en;
@@ -597,13 +597,13 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
 
             {compareEntries.length === 2 ? (
               <div className="p-5">
-                <div className="grid gap-5 lg:grid-cols-2">
+                <div className="flex snap-x snap-mandatory gap-4 overflow-x-auto pb-3 lg:grid lg:grid-cols-2 lg:overflow-visible lg:pb-0">
                   {compareDecks.map((deck, i) => {
                     const entry = compareEntries[i];
                     return (
                       <div
                         key={entry.key}
-                        className="overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800"
+                        className="w-[82vw] shrink-0 snap-start overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 sm:w-[70vw] lg:w-auto"
                       >
                         <div className={`h-1.5 w-full bg-gradient-to-r ${deck.accentColor}`} />
                         <div className="p-4 sm:p-5">
