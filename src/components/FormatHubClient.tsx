@@ -135,7 +135,7 @@ function CompareGallery({
             <div className="mb-1.5 text-[11px] font-extrabold text-slate-500 dark:text-slate-400">
               {groupTitle(group.title as "main" | "extra" | "side")} ({copies.length})
             </div>
-            <div className="grid grid-cols-4 gap-1.5 sm:grid-cols-6">
+            <div className="grid grid-cols-6 gap-1.5 sm:grid-cols-8">
               {copies.map((card, idx) => {
                 const img = CARD_IMAGES[card.name.en];
                 const label = card.name[locale] || card.name.en;
@@ -827,7 +827,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                         <div className="mb-2 text-xs font-extrabold text-slate-500 dark:text-slate-400">
                           {group.title} ({copies.length})
                         </div>
-                        <div className="grid grid-cols-4 gap-2.5 sm:grid-cols-6 lg:grid-cols-8">
+                        <div className="grid grid-cols-6 gap-2 sm:grid-cols-8 lg:grid-cols-10">
                           {copies.map((card, idx) => {
                             const img = CARD_IMAGES[card.name.en];
                             const label = card.name[locale] || card.name.en;
