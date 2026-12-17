@@ -417,7 +417,16 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
             {t.deckListTitle}
           </h2>
           <span className="ml-auto hidden animate-glow rounded-full border border-emerald-300/70 dark:border-emerald-500/30 bg-emerald-50 dark:bg-emerald-500/10 px-4 py-1.5 text-xs sm:text-sm font-bold text-emerald-700 dark:text-emerald-300 sm:inline-block">
-            {t.compareFeatureNote}
+            {t.compareFeatureNote.split("⚖").map((part, i, arr) => (
+              <span key={i}>
+                {part}
+                {i < arr.length - 1 && (
+                  <span className="text-base font-black text-emerald-600 dark:text-emerald-300">
+                    ⚖
+                  </span>
+                )}
+              </span>
+            ))}
           </span>
         </div>
 
