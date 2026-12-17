@@ -213,6 +213,7 @@ export const UI_STRINGS: Record<
     compareHowTo: string;
     compareFeatureNote: string;
     deckViewHint: string;
+    deckListToggle: string;
     strengths: string;
     weaknesses: string;
     keyCombos: string;
@@ -290,6 +291,7 @@ export const UI_STRINGS: Record<
       "各デッキ右の⚖ボタンで2つ選ぶと、カード画像・テキストを横並びで比較できます（1103⇄1209・OCG⇄TCGも可）",
     deckViewHint:
       "デフォルトでは全デッキを表示します。デッキをクリックするとそのデッキだけの詳細を表示し、もう一度クリックすると全デッキ表示に戻ります。",
+    deckListToggle: "デッキ一覧",
     strengths: "強み・勝ち筋",
     weaknesses: "弱点・メタ対策",
     keyCombos: "基本展開・重要ギミック",
@@ -368,6 +370,7 @@ export const UI_STRINGS: Record<
       "Click the ⚖ button on any two decks to compare card images and lists side by side (works across 1103⇄1209 and OCG⇄TCG)",
     deckViewHint:
       "All decks are shown by default. Click a deck to show only its details; click it again to return to the full list.",
+    deckListToggle: "Deck list",
     strengths: "Strengths & Win Conditions",
     weaknesses: "Weaknesses & Counterplay",
     keyCombos: "Core Combos & Synergies",
@@ -446,6 +449,7 @@ export const UI_STRINGS: Record<
       "点击任意两个卡组右侧的⚖按钮，即可并排对比卡片图像与卡表（支持1103⇄1209及OCG⇄TCG跨环境对比）",
     deckViewHint:
       "默认显示所有卡组。点击卡组仅显示该卡组详情，再次点击恢复显示全部。",
+    deckListToggle: "卡组列表",
     strengths: "卡组优势与致胜点",
     weaknesses: "弱点与针对手段",
     keyCombos: "核心展开与配合",
@@ -524,6 +528,7 @@ export const UI_STRINGS: Record<
       "각 덱 오른쪽의 ⚖ 버튼으로 2개를 선택하면 카드 이미지·텍스트를 나란히 비교할 수 있습니다 (1103⇄1209·OCG⇄TCG 가능)",
     deckViewHint:
       "기본적으로 모든 덱을 표시합니다. 덱을 클릭하면 해당 덱만 표시되고, 다시 클릭하면 전체 목록으로 돌아갑니다.",
+    deckListToggle: "덱 목록",
     strengths: "강점 · 승리 플랜",
     weaknesses: "약점 · 메타 대책",
     keyCombos: "핵심 전개 · 주요 기믹",
@@ -602,6 +607,7 @@ export const UI_STRINGS: Record<
       "Pulsa el botón ⚖ de dos mazos para comparar imágenes y listas una al lado de la otra (válido entre 1103⇄1209 y OCG⇄TCG)",
     deckViewHint:
       "Por defecto se muestran todos los mazos. Haz clic en un mazo para ver solo sus detalles; haz clic de nuevo para volver a la lista completa.",
+    deckListToggle: "Lista de mazos",
     strengths: "Fortalezas y Condiciones de Victoria",
     weaknesses: "Debilidades y Respuestas",
     keyCombos: "Combos Clave y Sinergias",

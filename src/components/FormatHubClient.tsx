@@ -178,6 +178,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
   const hasTcg = format.decks.some((d) => d.region === "tcg");
   const [region, setRegion] = useState<"ocg" | "tcg">("ocg");
   const [banlistOpen, setBanlistOpen] = useState(false);
+  const [deckListOpen, setDeckListOpen] = useState(false);
   const [selectedSlug, setSelectedSlug] = useState<string | null>(null);
   const [compareKeys, setCompareKeys] = useState<string[]>([]);
 
@@ -446,7 +447,27 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
           </div>
         )}
 
-        <div className="flex flex-wrap gap-2.5">
+        <button
+          type="button"
+          onClick={() => setDeckListOpen((v) => !v)}
+          className="mb-2 flex w-full cursor-pointer items-center justify-between gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-2.5 text-sm font-extrabold text-slate-800 dark:text-slate-100 md:hidden"
+          aria-expanded={deckListOpen}
+        >
+          <span>
+            {t.deckListToggle}{" "}
+            <span className="font-mono text-xs font-bold text-slate-400">
+              ({regionDecks.length})
+            </span>
+          </span>
+          <ChevronDown
+            className={`h-4 w-4 text-slate-400 transition-transform ${deckListOpen ? "rotate-180" : ""}`}
+          />
+        </button>
+        <div
+          className={`${
+            deckListOpen ? "flex" : "hidden"
+          } flex-wrap gap-2.5 md:flex`}
+        >
           {regionDecks.map((deck) => {
             const active = deck.slug === selectedSlug;
             const ckey = `${format.id}:${deck.slug}`;
