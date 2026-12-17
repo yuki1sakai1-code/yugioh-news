@@ -282,10 +282,10 @@ export const FORMAT_1103_EXTRA_DECKS: RetroDeck[] = [
     },
     overview: {
       jp: "YCSプロビデンス2011準優勝のReinaldo Lainez選手のインフェルニティ構築。3枚の《インフェルニティ・バリア》で《インフェルニティ・アーチファイア》の身代わりとなる壁を張り、《インフェルニティ・ネクロマンサー》で墓地のモンスターを手札に戻しながら《インフェルニティ・ビートル》で墓地を削り続けます。《ハンドレッドアイズ・デス・ドラゴン》2枚でフィニッシュを狙う、手札を捨てることを前提にした高難度デッキです。",
-      en: "Reinaldo Lainez's runner-up Infernity build. Triple Infernity Barrier turns Archfiend into a wall while Necromancer recycles monsters and Beetle mills the graveyard. Two Hundred-Eyes Phantom Dragon finish the game — a high-skill deck built around discarding your hand.",
+      en: "Reinaldo Lainez's runner-up Infernity build. Triple Infernity Barrier turns Archfiend into a wall while Necromancer recycles monsters and Beetle mills the graveyard. Two Hundred-Eyes Doom Dragon finish the game — a high-skill deck built around discarding your hand.",
       ch: "Reinaldo Lainez的永火亚军构筑。3张永火壁垒配合大天使硬吃攻击，招魂师回收墓地怪、甲虫削墓，双百眼死龙收尾——以舍弃手牌为前提的高难度构筑。",
       kr: "Reinaldo Lainez의 준우승 인페르니티 빌드. 배리어 3장이 아치파일을 벽으로 만들고 네크로맨서가 묘지 회수, 비틀이 묘지를 깎아 헌드레드 아이즈 둠 드래곤 2장으로 끝냅니다.",
-      es: "La lista subcampeona de Reinaldo Lainez. Triple Barrier convierte a Archfiend en muro mientras Necromancer recicla y Beetle milla; doble Hundred-Eyes Phantom Dragon cierra la partida.",
+      es: "La lista subcampeona de Reinaldo Lainez. Triple Barrier convierte a Archfiend en muro mientras Necromancer recicla y Beetle milla; doble Hundred-Eyes Doom Dragon cierra la partida.",
     },
     strengths: {
       jp: [
@@ -296,7 +296,7 @@ export const FORMAT_1103_EXTRA_DECKS: RetroDeck[] = [
       en: [
         "Triple Barrier makes Archfiend an attacking wall",
         "Necromancer keeps the engine recycling from the graveyard",
-        "Two Hundred-Eyes Phantom Dragon shut down opposing graveyard plays",
+        "Two Hundred-Eyes Doom Dragon shut down opposing graveyard plays",
       ],
       ch: [
         "3张壁垒让大天使化身为盾，抗奇袭强",
@@ -311,7 +311,7 @@ export const FORMAT_1103_EXTRA_DECKS: RetroDeck[] = [
       es: [
         "Triple Barrier convierte a Archfiend en escudo anti-ctrl",
         "Necromancer mantiene el reciclaje desde el cementerio",
-        "Doble Hundred-Eyes Phantom Dragon anula el cementerio rival",
+        "Doble Hundred-Eyes Doom Dragon anula el cementerio rival",
       ],
     },
     weaknesses: {
@@ -352,10 +352,10 @@ export const FORMAT_1103_EXTRA_DECKS: RetroDeck[] = [
         },
         steps: {
           jp: "《インフェルニティ・ネクロマンサー》で墓地の《インフェルニティ》モンスターを手札に戻し、《インフェルニティ・ビートル》で墓地を削り続けます。《インフェルニティ・バリア》を重ねて《インフェルニティ・アーチファイア》の身代わりにし、墓地が揃ったら《ハンドレッドアイズ・デス・ドラゴン》で攻撃します。",
-          en: "Necromancer returns Infernity monsters from the graveyard while Beetle keeps milling. Stack Infernity Barrier as substitutes for Archfiend, then swing with Hundred-Eyes Phantom Dragon once the graveyard is stocked.",
+          en: "Necromancer returns Infernity monsters from the graveyard while Beetle keeps milling. Stack Infernity Barrier as substitutes for Archfiend, then swing with Hundred-Eyes Doom Dragon once the graveyard is stocked.",
           ch: "招魂师回收墓地永火怪、甲虫继续削墓，叠永火壁垒替身护住大天使，墓地齐后百眼死龙攻击。",
           kr: "네크로맨서로 묘지의 인페르니티를 손패로 돌리고 비틀로 묘지를 계속 깎습니다. 배리어를 쌓아 아치파일의 방패로 쓰고 묘지가 차면 헌드레드 아이즈로 공격.",
-          es: "Necromancer devuelve Infernity al mano mientras Beetle milla; apila Barrier como sustitutos de Archfiend y ataca con Hundred-Eyes Phantom Dragon.",
+          es: "Necromancer devuelve Infernity al mano mientras Beetle milla; apila Barrier como sustitutos de Archfiend y ataca con Hundred-Eyes Doom Dragon.",
         },
       },
     ],
@@ -420,7 +420,7 @@ export const FORMAT_1103_EXTRA_DECKS: RetroDeck[] = [
       ],
       extra: [
         c("インフェルニティ・ドゥーム・ドラゴン", "Infernity Doom Dragon", 1),
-        c("ハンドレッドアイズ・デス・ドラゴン", "Hundred-Eyes Phantom Dragon", 2),
+        c("ハンドレッドアイズ・デス・ドラゴン", "Hundred-Eyes Doom Dragon", 2),
         c("氷結界の龍トリシューラ", "Trishula, Dragon of the Ice Barrier", 2),
         c("ダーク・エンド・ドラゴン", "Dark End Dragon", 1),
         c("スクラップ・ドラゴン", "Scrap Dragon", 1),
