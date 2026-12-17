@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import {
   AlertTriangle,
   BookOpen,
@@ -90,6 +90,43 @@ function CardListSection({
             );
           })}
         </ul>
+      )}
+    </div>
+  );
+}
+
+function DeckAccordion({
+  title,
+  icon,
+  children,
+  defaultOpen = false,
+}: {
+  title: string;
+  icon?: ReactNode;
+  children: ReactNode;
+  defaultOpen?: boolean;
+}) {
+  const [open, setOpen] = useState(defaultOpen);
+  return (
+    <div className="overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+      <button
+        type="button"
+        onClick={() => setOpen((v) => !v)}
+        className="flex w-full cursor-pointer items-center justify-between gap-2 px-4 py-3 text-left"
+        aria-expanded={open}
+      >
+        <span className="flex items-center gap-2 text-sm font-extrabold text-slate-900 dark:text-white">
+          {icon}
+          {title}
+        </span>
+        <ChevronDown
+          className={`h-4 w-4 shrink-0 text-slate-400 transition-transform ${open ? "rotate-180" : ""}`}
+        />
+      </button>
+      {open && (
+        <div className="border-t border-slate-100 dark:border-slate-800 px-4 py-4">
+          {children}
+        </div>
       )}
     </div>
   );
@@ -724,6 +761,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
         <div className="mt-6 space-y-6">
           {detailDecks.map((deck) => {
             const activeDeck = deck;
+            const singleDeck = detailDecks.length === 1;
             return (
           <div
             key={deck.slug}
@@ -897,43 +935,47 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
               </div>
 
               {/* Overview (below the decklist) */}
-              <p className="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/30 p-4 text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-300">
-                {activeDeck.overview[locale]}
-              </p>
+              <DeckAccordion
+                title={t.deckOverview}
+                icon={<BookOpen className="h-4 w-4 text-indigo-500" />}
+                defaultOpen={singleDeck}
+              >
+                <p className="text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-300">
+                  {activeDeck.overview[locale]}
+                </p>
+              </DeckAccordion>
 
               {/* Strengths & Weaknesses */}
-              <div className="grid gap-4 md:grid-cols-2">
-                <div className="rounded-xl border border-emerald-200/70 dark:border-emerald-500/20 bg-emerald-50/50 dark:bg-emerald-500/5 p-4">
-                  <div className="mb-2 flex items-center gap-1.5 text-xs font-extrabold text-emerald-700 dark:text-emerald-400">
-                    <CheckCircle2 className="h-4 w-4" />
-                    {t.strengths}
-                  </div>
-                  <ul className="space-y-1.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
-                    {activeDeck.strengths[locale].map((s, i) => (
-                      <li key={i}>• {s}</li>
-                    ))}
-                  </ul>
-                </div>
+              <DeckAccordion
+                title={t.strengths}
+                icon={<CheckCircle2 className="h-4 w-4 text-emerald-500" />}
+                defaultOpen={singleDeck}
+              >
+                <ul className="space-y-1.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+                  {activeDeck.strengths[locale].map((s, i) => (
+                    <li key={i}>• {s}</li>
+                  ))}
+                </ul>
+              </DeckAccordion>
 
-                <div className="rounded-xl border border-rose-200/70 dark:border-rose-500/20 bg-rose-50/50 dark:bg-rose-500/5 p-4">
-                  <div className="mb-2 flex items-center gap-1.5 text-xs font-extrabold text-rose-700 dark:text-rose-400">
-                    <AlertTriangle className="h-4 w-4" />
-                    {t.weaknesses}
-                  </div>
-                  <ul className="space-y-1.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
-                    {activeDeck.weaknesses[locale].map((w, i) => (
-                      <li key={i}>• {w}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
+              <DeckAccordion
+                title={t.weaknesses}
+                icon={<AlertTriangle className="h-4 w-4 text-rose-500" />}
+                defaultOpen={singleDeck}
+              >
+                <ul className="space-y-1.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+                  {activeDeck.weaknesses[locale].map((w, i) => (
+                    <li key={i}>• {w}</li>
+                  ))}
+                </ul>
+              </DeckAccordion>
 
               {/* Key Combos */}
-              <div>
-                <h4 className="mb-3 flex items-center gap-2 text-sm font-extrabold text-slate-900 dark:text-white">
-                  <Swords className="h-4 w-4 text-indigo-500" />
-                  {t.keyCombos}
-                </h4>
+              <DeckAccordion
+                title={t.keyCombos}
+                icon={<Swords className="h-4 w-4 text-indigo-500" />}
+                defaultOpen={singleDeck}
+              >
                 <div className="space-y-3">
                   {activeDeck.keyCombos.map((combo, i) => (
                     <div
@@ -949,14 +991,15 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                     </div>
                   ))}
                 </div>
-              </div>
+              </DeckAccordion>
 
               {/* Matchups */}
-              <div>
-                <h4 className="mb-3 text-sm font-extrabold text-slate-900 dark:text-white">
-                  {t.matchups}
-                </h4>
-                <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+              <DeckAccordion
+                title={t.matchups}
+                icon={<Scale className="h-4 w-4 text-indigo-500" />}
+                defaultOpen={singleDeck}
+              >
+                <div className="grid gap-3 md:grid-cols-2">
                   {activeDeck.matchups.map((m, i) => (
                     <div
                       key={i}
@@ -980,7 +1023,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                     </div>
                   ))}
                 </div>
-              </div>
+              </DeckAccordion>
             </div>
           </div>
             );

@@ -214,6 +214,7 @@ export const UI_STRINGS: Record<
     compareFeatureNote: string;
     deckViewHint: string;
     deckListToggle: string;
+    deckOverview: string;
     strengths: string;
     weaknesses: string;
     keyCombos: string;
@@ -292,6 +293,7 @@ export const UI_STRINGS: Record<
     deckViewHint:
       "デフォルトでは全デッキを表示します。デッキをクリックするとそのデッキだけの詳細を表示し、もう一度クリックすると全デッキ表示に戻ります。",
     deckListToggle: "デッキ一覧",
+    deckOverview: "概要",
     strengths: "強み・勝ち筋",
     weaknesses: "弱点・メタ対策",
     keyCombos: "基本展開・重要ギミック",
@@ -371,6 +373,7 @@ export const UI_STRINGS: Record<
     deckViewHint:
       "All decks are shown by default. Click a deck to show only its details; click it again to return to the full list.",
     deckListToggle: "Deck list",
+    deckOverview: "Overview",
     strengths: "Strengths & Win Conditions",
     weaknesses: "Weaknesses & Counterplay",
     keyCombos: "Core Combos & Synergies",
@@ -450,6 +453,7 @@ export const UI_STRINGS: Record<
     deckViewHint:
       "默认显示所有卡组。点击卡组仅显示该卡组详情，再次点击恢复显示全部。",
     deckListToggle: "卡组列表",
+    deckOverview: "概要",
     strengths: "卡组优势与致胜点",
     weaknesses: "弱点与针对手段",
     keyCombos: "核心展开与配合",
@@ -529,6 +533,7 @@ export const UI_STRINGS: Record<
     deckViewHint:
       "기본적으로 모든 덱을 표시합니다. 덱을 클릭하면 해당 덱만 표시되고, 다시 클릭하면 전체 목록으로 돌아갑니다.",
     deckListToggle: "덱 목록",
+    deckOverview: "개요",
     strengths: "강점 · 승리 플랜",
     weaknesses: "약점 · 메타 대책",
     keyCombos: "핵심 전개 · 주요 기믹",
@@ -608,6 +613,7 @@ export const UI_STRINGS: Record<
     deckViewHint:
       "Por defecto se muestran todos los mazos. Haz clic en un mazo para ver solo sus detalles; haz clic de nuevo para volver a la lista completa.",
     deckListToggle: "Lista de mazos",
+    deckOverview: "Resumen",
     strengths: "Fortalezas y Condiciones de Victoria",
     weaknesses: "Debilidades y Respuestas",
     keyCombos: "Combos Clave y Sinergias",
