@@ -215,6 +215,9 @@ export const UI_STRINGS: Record<
     deckViewHint: string;
     deckListToggle: string;
     deckOverview: string;
+    cardDetailEffect: string;
+    cardDetailNoText: string;
+    cardDetailOfficial: string;
     strengths: string;
     weaknesses: string;
     keyCombos: string;
@@ -294,6 +297,9 @@ export const UI_STRINGS: Record<
       "デフォルトでは全デッキを表示します。デッキをクリックするとそのデッキだけの詳細を表示し、もう一度クリックすると全デッキ表示に戻ります。",
     deckListToggle: "デッキ一覧",
     deckOverview: "概要",
+    cardDetailEffect: "効果",
+    cardDetailNoText: "このカードの効果テキストはありません。",
+    cardDetailOfficial: "公式カードデータベースで見る",
     strengths: "強み・勝ち筋",
     weaknesses: "弱点・メタ対策",
     keyCombos: "基本展開・重要ギミック",
@@ -374,6 +380,9 @@ export const UI_STRINGS: Record<
       "All decks are shown by default. Click a deck to show only its details; click it again to return to the full list.",
     deckListToggle: "Deck list",
     deckOverview: "Overview",
+    cardDetailEffect: "Effect",
+    cardDetailNoText: "No effect text available for this card.",
+    cardDetailOfficial: "View on the official card database",
     strengths: "Strengths & Win Conditions",
     weaknesses: "Weaknesses & Counterplay",
     keyCombos: "Core Combos & Synergies",
@@ -454,6 +463,9 @@ export const UI_STRINGS: Record<
       "默认显示所有卡组。点击卡组仅显示该卡组详情，再次点击恢复显示全部。",
     deckListToggle: "卡组列表",
     deckOverview: "概要",
+    cardDetailEffect: "效果",
+    cardDetailNoText: "暂无此卡牌的效果文本。",
+    cardDetailOfficial: "在官方卡牌数据库查看",
     strengths: "卡组优势与致胜点",
     weaknesses: "弱点与针对手段",
     keyCombos: "核心展开与配合",
@@ -534,6 +546,9 @@ export const UI_STRINGS: Record<
       "기본적으로 모든 덱을 표시합니다. 덱을 클릭하면 해당 덱만 표시되고, 다시 클릭하면 전체 목록으로 돌아갑니다.",
     deckListToggle: "덱 목록",
     deckOverview: "개요",
+    cardDetailEffect: "효과",
+    cardDetailNoText: "이 카드의 효과 텍스트가 없습니다.",
+    cardDetailOfficial: "공식 카드 데이터베이스에서 보기",
     strengths: "강점 · 승리 플랜",
     weaknesses: "약점 · 메타 대책",
     keyCombos: "핵심 전개 · 주요 기믹",
@@ -614,6 +629,9 @@ export const UI_STRINGS: Record<
       "Por defecto se muestran todos los mazos. Haz clic en un mazo para ver solo sus detalles; haz clic de nuevo para volver a la lista completa.",
     deckListToggle: "Lista de mazos",
     deckOverview: "Resumen",
+    cardDetailEffect: "Efecto",
+    cardDetailNoText: "No hay texto de efecto disponible para esta carta.",
+    cardDetailOfficial: "Ver en la base de datos oficial",
     strengths: "Fortalezas y Condiciones de Victoria",
     weaknesses: "Debilidades y Respuestas",
     keyCombos: "Combos Clave y Sinergias",

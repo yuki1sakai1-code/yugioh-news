@@ -4007,7 +4007,7 @@ export const FORMAT_1209: RetroFormatData = {
           c("スノーマンイーター", "Snowman Eater", 2, "雪人食者"),
           c("風アップ・マジシャン", "Wind-Up Magician", 2),
           c("サンダー・キング・レイオウ", "Thunder King Rai-Oh", 2, "雷王"),
-          c("闇遊戯の手下", "Tour Guide from the Underworld", 2, "冥界的导游"),
+          c("魔界発現世行きデスガイド", "Tour Guide from the Underworld", 2, "冥界的导游"),
           c("クリッター", "Sangan", 1, "三眼怪"),
         ],
         spells: [
@@ -4599,7 +4599,7 @@ export const FORMAT_1209: RetroFormatData = {
           c("風アップ・マジシャン", "Wind-Up Magician", 3),
           c("風アップ・ネズミ", "Wind-Up Rat", 3),
           c("風アップ・ウサギ", "Wind-Up Rabbit", 3),
-          c("闇遊戯の手下", "Tour Guide from the Underworld", 2, "冥界的导游"),
+          c("魔界発現世行きデスガイド", "Tour Guide from the Underworld", 2, "冥界的导游"),
           c("マックス・\"C\"", "Maxx \"C\"", 2),
           c("エフェクト・ヴェーラー", "Effect Veiler", 1, "效果遮蒙者"),
           c("クリッター", "Sangan", 1, "三眼怪"),
@@ -4679,7 +4679,7 @@ export const FORMAT_1209: RetroFormatData = {
         es: "Grapha, Broww y Snoww vuelven del cementerio mientras Reckless Greed y Upstart Goblin ciclan la mano",
       },
       overview: {
-        jp: "YCSトロント8強のJoseph Truong選手のダークワールド構築。《闇の誘惑》から《グラファ・ドラゴン・ロード・オブ・ダークワールド》を展開し、《闇遊戯の手下》で《ブラウ》と《スノウ》をサーチ。《大胆なる冒険》3枚と《成金ゴブリン》3枚で手札を回し、《Dragged Down into the Grave》で相手の手札を削りながら殴り切る超加速型です。",
+        jp: "YCSトロント8強のJoseph Truong選手のダークワールド構築。《闇の誘惑》から《グラファ・ドラゴン・ロード・オブ・ダークワールド》を展開し、《魔界発現世行きデスガイド》で《ブラウ》と《スノウ》をサーチ。《大胆なる冒険》3枚と《成金ゴブリン》3枚で手札を回し、《Dragged Down into the Grave》で相手の手札を削りながら殴り切る超加速型です。",
         en: "Joseph Truong's Top 8 Dark World. Allure of Darkness plus Grapha Dragon Lord of Dark World, then Tour Guide fetches Broww and Snoww. Triple Reckless Greed and Upstart Goblin keep cards flowing while Dragged Down into the Grave strips the opponent's hand before swinging for the win.",
         ch: "Joseph Truong的八强暗世界。暗之诱惑配合格拉法展开，冥界导游检索布劳与斯诺。3张大胆冒险+3张成金哥布林循环手牌，拖拽入墓削减对手手牌后强攻收尾。",
         kr: "Joseph Truong의 8강 다크월드. 암의 유혹으로 그라파 전개 후 지하세계 안내인으로 브라우·스노우 서치. 대담한 모험·성금 고블린 각 3장으로 손패를 돌리고 드래그드 다운으로 상대 핸드를 깎으며 밀어붙입니다.",
@@ -4744,7 +4744,7 @@ export const FORMAT_1209: RetroFormatData = {
             es: "Allure of Darkness → Grapha → Tour Guide busca Broww y Snoww",
           },
           steps: {
-            jp: "《闇の誘惑》で闇モンスターを墓地へ送り《グラファ・ドラゴン・ロード・オブ・ダークワールド》を特殊召喚。《闇遊戯の手下》で《ブラウ》と《スノウ》をサーチして並べ、《大胆なる冒険》と《成金ゴブリン》で手札を補充しながら《ドラッグド・ダウン・イントゥ・ザ・グレイブ》で相手の手札を削ります。",
+            jp: "《闇の誘惑》で闇モンスターを墓地へ送り《グラファ・ドラゴン・ロード・オブ・ダークワールド》を特殊召喚。《魔界発現世行きデスガイド》で《ブラウ》と《スノウ》をサーチして並べ、《大胆なる冒険》と《成金ゴブリン》で手札を補充しながら《ドラッグド・ダウン・イントゥ・ザ・グレイブ》で相手の手札を削ります。",
             en: "Allure of Darkness dumps DARK monsters to special summon Grapha. Tour Guide fetches Broww and Snoww. Reckless Greed and Upstart Goblin refill the hand while Dragged Down into the Grave strips theirs.",
             ch: "暗之诱惑送暗怪入墓特殊召唤格拉法；导游检索布劳与斯诺。大胆冒险与成金哥布林补充手牌，同时拖拽入墓削减对手手牌。",
             kr: "암의 유혹으로 다크 몬스터를 묘지로 보내 그라파 소환. 안내인으로 브라우·스노우 서치 후 대담한 모험·성금 고블린으로 손패를 채우고 드래그드 다운으로 상대 핸드를 파괴합니다.",
@@ -4792,7 +4792,7 @@ export const FORMAT_1209: RetroFormatData = {
           c("グラファ・ドラゴン・ロード・オブ・ダークワールド", "Grapha, Dragon Lord of Dark World", 3),
           c("ブラウ・ハンツマン・オブ・ダークワールド", "Broww, Huntsman of Dark World", 3),
           c("スノウ・アンライト・オブ・ダークワールド", "Snoww, Unlight of Dark World", 3),
-          c("闇遊戯の手下", "Tour Guide from the Underworld", 2, "冥界的导游"),
+          c("魔界発現世行きデスガイド", "Tour Guide from the Underworld", 2, "冥界的导游"),
           c("トランス・アークファイアンド", "Trance Archfiend", 2),
           c("ベイグ・ヴァンガード・オブ・ダークワールド", "Beiige, Vanguard of Dark World", 1),
         ],
@@ -4817,7 +4817,7 @@ export const FORMAT_1209: RetroFormatData = {
           c("Dark Smog", "Dark Smog", 1),
         ],
         extra: [
-          c("エレメンタル・ヒーロー・ザ・シャイニング", "Elemental HERO the Shining", 1),
+          c("E・HERO The シャイニング", "Elemental HERO the Shining", 1),
           c("ヘリオポリスの太陽神竜", "Hieratic Sun Dragon Overlord of Heliopolis", 1),
           c("Photon Papilloperative", "Photon Papilloperative", 1),
           c("エンシェント・フェアリー・ドラゴン", "Ancient Fairy Dragon", 1, "远古精灵龙"),
@@ -4872,14 +4872,14 @@ export const FORMAT_1209: RetroFormatData = {
         es: "HERO Beat (Top 16 YCS Toronto · TCG)",
       },
       tagline: {
-        jp: "ジェミニ・スパークとミラクル・フュージョンでエレメンタル・ヒーロー・ザ・シャイニングを最速で立てる王道ビート",
+        jp: "ジェミニ・スパークとミラクル・フュージョンでE・HERO The シャイニングを最速で立てる王道ビート",
         en: "Gemini Spark plus Miracle Fusion slam Elemental HERO the Shining for the fastest possible boss monster",
         ch: "双子火花与奇迹融合最快登场元素英雄之闪耀的王道打击",
         kr: "제미니 스파크·미라클 퓨전으로 엘리멘탈 히어로 더 샤이닝을 최속으로 세우는 정통 비트",
         es: "Gemini Spark + Miracle Fusion bajan a Elemental HERO the Shining lo antes posible",
       },
       overview: {
-        jp: "YCSトロント16強のSean Montague選手のHEROビート構築。《エレメンタル・ヒーロー・ネオス・アリウス》3枚を軸に《ジェミニ・スパーク》と《ミラクル・フュージョン》で《エレメンタル・ヒーロー・ザ・シャイニング》を展開。後攻でも《E－エマージェンシー・コール》でネオスを呼び、サイドの《超融合》で相手のモンスターを利用した捲り返しも狙います。",
+        jp: "YCSトロント16強のSean Montague選手のHEROビート構築。《エレメンタル・ヒーロー・ネオス・アリウス》3枚を軸に《ジェミニ・スパーク》と《ミラクル・フュージョン》で《E・HERO The シャイニング》を展開。後攻でも《E－エマージェンシー・コール》でネオスを呼び、サイドの《超融合》で相手のモンスターを利用した捲り返しも狙います。",
         en: "Sean Montague's Top 16 HERO Beat. Three Neos Alius feed Gemini Spark and Miracle Fusion into Elemental HERO the Shining. Going second, E - Emergency Call revives Neos, and sided Super Polymerization turns the opponent's monsters against them.",
         ch: "Sean Montague的16强英雄节拍。3张奈奥斯阿留斯配合双子火花与奇迹融合登场元素英雄之闪耀；后攻用E-紧急呼叫复活奈奥斯，侧赛超融合可借对手怪物翻盘。",
         kr: "Sean Montague의 16강 히어로 비트. 네오스 알리우스 3장을 축으로 제미니 스파크·미라클 퓨전으로 더 샤이닝 전개. 후공 시 E-비상호출로 네오스를 부활시키고 사이드 초융합으로 역전도 노립니다.",
@@ -4944,7 +4944,7 @@ export const FORMAT_1209: RetroFormatData = {
             es: "Neos Alius → Gemini Spark → Elemental HERO the Shining",
           },
           steps: {
-            jp: "《エレメンタル・ヒーロー・ネオス・アリウス》を召喚し《エレメンタル・ヒーロー・ストラトス》等を墓地へ。《ジェミニ・スパーク》でエクシーズ化した後、《ミラクル・フュージョン》で《エレメンタル・ヒーロー・ザ・シャイニング》を融合召喚し、一気に殴り切ります。",
+            jp: "《エレメンタル・ヒーロー・ネオス・アリウス》を召喚し《エレメンタル・ヒーロー・ストラトス》等を墓地へ。《ジェミニ・スパーク》でエクシーズ化した後、《ミラクル・フュージョン》で《E・HERO The シャイニング》を融合召喚し、一気に殴り切ります。",
             en: "Summon Neos Alius, send Stratos and friends to the GY, Gemini Spark makes the Xyz, then Miracle Fusion brings down Elemental HERO the Shining for the final push.",
             ch: "召唤奈奥斯阿留斯，送斯特拉托斯等入墓；双子火花作超量后，奇迹融合召唤元素英雄之闪耀终结对局。",
             kr: "네오스 알리우스 소환 후 스트라토스 등을 묘지로, 제미니 스파크로 엑시즈화하고 미라클 퓨전으로 더 샤이닝을 융합 소환해 끝냅니다.",
@@ -5018,7 +5018,7 @@ export const FORMAT_1209: RetroFormatData = {
           c("強制転移装置", "Compulsory Evacuation Device", 1),
         ],
         extra: [
-          c("エレメンタル・ヒーロー・ザ・シャイニング", "Elemental HERO the Shining", 2),
+          c("E・HERO The シャイニング", "Elemental HERO the Shining", 2),
           c("エレメンタル・ヒーロー・グレート・トルネード", "Elemental HERO Great Tornado", 1),
           c("エレメンタル・ヒーロー・ガイア", "Elemental HERO Gaia", 1),
           c("エレメンタル・ヒーロー・エスクリド", "Elemental HERO Escuridao", 1),

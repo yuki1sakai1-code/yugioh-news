@@ -20,12 +20,53 @@ import { UI_STRINGS } from "@/lib/i18n";
 import { buildCardShopUrl } from "@/lib/monetize";
 import { MonetizeBox } from "@/components/MonetizeBox";
 import { CARD_IMAGES } from "@/data/card-images";
+import { CardDetailProvider, useOpenCardDetail } from "@/components/CardDetailModal";
 import { DeckCardEntry, Locale, RetroDeck, RetroFormatData } from "@/types/content";
 
 interface FormatHubClientProps {
   locale: Locale;
   format: RetroFormatData;
   otherFormat?: RetroFormatData;
+}
+
+function CardThumb({
+  enName,
+  label,
+  boxClassName,
+  imgClassName,
+  fallbackClassName,
+}: {
+  enName: string;
+  label: string;
+  boxClassName: string;
+  imgClassName: string;
+  fallbackClassName: string;
+}) {
+  const openCard = useOpenCardDetail();
+  const img = CARD_IMAGES[enName];
+  return (
+    <button
+      type="button"
+      onClick={() => openCard({ en: enName, label })}
+      title={label}
+      aria-label={label}
+      className={`cursor-zoom-in text-left transition-transform hover:scale-[1.03] focus-visible:outline-2 focus-visible:outline-indigo-500 ${boxClassName}`}
+    >
+      {img ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={img}
+          alt={label}
+          loading="lazy"
+          decoding="async"
+          draggable={false}
+          className={imgClassName}
+        />
+      ) : (
+        <div className={fallbackClassName}>{label}</div>
+      )}
+    </button>
+  );
 }
 
 function CardListSection({
@@ -54,23 +95,23 @@ function CardListSection({
         <ul className="space-y-1.5 text-xs sm:text-sm">
           {cards.map((card, idx) => {
             const shop = buildCardShopUrl(card.name, locale);
-            const img = CARD_IMAGES[card.name.en];
+            const label = card.name[locale] || card.name.en;
             return (
               <li
                 key={idx}
                 className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1 rounded-lg bg-white dark:bg-slate-950/70 px-2.5 py-1.5 border border-slate-100 dark:border-slate-800/80"
               >
                 <span className="flex min-w-0 flex-1 basis-40 items-center gap-2 font-medium text-slate-800 dark:text-slate-200">
-                  {img && (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img
-                      src={img}
-                      alt={card.name.en}
-                      loading="lazy"
-                      className="h-8 w-8 shrink-0 rounded border border-slate-200 dark:border-slate-700 object-cover"
+                  {CARD_IMAGES[card.name.en] && (
+                    <CardThumb
+                      enName={card.name.en}
+                      label={label}
+                      boxClassName="block shrink-0"
+                      imgClassName="h-8 w-8 rounded border border-slate-200 dark:border-slate-700 object-cover"
+                      fallbackClassName="hidden"
                     />
                   )}
-                  <span className="min-w-0 break-words">{card.name[locale] || card.name.en}</span>
+                  <span className="min-w-0 break-words">{label}</span>
                 </span>
                 <div className="flex shrink-0 items-center gap-1.5">
                   <a
@@ -174,30 +215,16 @@ function CompareGallery({
             </div>
             <div className="grid grid-cols-4 gap-1.5 sm:grid-cols-6">
               {copies.map((card, idx) => {
-                const img = CARD_IMAGES[card.name.en];
                 const label = card.name[locale] || card.name.en;
                 return (
-                  <div
+                  <CardThumb
                     key={idx}
-                    title={label}
-                    className="group relative overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950"
-                  >
-                    {img ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img
-                        src={img}
-                        alt={label}
-                        loading="lazy"
-                        decoding="async"
-                        draggable={false}
-                        className="block aspect-[5/7] w-full object-cover"
-                      />
-                    ) : (
-                      <div className="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 dark:bg-slate-800 p-1 text-center text-[8px] font-semibold leading-tight text-slate-500 dark:text-slate-400">
-                        {label}
-                      </div>
-                    )}
-                  </div>
+                    enName={card.name.en}
+                    label={label}
+                    boxClassName="group relative block w-full overflow-hidden rounded-md border border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-950"
+                    imgClassName="block aspect-[5/7] w-full object-cover transition-[filter] duration-200 group-hover:brightness-110"
+                    fallbackClassName="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 p-1 text-center text-[8px] font-semibold leading-tight text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+                  />
                 );
               })}
             </div>
@@ -328,6 +355,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
   };
 
   return (
+    <CardDetailProvider locale={locale}>
     <div className="space-y-12">
       {/* Meta Highlights + Banlist Snapshot */}
       <section className="space-y-6">
@@ -409,30 +437,16 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                 </div>
                 <div className="mt-3 grid grid-cols-5 gap-2 sm:grid-cols-7 lg:grid-cols-9">
                   {group.cards.map((c, i) => {
-                    const img = CARD_IMAGES[c.en];
                     const label = c[locale] || c.en;
                     return (
-                      <div
+                      <CardThumb
                         key={`ban-${group.key}-${i}`}
-                        title={label}
-                        className="group relative overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950"
-                      >
-                        {img ? (
-                          // eslint-disable-next-line @next/next/no-img-element
-                          <img
-                            src={img}
-                            alt={label}
-                            loading="lazy"
-                            decoding="async"
-                            draggable={false}
-                            className="block aspect-[5/7] w-full object-cover transition-[filter] duration-200 group-hover:brightness-110"
-                          />
-                        ) : (
-                          <div className="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 dark:bg-slate-800 p-1 text-center text-[8px] font-semibold leading-tight text-slate-500 dark:text-slate-400">
-                            {label}
-                          </div>
-                        )}
-                      </div>
+                        enName={c.en}
+                        label={label}
+                        boxClassName="group relative block w-full overflow-hidden rounded-md border border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-950"
+                        imgClassName="block aspect-[5/7] w-full object-cover transition-[filter] duration-200 group-hover:brightness-110"
+                        fallbackClassName="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 p-1 text-center text-[8px] font-semibold leading-tight text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+                      />
                     );
                   })}
                 </div>
@@ -721,28 +735,16 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                     </div>
                     <div className="grid grid-cols-6 gap-2 sm:grid-cols-8 lg:grid-cols-10">
                       {sharedCards.map((card) => {
-                        const img = CARD_IMAGES[card.name.en];
                         const label = card.name[locale] || card.name.en;
                         return (
-                          <div
+                          <CardThumb
                             key={card.name.en}
-                            title={label}
-                            className="overflow-hidden rounded-md border border-emerald-200/60 dark:border-emerald-500/20 bg-white dark:bg-slate-950"
-                          >
-                            {img ? (
-                              // eslint-disable-next-line @next/next/no-img-element
-                              <img
-                                src={img}
-                                alt={label}
-                                loading="lazy"
-                                className="block aspect-[5/7] w-full object-cover"
-                              />
-                            ) : (
-                              <div className="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 dark:bg-slate-800 p-1 text-center text-[8px] font-semibold text-slate-500 dark:text-slate-400">
-                                {label}
-                              </div>
-                            )}
-                          </div>
+                            enName={card.name.en}
+                            label={label}
+                            boxClassName="block w-full overflow-hidden rounded-md border border-emerald-200/60 bg-white dark:border-emerald-500/20 dark:bg-slate-950"
+                            imgClassName="block aspect-[5/7] w-full object-cover"
+                            fallbackClassName="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 p-1 text-center text-[8px] font-semibold text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+                          />
                         );
                       })}
                     </div>
@@ -867,30 +869,16 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                         </div>
                         <div className="grid grid-cols-6 gap-2 sm:grid-cols-8 lg:grid-cols-10">
                           {copies.map((card, idx) => {
-                            const img = CARD_IMAGES[card.name.en];
                             const label = card.name[locale] || card.name.en;
                             return (
-                              <div
+                              <CardThumb
                                 key={`${group.title}-${idx}`}
-                                title={label}
-                                className="group relative overflow-hidden rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 shadow-xs"
-                              >
-                                {img ? (
-                                  // eslint-disable-next-line @next/next/no-img-element
-                                  <img
-                                    src={img}
-                                    alt={label}
-                                    loading="lazy"
-                                    decoding="async"
-                                    draggable={false}
-                                    className="block aspect-[5/7] w-full object-cover transition-[filter] duration-200 group-hover:brightness-110"
-                                  />
-                                ) : (
-                                  <div className="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 dark:bg-slate-800 p-1.5 text-center text-[10px] font-semibold leading-tight text-slate-500 dark:text-slate-400">
-                                    {label}
-                                  </div>
-                                )}
-                              </div>
+                                enName={card.name.en}
+                                label={label}
+                                boxClassName="group relative block w-full overflow-hidden rounded-lg border border-slate-200 bg-white shadow-xs dark:border-slate-700 dark:bg-slate-950"
+                                imgClassName="block aspect-[5/7] w-full object-cover transition-[filter] duration-200 group-hover:brightness-110"
+                                fallbackClassName="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 p-1.5 text-center text-[10px] font-semibold leading-tight text-slate-500 dark:bg-slate-800 dark:text-slate-400"
+                              />
                             );
                           })}
                         </div>
@@ -1068,5 +1056,6 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
         </div>
       </section>
     </div>
+    </CardDetailProvider>
   );
 }
