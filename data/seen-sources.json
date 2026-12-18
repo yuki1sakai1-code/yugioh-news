@@ -7,7 +7,7 @@
     "http://yugioh-starlight.com/",
     "https://yugioh-kiseki.com/"
   ],
-  "lastRunAt": "2026-12-18T14:29:48.778Z",
+  "lastRunAt": "2026-12-18T20:13:43.710Z",
   "failCounts": {
     "https://yugioh-starlight.com/archives/60172708.html": 1,
     "https://yugioh-starlight.com/archives/60171371.html": 1,
@@ -34,8 +34,10 @@
     "https://yugioh-starlight.com/archives/60175402.html": 1,
     "https://yu-gi-oh.xyz/news/%e9%9d%92%e3%82%b7%e3%82%af%e3%80%8c%e3%83%88%e3%83%ad%e3%82%a4%e3%83%a1%e3%82%a2%e3%83%bb%e3%82%b0%e3%83%aa%e3%83%95%e3%82%a9%e3%83%b3%e3%80%8d%e7%99%bb%e5%a0%b4%ef%bc%81%e3%80%8c%e3%83%aa%e3%83%ad/": 1,
     "https://yugioh-starlight.com/archives/60167215.html": 1,
-    "https://yugioh-starlight.com/archives/60173739.html": 1,
+    "https://yugioh-starlight.com/archives/60173739.html": 2,
     "https://yugioh-starlight.com/archives/60175642.html": 1,
-    "https://yugioh-starlight.com/archives/60175619.html": 1
+    "https://yugioh-starlight.com/archives/60175619.html": 1,
+    "https://yugioh-starlight.com/archives/60173740.html": 1,
+    "https://yugioh-starlight.com/archives/60175668.html": 1
   }
 }
