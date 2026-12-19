@@ -78,21 +78,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカードを手札から墓地へ捨てて発動できる。デッキから「王家の眠る谷－ネクロバレー」１枚を手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7106&iid=1"
   },
-  "Thunder King Rai-Oh": {
-    "jpName": "ライオウ",
-    "ruby": "ライオウ",
-    "attribute": "光属性",
-    "level": "レベル 4",
-    "race": "雷族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1900",
-    "def": "800",
-    "effectIcons": [],
-    "text": "①：このカードがモンスターゾーンに存在する限り、お互いにドロー以外の方法でデッキからカードを手札に加える事はできない。\n②：相手がモンスター１体のみを特殊召喚する際に、フィールドのこのカードを墓地へ送って発動できる。その特殊召喚を無効にし、そのモンスターを破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7397&iid=1"
-  },
   "Breaker the Magical Warrior": {
     "jpName": "魔導戦士 ブレイカー",
     "ruby": "まどうせんし　ブレイカー",
@@ -123,6 +108,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：１ターンに１度、自分のデッキの上からカードを３枚まで墓地へ送って発動できる。このカードの攻撃力はターン終了時まで、この効果を発動するために墓地へ送った数×５００アップする。\n②：自分フィールドのこのカードが破壊され墓地へ送られた場合に発動する。自分は１枚ドローする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6939&iid=1"
   },
+  "Thunder King Rai-Oh": {
+    "jpName": "ライオウ",
+    "ruby": "ライオウ",
+    "attribute": "光属性",
+    "level": "レベル 4",
+    "race": "雷族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1900",
+    "def": "800",
+    "effectIcons": [],
+    "text": "①：このカードがモンスターゾーンに存在する限り、お互いにドロー以外の方法でデッキからカードを手札に加える事はできない。\n②：相手がモンスター１体のみを特殊召喚する際に、フィールドのこのカードを墓地へ送って発動できる。その特殊召喚を無効にし、そのモンスターを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7397&iid=1"
+  },
   "Gravekeeper's Assailant": {
     "jpName": "墓守の暗殺者",
     "ruby": "はかもりのアサシン",
@@ -138,6 +138,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "「王家の眠る谷－ネクロバレー」がフィールド上に存在しなければ発動できない。このカードの攻撃宣言時、相手表側表示モンスターの表示形式を変更する事ができる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5517&iid=1"
   },
+  "Gravekeeper's Stele": {
+    "jpName": "墓守の石版",
+    "ruby": "はかもりのせきばん",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "自分の墓地の「墓守の」と名のついたモンスター２体を選択して手札に加える。この効果は「王家の眠る谷－ネクロバレー」の効果では無効化されない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8667&iid=1"
+  },
   "Pot of Duality": {
     "jpName": "強欲で謙虚な壺",
     "ruby": "ごうよくでけんきょなつぼ",
@@ -148,19 +159,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "このカード名のカードは１ターンに１枚しか発動できず、このカードを発動するターン、自分はモンスターを特殊召喚できない。\n①：自分のデッキの上からカードを３枚めくり、その中から１枚を選んで手札に加える。その後、残りのカードをデッキに戻す。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8993&iid=1"
-  },
-  "Necrovalley": {
-    "jpName": "王家の眠る谷－ネクロバレー",
-    "ruby": "おうけのねむるたに－ネクロバレー",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [
-      "フィールド"
-    ],
-    "text": "①：フィールドの「墓守」モンスターの攻撃力・守備力は５００アップする。②：このカードがフィールドゾーンに存在する限り、お互いに墓地のカードを除外できず、墓地のカードへ及ぶ効果は無効化され、適用されない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5533&iid=1"
   },
   "Mystical Space Typhoon": {
     "jpName": "サイクロン",
@@ -175,16 +173,29 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：フィールドの魔法・罠カード１枚を対象として発動できる。そのカードを破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4909&iid=1"
   },
-  "Gravekeeper's Stele": {
-    "jpName": "墓守の石版",
-    "ruby": "はかもりのせきばん",
+  "Necrovalley": {
+    "jpName": "王家の眠る谷－ネクロバレー",
+    "ruby": "おうけのねむるたに－ネクロバレー",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "フィールド"
+    ],
+    "text": "①：フィールドの「墓守」モンスターの攻撃力・守備力は５００アップする。②：このカードがフィールドゾーンに存在する限り、お互いに墓地のカードを除外できず、墓地のカードへ及ぶ効果は無効化され、適用されない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5533&iid=1"
+  },
+  "Dark Hole": {
+    "jpName": "ブラック・ホール",
+    "ruby": "ブラック・ホール",
     "attribute": "魔法",
     "cardTypes": [
       "魔法"
     ],
     "effectIcons": [],
-    "text": "自分の墓地の「墓守の」と名のついたモンスター２体を選択して手札に加える。この効果は「王家の眠る谷－ネクロバレー」の効果では無効化されない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8667&iid=1"
+    "text": "①：フィールドのモンスターを全て破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4342&iid=1"
   },
   "Book of Moon": {
     "jpName": "月の書",
@@ -199,16 +210,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターを裏側守備表示にする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5432&iid=1"
   },
-  "Dark Hole": {
-    "jpName": "ブラック・ホール",
-    "ruby": "ブラック・ホール",
-    "attribute": "魔法",
+  "Dimensional Prison": {
+    "jpName": "次元幽閉",
+    "ruby": "じげんゆうへい",
+    "attribute": "罠",
     "cardTypes": [
-      "魔法"
+      "罠"
     ],
     "effectIcons": [],
-    "text": "①：フィールドのモンスターを全て破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4342&iid=1"
+    "text": "相手モンスターの攻撃宣言時、攻撃モンスター１体を選択して発動できる。選択した攻撃モンスターをゲームから除外する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7400&iid=1"
   },
   "Bottomless Trap Hole": {
     "jpName": "奈落の落とし穴",
@@ -221,16 +232,18 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：相手が攻撃力１５００以上のモンスターを召喚・反転召喚・特殊召喚した時に発動できる。その攻撃力１５００以上のモンスターを破壊し除外する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5400&iid=1"
   },
-  "Dimensional Prison": {
-    "jpName": "次元幽閉",
-    "ruby": "じげんゆうへい",
+  "Solemn Judgment": {
+    "jpName": "神の宣告",
+    "ruby": "かみのせんこく",
     "attribute": "罠",
     "cardTypes": [
       "罠"
     ],
-    "effectIcons": [],
-    "text": "相手モンスターの攻撃宣言時、攻撃モンスター１体を選択して発動できる。選択した攻撃モンスターをゲームから除外する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7400&iid=1"
+    "effectIcons": [
+      "カウンター"
+    ],
+    "text": "①：LPを半分払って以下の効果を発動できる。\n●魔法・罠カードが発動した時に発動できる。その発動を無効にし破壊する。\n●自分か相手がモンスターを召喚・反転召喚・特殊召喚する際に発動できる。それを無効にし、そのモンスターを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4861&iid=1"
   },
   "Torrential Tribute": {
     "jpName": "激流葬",
@@ -268,19 +281,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "①：罠カードが発動した時、１０００LPを払って発動できる。その発動を無効にし破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4863&iid=1"
-  },
-  "Solemn Judgment": {
-    "jpName": "神の宣告",
-    "ruby": "かみのせんこく",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [
-      "カウンター"
-    ],
-    "text": "①：LPを半分払って以下の効果を発動できる。\n●魔法・罠カードが発動した時に発動できる。その発動を無効にし破壊する。\n●自分か相手がモンスターを召喚・反転召喚・特殊召喚する際に発動できる。それを無効にし、そのモンスターを破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4861&iid=1"
   },
   "Elemental HERO The Shining": {
     "jpName": "E・HERO The シャイニング",
@@ -354,22 +354,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "「HERO」モンスター×２\n①：１ターンに１度、相手フィールドの表側表示モンスター１体と、このカード以外の自分フィールドの「HERO」モンスター１体を対象として発動できる。その相手モンスターの攻撃力・守備力はターン終了時まで、その自分のモンスターの攻撃力分ダウンする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9076&iid=1"
   },
-  "Elemental HERO Absolute Zero": {
-    "jpName": "E・HERO アブソルートZero",
-    "ruby": "エレメンタルヒーロー　アブソルートゼロ",
-    "attribute": "水属性",
-    "level": "レベル 8",
-    "race": "戦士族",
-    "cardTypes": [
-      "融合",
-      "効果"
-    ],
-    "atk": "2500",
-    "def": "2000",
-    "effectIcons": [],
-    "text": "「HERO」と名のついたモンスター＋水属性モンスター\nこのカードは融合召喚でしか特殊召喚できない。このカードの攻撃力は、フィールド上に表側表示で存在する「E・HERO アブソルートZero」以外の水属性モンスターの数×５００ポイントアップする。このカードがフィールド上から離れた時、相手フィールド上に存在するモンスターを全て破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8129&iid=1"
-  },
   "Elemental HERO Escuridao": {
     "jpName": "E・HERO エスクリダオ",
     "ruby": "エレメンタルヒーロー　エスクリダオ",
@@ -402,37 +386,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "「E・HERO」モンスター＋地属性モンスター\nこのカードは融合召喚でしか特殊召喚できない。①：このカードが融合召喚に成功した場合、相手フィールドの表側表示モンスター１体を対象として発動する。ターン終了時まで、そのモンスターの攻撃力を半分にし、このカードの攻撃力はその数値分アップする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8122&iid=1"
   },
-  "Evigishki Merrowgeist": {
-    "jpName": "イビリチュア・メロウガイスト",
-    "ruby": "イビリチュア・メロウガイスト",
+  "Elemental HERO Absolute Zero": {
+    "jpName": "E・HERO アブソルートZero",
+    "ruby": "エレメンタルヒーロー　アブソルートゼロ",
     "attribute": "水属性",
-    "level": "ランク 4",
-    "race": "水族",
+    "level": "レベル 8",
+    "race": "戦士族",
     "cardTypes": [
-      "エクシーズ",
+      "融合",
       "効果"
     ],
-    "atk": "2100",
-    "def": "1600",
+    "atk": "2500",
+    "def": "2000",
     "effectIcons": [],
-    "text": "レベル４モンスター×２\nこのカードが戦闘によって相手モンスターを破壊した場合、そのダメージ計算後にこのカードのエクシーズ素材を１つ取り除いて発動できる。破壊したそのモンスターを墓地へ送らず持ち主のデッキに戻す。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9604&iid=1"
-  },
-  "Steelswarm Roach": {
-    "jpName": "インヴェルズ・ローチ",
-    "ruby": "インヴェルズ・ローチ",
-    "attribute": "闇属性",
-    "level": "ランク 4",
-    "race": "悪魔族",
-    "cardTypes": [
-      "エクシーズ",
-      "効果"
-    ],
-    "atk": "1900",
-    "def": "0",
-    "effectIcons": [],
-    "text": "レベル４モンスター×２\nこのカードのエクシーズ素材を１つ取り除く事で、レベル５以上のモンスターの特殊召喚を無効にし破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9612&iid=1"
+    "text": "「HERO」と名のついたモンスター＋水属性モンスター\nこのカードは融合召喚でしか特殊召喚できない。このカードの攻撃力は、フィールド上に表側表示で存在する「E・HERO アブソルートZero」以外の水属性モンスターの数×５００ポイントアップする。このカードがフィールド上から離れた時、相手フィールド上に存在するモンスターを全て破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8129&iid=1"
   },
   "Kachi Kochi Dragon": {
     "jpName": "カチコチドラゴン",
@@ -450,6 +418,38 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル４モンスター×２\nこのカードが戦闘によって相手モンスターを破壊し墓地へ送った時、このカードのエクシーズ素材を１つ取り除く事で、もう１度だけ続けて攻撃する事ができる。この効果は１ターンに１度しか使用できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9839&iid=1"
   },
+  "Steelswarm Roach": {
+    "jpName": "インヴェルズ・ローチ",
+    "ruby": "インヴェルズ・ローチ",
+    "attribute": "闇属性",
+    "level": "ランク 4",
+    "race": "悪魔族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "1900",
+    "def": "0",
+    "effectIcons": [],
+    "text": "レベル４モンスター×２\nこのカードのエクシーズ素材を１つ取り除く事で、レベル５以上のモンスターの特殊召喚を無効にし破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9612&iid=1"
+  },
+  "Evigishki Merrowgeist": {
+    "jpName": "イビリチュア・メロウガイスト",
+    "ruby": "イビリチュア・メロウガイスト",
+    "attribute": "水属性",
+    "level": "ランク 4",
+    "race": "水族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "2100",
+    "def": "1600",
+    "effectIcons": [],
+    "text": "レベル４モンスター×２\nこのカードが戦闘によって相手モンスターを破壊した場合、そのダメージ計算後にこのカードのエクシーズ素材を１つ取り除いて発動できる。破壊したそのモンスターを墓地へ送らず持ち主のデッキに戻す。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9604&iid=1"
+  },
   "Wind-Up Zenmaister": {
     "jpName": "発条機甲ゼンマイスター",
     "ruby": "ぜんまいきこうゼンマイスター",
@@ -465,38 +465,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "レベル４モンスター×２\nこのカードの攻撃力は、このカードのエクシーズ素材の数×３００ポイントアップする。１ターンに１度、このカードのエクシーズ素材を１つ取り除き、自分フィールド上に表側表示で存在するモンスター１体を選択して発動する事ができる。選択したモンスターを裏側守備表示にする。このターンのエンドフェイズ時、選択したモンスターは表側攻撃表示になる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9659&iid=1"
-  },
-  "Number 39: Utopia": {
-    "jpName": "No.39 希望皇ホープ",
-    "ruby": "ナンバーズ３９　きぼうおうホープ",
-    "attribute": "光属性",
-    "level": "ランク 4",
-    "race": "戦士族",
-    "cardTypes": [
-      "エクシーズ",
-      "効果"
-    ],
-    "atk": "2500",
-    "def": "2000",
-    "effectIcons": [],
-    "text": "レベル４モンスター×２\n①：自分か相手のモンスターの攻撃宣言時、このカードのX素材を１つ取り除いて発動できる。その攻撃を無効にする。\n②：このカードがX素材の無い状態で攻撃対象に選択された場合に発動する。このカードを破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9575&iid=1"
-  },
-  "Vylon Disigma": {
-    "jpName": "ヴァイロン・ディシグマ",
-    "ruby": "ヴァイロン・ディシグマ",
-    "attribute": "光属性",
-    "level": "ランク 4",
-    "race": "天使族",
-    "cardTypes": [
-      "エクシーズ",
-      "効果"
-    ],
-    "atk": "2500",
-    "def": "2100",
-    "effectIcons": [],
-    "text": "レベル４モンスター×３\n１ターンに１度、このカードのエクシーズ素材を１つ取り除いて発動できる。相手フィールド上に表側攻撃表示で存在する効果モンスター１体を選択し、装備カード扱いとしてこのカードに装備する。このカードが、この効果で装備したモンスターカードと同じ属性のモンスターと戦闘を行う場合、ダメージ計算を行わずそのモンスターを破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9603&iid=1"
   },
   "Gem-Knight Pearl": {
     "jpName": "ジェムナイト・パール",
@@ -529,20 +497,48 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル４モンスター×３\n①：１ターンに１度、このカードのX素材を１つ取り除き、カードの種類（モンスター・魔法・罠）を宣言して発動できる。相手ターン終了時まで、宣言した種類のカードをお互いに発動できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9860&iid=1"
   },
-  "Fossil Dyna Pachycephalo": {
-    "jpName": "フォッシル・ダイナ パキケファロ",
-    "ruby": "フォッシル・ダイナ　パキケファロ",
-    "attribute": "地属性",
-    "level": "レベル 4",
-    "race": "岩石族",
+  "Vylon Disigma": {
+    "jpName": "ヴァイロン・ディシグマ",
+    "ruby": "ヴァイロン・ディシグマ",
+    "attribute": "光属性",
+    "level": "ランク 4",
+    "race": "天使族",
     "cardTypes": [
+      "エクシーズ",
       "効果"
     ],
-    "atk": "1200",
-    "def": "1300",
+    "atk": "2500",
+    "def": "2100",
     "effectIcons": [],
-    "text": "①：このカードがリバースした場合に発動する。フィールドの特殊召喚されたモンスターを全て破壊する。②：このカードがモンスターゾーンに存在する限り、お互いにモンスターを特殊召喚できない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7405&iid=1"
+    "text": "レベル４モンスター×３\n１ターンに１度、このカードのエクシーズ素材を１つ取り除いて発動できる。相手フィールド上に表側攻撃表示で存在する効果モンスター１体を選択し、装備カード扱いとしてこのカードに装備する。このカードが、この効果で装備したモンスターカードと同じ属性のモンスターと戦闘を行う場合、ダメージ計算を行わずそのモンスターを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9603&iid=1"
+  },
+  "Number 39: Utopia": {
+    "jpName": "No.39 希望皇ホープ",
+    "ruby": "ナンバーズ３９　きぼうおうホープ",
+    "attribute": "光属性",
+    "level": "ランク 4",
+    "race": "戦士族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "2500",
+    "def": "2000",
+    "effectIcons": [],
+    "text": "レベル４モンスター×２\n①：自分か相手のモンスターの攻撃宣言時、このカードのX素材を１つ取り除いて発動できる。その攻撃を無効にする。\n②：このカードがX素材の無い状態で攻撃対象に選択された場合に発動する。このカードを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9575&iid=1"
+  },
+  "Royal Tribute": {
+    "jpName": "王家の生け贄",
+    "ruby": "おうけのいけにえ",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "「王家の眠る谷－ネクロバレー」が自分フィールド上に存在している時に発動する事ができる。お互いの手札にあるモンスターカードを全て墓地に捨てる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5540&iid=1"
   },
   "Puppet Plant": {
     "jpName": "パペット・プラント",
@@ -559,6 +555,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカードを手札から墓地へ捨てて発動できる。相手フィールド上の戦士族・魔法使い族モンスター１体を選択し、エンドフェイズ時までコントロールを得る。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6978&iid=1"
   },
+  "Fossil Dyna Pachycephalo": {
+    "jpName": "フォッシル・ダイナ パキケファロ",
+    "ruby": "フォッシル・ダイナ　パキケファロ",
+    "attribute": "地属性",
+    "level": "レベル 4",
+    "race": "岩石族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1200",
+    "def": "1300",
+    "effectIcons": [],
+    "text": "①：このカードがリバースした場合に発動する。フィールドの特殊召喚されたモンスターを全て破壊する。②：このカードがモンスターゾーンに存在する限り、お互いにモンスターを特殊召喚できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7405&iid=1"
+  },
   "Forbidden Lance": {
     "jpName": "禁じられた聖槍",
     "ruby": "きんじられたせいそう",
@@ -572,16 +583,38 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターはターン終了時まで、攻撃力が８００ダウンし、他の魔法・罠カードの効果を受けない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9352&iid=1"
   },
-  "Royal Tribute": {
-    "jpName": "王家の生け贄",
-    "ruby": "おうけのいけにえ",
-    "attribute": "魔法",
+  "Trap Dustshoot": {
+    "jpName": "ダスト・シュート",
+    "ruby": "ダスト・シュート",
+    "attribute": "罠",
     "cardTypes": [
-      "魔法"
+      "罠"
     ],
     "effectIcons": [],
-    "text": "「王家の眠る谷－ネクロバレー」が自分フィールド上に存在している時に発動する事ができる。お互いの手札にあるモンスターカードを全て墓地に捨てる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5540&iid=1"
+    "text": "相手の手札が４枚以上の場合に発動する事ができる。相手の手札を確認してモンスターカード１枚を選択し、そのカードを持ち主のデッキに戻す。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5446&iid=1"
+  },
+  "Scrap-Iron Scarecrow": {
+    "jpName": "くず鉄のかかし",
+    "ruby": "くずてつのかかし",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "①：相手モンスターの攻撃宣言時に、その攻撃モンスター１体を対象として発動できる。その攻撃を無効にする。発動後このカードは墓地へ送らず、そのままセットする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7694&iid=1"
+  },
+  "Compulsory Evacuation Device": {
+    "jpName": "強制脱出装置",
+    "ruby": "きょうせいだっしゅつそうち",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "①：フィールドのモンスター１体を対象として発動できる。そのモンスターを手札に戻す。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5914&iid=1"
   },
   "Super Polymerization": {
     "jpName": "超融合",
@@ -595,39 +628,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "このカードの発動に対して魔法・罠・モンスターの効果は発動できない。\n①：手札を１枚捨てて発動できる。自分・相手フィールドのモンスターを融合素材とし、融合モンスター１体を融合召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7445&iid=1"
-  },
-  "Trap Dustshoot": {
-    "jpName": "ダスト・シュート",
-    "ruby": "ダスト・シュート",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "相手の手札が４枚以上の場合に発動する事ができる。相手の手札を確認してモンスターカード１枚を選択し、そのカードを持ち主のデッキに戻す。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5446&iid=1"
-  },
-  "Compulsory Evacuation Device": {
-    "jpName": "強制脱出装置",
-    "ruby": "きょうせいだっしゅつそうち",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "①：フィールドのモンスター１体を対象として発動できる。そのモンスターを手札に戻す。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5914&iid=1"
-  },
-  "Scrap-Iron Scarecrow": {
-    "jpName": "くず鉄のかかし",
-    "ruby": "くずてつのかかし",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "①：相手モンスターの攻撃宣言時に、その攻撃モンスター１体を対象として発動できる。その攻撃を無効にする。発動後このカードは墓地へ送らず、そのままセットする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7694&iid=1"
   },
   "Ryko, Lightsworn Hunter": {
     "jpName": "ライトロード・ハンター ライコウ",
@@ -644,22 +644,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：このカードがリバースした場合に発動する。フィールドのカード１枚を選んで破壊できる。自分のデッキの上からカードを３枚墓地へ送る。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7595&iid=1"
-  },
-  "Quickdraw Synchron": {
-    "jpName": "クイック・シンクロン",
-    "ruby": "クイック・シンクロン",
-    "attribute": "風属性",
-    "level": "レベル 5",
-    "race": "機械族",
-    "cardTypes": [
-      "チューナー",
-      "効果"
-    ],
-    "atk": "700",
-    "def": "1400",
-    "effectIcons": [],
-    "text": "このカードは「シンクロン」チューナーの代わりとしてS素材にできる。このカードをS素材とする場合、「シンクロン」チューナーを素材とするSモンスターのS召喚にしか使用できない。①：このカードは手札のモンスター１体を墓地へ送り、手札から特殊召喚できる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8439&iid=1"
   },
   "Junk Synchron": {
     "jpName": "ジャンク・シンクロン",
@@ -692,6 +676,22 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：自分の墓地からモンスターが特殊召喚された時に発動できる。このカードを手札から特殊召喚する。\n②：このカードがS素材として墓地へ送られた場合に発動できる。自分フィールドに「ドッペル・トークン」（戦士族・闇・星１・攻／守４００）２体を攻撃表示で特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9293&iid=1"
   },
+  "Quickdraw Synchron": {
+    "jpName": "クイック・シンクロン",
+    "ruby": "クイック・シンクロン",
+    "attribute": "風属性",
+    "level": "レベル 5",
+    "race": "機械族",
+    "cardTypes": [
+      "チューナー",
+      "効果"
+    ],
+    "atk": "700",
+    "def": "1400",
+    "effectIcons": [],
+    "text": "このカードは「シンクロン」チューナーの代わりとしてS素材にできる。このカードをS素材とする場合、「シンクロン」チューナーを素材とするSモンスターのS召喚にしか使用できない。①：このカードは手札のモンスター１体を墓地へ送り、手札から特殊召喚できる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8439&iid=1"
+  },
   "Level Eater": {
     "jpName": "レベル・スティーラー",
     "ruby": "レベル・スティーラー",
@@ -706,22 +706,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：このカードはモンスターゾーンに存在する限り、アドバンス召喚以外のためにはリリースできない。②：このカードが墓地に存在する場合、自分フィールドのレベル５以上のモンスター１体を対象として発動できる。そのモンスターのレベルを１つ下げ、このカードを墓地から特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8440&iid=1"
-  },
-  "Dark Armed Dragon": {
-    "jpName": "ダーク・アームド・ドラゴン",
-    "ruby": "ダーク・アームド・ドラゴン",
-    "attribute": "闇属性",
-    "level": "レベル 7",
-    "race": "ドラゴン族",
-    "cardTypes": [
-      "特殊召喚",
-      "効果"
-    ],
-    "atk": "2800",
-    "def": "1000",
-    "effectIcons": [],
-    "text": "このカードは通常召喚できない。\n自分の墓地の闇属性モンスターが３体の場合のみ特殊召喚できる。\n①：自分の墓地から闇属性モンスター１体を除外し、フィールドのカード１枚を対象として発動できる。そのカードを破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7421&iid=1"
   },
   "Glow-Up Bulb": {
     "jpName": "グローアップ・バルブ",
@@ -754,6 +738,37 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：相手メインフェイズに、このカードを手札から墓地へ送り、相手フィールドの効果モンスター１体を対象として発動できる。その相手モンスターの効果をターン終了時まで無効にする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8933&iid=1"
+  },
+  "Dark Armed Dragon": {
+    "jpName": "ダーク・アームド・ドラゴン",
+    "ruby": "ダーク・アームド・ドラゴン",
+    "attribute": "闇属性",
+    "level": "レベル 7",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "特殊召喚",
+      "効果"
+    ],
+    "atk": "2800",
+    "def": "1000",
+    "effectIcons": [],
+    "text": "このカードは通常召喚できない。\n自分の墓地の闇属性モンスターが３体の場合のみ特殊召喚できる。\n①：自分の墓地から闇属性モンスター１体を除外し、フィールドのカード１枚を対象として発動できる。そのカードを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7421&iid=1"
+  },
+  "Gorz the Emissary of Darkness": {
+    "jpName": "冥府の使者ゴーズ",
+    "ruby": "めいふのししゃゴーズ",
+    "attribute": "闇属性",
+    "level": "レベル 7",
+    "race": "悪魔族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "2700",
+    "def": "2500",
+    "effectIcons": [],
+    "text": "自分フィールド上にカードが存在しない場合、相手がコントロールするカードによってダメージを受けた時、このカードを手札から特殊召喚する事ができる。この方法で特殊召喚に成功した時、受けたダメージの種類により以下の効果を発動する。●戦闘ダメージの場合、自分フィールド上に「冥府の使者カイエントークン」（天使族・光・星７・攻／守？）を１体特殊召喚する。このトークンの攻撃力・守備力は、この時受けた戦闘ダメージと同じ数値になる。●カードの効果によるダメージの場合、受けたダメージと同じダメージを相手ライフに与える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6558&iid=1"
   },
   "Sangan": {
     "jpName": "クリッター",
@@ -801,20 +816,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "「アンノウン・シンクロン」の①の方法による特殊召喚はデュエル中に１度しかできない。①：相手フィールドにモンスターが存在し、自分フィールドにモンスターが存在しない場合、このカードは手札から特殊召喚できる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9473&iid=1"
   },
-  "Gorz the Emissary of Darkness": {
-    "jpName": "冥府の使者ゴーズ",
-    "ruby": "めいふのししゃゴーズ",
-    "attribute": "闇属性",
-    "level": "レベル 7",
-    "race": "悪魔族",
+  "Reinforcement of the Army": {
+    "jpName": "増援",
+    "ruby": "ぞうえん",
+    "attribute": "魔法",
     "cardTypes": [
-      "効果"
+      "魔法"
     ],
-    "atk": "2700",
-    "def": "2500",
     "effectIcons": [],
-    "text": "自分フィールド上にカードが存在しない場合、相手がコントロールするカードによってダメージを受けた時、このカードを手札から特殊召喚する事ができる。この方法で特殊召喚に成功した時、受けたダメージの種類により以下の効果を発動する。●戦闘ダメージの場合、自分フィールド上に「冥府の使者カイエントークン」（天使族・光・星７・攻／守？）を１体特殊召喚する。このトークンの攻撃力・守備力は、この時受けた戦闘ダメージと同じ数値になる。●カードの効果によるダメージの場合、受けたダメージと同じダメージを相手ライフに与える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6558&iid=1"
+    "text": "①：デッキからレベル４以下の戦士族モンスター１体を手札に加える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5328&iid=1"
   },
   "Tuning": {
     "jpName": "調律",
@@ -838,17 +849,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：自分の墓地のモンスター５体を対象として発動できる。そのモンスター５体をデッキに戻す。その後、自分は２枚ドローする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6511&iid=1"
   },
-  "Reinforcement of the Army": {
-    "jpName": "増援",
-    "ruby": "ぞうえん",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "①：デッキからレベル４以下の戦士族モンスター１体を手札に加える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5328&iid=1"
-  },
   "Giant Trunade": {
     "jpName": "ハリケーン",
     "ruby": "ハリケーン",
@@ -859,28 +859,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "フィールド上の魔法・罠カードを全て持ち主の手札に戻す。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4910&iid=1"
-  },
-  "One for One": {
-    "jpName": "ワン・フォー・ワン",
-    "ruby": "ワン・フォー・ワン",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "①：手札からモンスター１体を墓地へ送って発動できる。手札・デッキからレベル１モンスター１体を特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8197&iid=1"
-  },
-  "Foolish Burial": {
-    "jpName": "おろかな埋葬",
-    "ruby": "おろかなまいそう",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "①：デッキからモンスター１体を墓地へ送る。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5236&iid=1"
   },
   "Charge of the Light Brigade": {
     "jpName": "光の援軍",
@@ -904,16 +882,27 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：自分か相手の墓地のモンスター１体を対象として発動できる。そのモンスターを自分フィールドに特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4842&iid=1"
   },
-  "Allure of Darkness": {
-    "jpName": "闇の誘惑",
-    "ruby": "やみのゆうわく",
+  "One for One": {
+    "jpName": "ワン・フォー・ワン",
+    "ruby": "ワン・フォー・ワン",
     "attribute": "魔法",
     "cardTypes": [
       "魔法"
     ],
     "effectIcons": [],
-    "text": "①：自分は２枚ドローする。その後、手札に闇属性モンスターが存在する場合、その内の１体を選んで除外する。存在しない場合、自分の手札を全て墓地へ送る。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7570&iid=1"
+    "text": "①：手札からモンスター１体を墓地へ送って発動できる。手札・デッキからレベル１モンスター１体を特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8197&iid=1"
+  },
+  "Foolish Burial": {
+    "jpName": "おろかな埋葬",
+    "ruby": "おろかなまいそう",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：デッキからモンスター１体を墓地へ送る。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5236&iid=1"
   },
   "Armory Arm": {
     "jpName": "アームズ・エイド",
@@ -963,6 +952,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "チューナー＋チューナー以外のモンスター１体以上\n①：このカードがモンスターゾーンに存在する状態で、自分か相手がSモンスターをS召喚した場合に発動する。このカードがフィールドに表側表示で存在する場合、自分は１枚ドローする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9554&iid=1"
+  },
+  "Allure of Darkness": {
+    "jpName": "闇の誘惑",
+    "ruby": "やみのゆうわく",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：自分は２枚ドローする。その後、手札に闇属性モンスターが存在する場合、その内の１体を選んで除外する。存在しない場合、自分の手札を全て墓地へ送る。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7570&iid=1"
   },
   "Brionac, Dragon of the Ice Barrier": {
     "jpName": "氷結界の龍 ブリューナク",
@@ -1044,21 +1044,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "「ジャンク・シンクロン」＋チューナー以外のモンスター１体以上\n①：このカードがS召喚に成功した時、そのS素材としたモンスターの内、チューナー以外のモンスターの数までフィールドのカードを対象として発動できる。そのカードを破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8860&iid=1"
   },
-  "Black Rose Dragon": {
-    "jpName": "ブラック・ローズ・ドラゴン",
-    "ruby": "ブラック・ローズ・ドラゴン",
-    "attribute": "炎属性",
-    "level": "レベル 7",
-    "race": "ドラゴン族",
+  "Road Warrior": {
+    "jpName": "ロード・ウォリアー",
+    "ruby": "ロード・ウォリアー",
+    "attribute": "光属性",
+    "level": "レベル 8",
+    "race": "戦士族",
     "cardTypes": [
       "シンクロ",
       "効果"
     ],
-    "atk": "2400",
-    "def": "1800",
+    "atk": "3000",
+    "def": "1500",
     "effectIcons": [],
-    "text": "チューナー＋チューナー以外のモンスター１体以上\n①：このカードがS召喚した時に発動できる。フィールドのカードを全て破壊する。\n②：１ターンに１度、自分の墓地から植物族モンスター１体を除外し、相手フィールドの守備表示モンスター１体を対象として発動できる。その相手の守備表示モンスターを表側攻撃表示にし、その攻撃力はターン終了時まで０になる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7898&iid=1"
+    "text": "「ロード・シンクロン」＋チューナー以外のモンスター２体以上\n①：１ターンに１度、自分メインフェイズに発動できる。デッキからレベル２以下の戦士族・機械族モンスター１体を特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7679&iid=1"
   },
   "Junk Berserker": {
     "jpName": "ジャンク・バーサーカー",
@@ -1076,21 +1076,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "「ジャンク・シンクロン」＋チューナー以外のモンスター１体以上\n自分の墓地に存在する「ジャンク」と名のついたモンスター１体をゲームから除外し、相手フィールド上に表側表示で存在するモンスター１体を選択して発動する。選択した相手モンスターの攻撃力は、除外したモンスターの攻撃力分ダウンする。また、このカードが守備表示のモンスターを攻撃した場合、ダメージ計算を行わずそのモンスターを破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9508&iid=1"
   },
-  "Road Warrior": {
-    "jpName": "ロード・ウォリアー",
-    "ruby": "ロード・ウォリアー",
-    "attribute": "光属性",
-    "level": "レベル 8",
-    "race": "戦士族",
+  "Black Rose Dragon": {
+    "jpName": "ブラック・ローズ・ドラゴン",
+    "ruby": "ブラック・ローズ・ドラゴン",
+    "attribute": "炎属性",
+    "level": "レベル 7",
+    "race": "ドラゴン族",
     "cardTypes": [
       "シンクロ",
       "効果"
     ],
-    "atk": "3000",
-    "def": "1500",
+    "atk": "2400",
+    "def": "1800",
     "effectIcons": [],
-    "text": "「ロード・シンクロン」＋チューナー以外のモンスター２体以上\n①：１ターンに１度、自分メインフェイズに発動できる。デッキからレベル２以下の戦士族・機械族モンスター１体を特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7679&iid=1"
+    "text": "チューナー＋チューナー以外のモンスター１体以上\n①：このカードがS召喚した時に発動できる。フィールドのカードを全て破壊する。\n②：１ターンに１度、自分の墓地から植物族モンスター１体を除外し、相手フィールドの守備表示モンスター１体を対象として発動できる。その相手の守備表示モンスターを表側攻撃表示にし、その攻撃力はターン終了時まで０になる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7898&iid=1"
   },
   "Morphing Jar #2": {
     "jpName": "カオスポッド",
@@ -1107,6 +1107,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "リバース：フィールド上のモンスターを全て持ち主のデッキに加えてシャッフルする。その後、お互いのプレイヤーはそれぞれのデッキに加えた数と同じ数のモンスターが出るまでデッキをめくり、その中からレベル４以下のモンスターを全て裏側守備表示で特殊召喚する。それ以外のめくったカードは全て墓地へ捨てる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4969&iid=1"
+  },
+  "D.D. Crow": {
+    "jpName": "D.D.クロウ",
+    "ruby": "ディー．ディー．クロウ",
+    "attribute": "闇属性",
+    "level": "レベル 1",
+    "race": "鳥獣族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "100",
+    "def": "100",
+    "effectIcons": [],
+    "text": "①：自分・相手ターンに、このカードを手札から墓地へ捨て、相手の墓地のカード１枚を対象として発動できる。そのカードを除外する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6980&iid=1"
   },
   "Trishula, Dragon of the Ice Barrier": {
     "jpName": "氷結界の龍 トリシューラ",
@@ -1140,36 +1155,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "Sモンスターのチューナー＋チューナー以外のSモンスター２体以上\nこのカードはS召喚でしか特殊召喚できない。\n①：このカードは、そのS素材としたモンスターの内、チューナー以外のモンスターの数まで１度のバトルフェイズ中に攻撃できる。\n②：１ターンに１度、魔法・罠・モンスターの効果が発動した時に発動できる。その発動を無効にし破壊する。\n③：表側表示のこのカードがフィールドから離れた時に発動できる。EXデッキから「シューティング・スター・ドラゴン」１体を特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9709&iid=1"
   },
-  "D.D. Crow": {
-    "jpName": "D.D.クロウ",
-    "ruby": "ディー．ディー．クロウ",
-    "attribute": "闇属性",
-    "level": "レベル 1",
-    "race": "鳥獣族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "100",
-    "def": "100",
-    "effectIcons": [],
-    "text": "①：自分・相手ターンに、このカードを手札から墓地へ捨て、相手の墓地のカード１枚を対象として発動できる。そのカードを除外する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6980&iid=1"
-  },
-  "Electric Virus": {
-    "jpName": "エレクトリック・ワーム",
-    "ruby": "エレクトリック・ワーム",
-    "attribute": "光属性",
-    "level": "レベル 3",
-    "race": "雷族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1000",
-    "def": "1000",
-    "effectIcons": [],
-    "text": "①：このカードを手札から墓地へ捨て、相手フィールドのドラゴン族・機械族モンスター１体を対象として発動できる。そのドラゴン族・機械族モンスターのコントロールをエンドフェイズまで得る。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6977&iid=1"
-  },
   "My Body as a Shield": {
     "jpName": "我が身を盾に",
     "ruby": "わがみをたてに",
@@ -1198,6 +1183,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードが戦闘で破壊され墓地へ送られた場合、フィールドのカード１枚を対象として発動する。そのカードを破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7385&iid=1"
   },
+  "Electric Virus": {
+    "jpName": "エレクトリック・ワーム",
+    "ruby": "エレクトリック・ワーム",
+    "attribute": "光属性",
+    "level": "レベル 3",
+    "race": "雷族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1000",
+    "def": "1000",
+    "effectIcons": [],
+    "text": "①：このカードを手札から墓地へ捨て、相手フィールドのドラゴン族・機械族モンスター１体を対象として発動できる。そのドラゴン族・機械族モンスターのコントロールをエンドフェイズまで得る。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6977&iid=1"
+  },
   "Tragoedia": {
     "jpName": "トラゴエディア",
     "ruby": "トラゴエディア",
@@ -1212,6 +1212,19 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：自分が戦闘ダメージを受けた時に発動できる。このカードを手札から特殊召喚する。\n②：このカードの攻撃力・守備力は、自分の手札の数×６００アップする。\n③：１ターンに１度、手札からモンスター１体を墓地へ送り、そのレベルと同じレベルを持つ相手フィールドの表側表示モンスター１体を対象として発動できる。その表側表示モンスターのコントロールを得る。\n④：１ターンに１度、自分の墓地のモンスター１体を対象として発動できる。このカードのレベルはターン終了時までそのモンスターと同じになる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8089&iid=1"
+  },
+  "Royal Decree": {
+    "jpName": "王宮のお触れ",
+    "ruby": "おうきゅうのおふれ",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "①：このカードが魔法＆罠ゾーンに存在する限り、フィールドの他の罠カードの効果は無効化される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4866&iid=1"
   },
   "Elemental HERO Neos Alius": {
     "jpName": "E・HERO アナザー・ネオス",
@@ -1229,30 +1242,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードはフィールド・墓地に存在する限り、通常モンスターとして扱う。②：フィールドの通常モンスター扱いのこのカードを通常召喚としてもう１度召喚できる。その場合このカードは効果モンスター扱いとなり以下の効果を得る。\n●このカードはモンスターゾーンに存在する限り、カード名を「E・HERO ネオス」として扱う。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7195&iid=1"
   },
-  "Royal Decree": {
-    "jpName": "王宮のお触れ",
-    "ruby": "おうきゅうのおふれ",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [
-      "永続"
-    ],
-    "text": "①：このカードが魔法＆罠ゾーンに存在する限り、フィールドの他の罠カードの効果は無効化される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4866&iid=1"
-  },
-  "Malevolent Catastrophe": {
-    "jpName": "邪神の大災害",
-    "ruby": "じゃしんのだいさいがい",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "①：相手モンスターの攻撃宣言時に発動できる。フィールドの魔法・罠カードを全て破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5493&iid=1"
-  },
   "D.D. Warrior Lady": {
     "jpName": "異次元の女戦士",
     "ruby": "いじげんのおんなせんし",
@@ -1268,46 +1257,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードが相手モンスターと戦闘を行ったダメージ計算後に発動できる。その戦闘を行ったそれぞれのモンスターを除外する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5719&iid=1"
   },
-  "Elemental HERO Stratos": {
-    "jpName": "E・HERO エアーマン",
-    "ruby": "エレメンタルヒーロー　エアーマン",
-    "attribute": "風属性",
-    "level": "レベル 4",
-    "race": "戦士族",
+  "Malevolent Catastrophe": {
+    "jpName": "邪神の大災害",
+    "ruby": "じゃしんのだいさいがい",
+    "attribute": "罠",
     "cardTypes": [
-      "効果"
-    ],
-    "atk": "1800",
-    "def": "300",
-    "effectIcons": [],
-    "text": "①：このカードが召喚・特殊召喚した時、以下の効果から１つを選択して発動できる。\n●自分フィールドの他の「HERO」モンスターの数まで、フィールドの魔法・罠カードを破壊する。\n●デッキから「HERO」モンスター１体を手札に加える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6784&iid=1"
-  },
-  "Elemental HERO Bubbleman": {
-    "jpName": "E・HERO バブルマン",
-    "ruby": "エレメンタルヒーロー　バブルマン",
-    "attribute": "水属性",
-    "level": "レベル 4",
-    "race": "戦士族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "800",
-    "def": "1200",
-    "effectIcons": [],
-    "text": "①：手札がこのカード１枚のみの場合、このカードは手札から特殊召喚できる。\n②：このカードが召喚・反転召喚・特殊召喚した時に発動できる（この効果は自分の手札・フィールドに他のカードが存在しない場合に発動と処理ができる）。自分は２枚ドローする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6393&iid=1"
-  },
-  "E - Emergency Call": {
-    "jpName": "E－エマージェンシーコール",
-    "ruby": "イー－エマージェンシーコール",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
+      "罠"
     ],
     "effectIcons": [],
-    "text": "①：デッキから「E・HERO」モンスター１体を手札に加える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6672&iid=1"
+    "text": "①：相手モンスターの攻撃宣言時に発動できる。フィールドの魔法・罠カードを全て破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5493&iid=1"
   },
   "Honest": {
     "jpName": "オネスト",
@@ -1324,6 +1283,47 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：自分メインフェイズに発動できる。フィールドの表側表示のこのカードを手札に戻す。\n②：自分の光属性モンスターが戦闘を行うダメージステップ開始時からダメージ計算前までに、このカードを手札から墓地へ送って発動できる。そのモンスターの攻撃力はターン終了時まで、戦闘を行う相手モンスターの攻撃力分アップする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7574&iid=1"
   },
+  "Elemental HERO Stratos": {
+    "jpName": "E・HERO エアーマン",
+    "ruby": "エレメンタルヒーロー　エアーマン",
+    "attribute": "風属性",
+    "level": "レベル 4",
+    "race": "戦士族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1800",
+    "def": "300",
+    "effectIcons": [],
+    "text": "①：このカードが召喚・特殊召喚した時、以下の効果から１つを選択して発動できる。\n●自分フィールドの他の「HERO」モンスターの数まで、フィールドの魔法・罠カードを破壊する。\n●デッキから「HERO」モンスター１体を手札に加える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6784&iid=1"
+  },
+  "E - Emergency Call": {
+    "jpName": "E－エマージェンシーコール",
+    "ruby": "イー－エマージェンシーコール",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：デッキから「E・HERO」モンスター１体を手札に加える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6672&iid=1"
+  },
+  "Elemental HERO Bubbleman": {
+    "jpName": "E・HERO バブルマン",
+    "ruby": "エレメンタルヒーロー　バブルマン",
+    "attribute": "水属性",
+    "level": "レベル 4",
+    "race": "戦士族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "800",
+    "def": "1200",
+    "effectIcons": [],
+    "text": "①：手札がこのカード１枚のみの場合、このカードは手札から特殊召喚できる。\n②：このカードが召喚・反転召喚・特殊召喚した時に発動できる（この効果は自分の手札・フィールドに他のカードが存在しない場合に発動と処理ができる）。自分は２枚ドローする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6393&iid=1"
+  },
   "Dust Tornado": {
     "jpName": "砂塵の大竜巻",
     "ruby": "さじんのおおたつまき",
@@ -1334,6 +1334,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：相手フィールドの魔法・罠カード１枚を対象として発動できる。その相手のカードを破壊する。その後、手札から魔法・罠カード１枚をセットできる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4988&iid=1"
+  },
+  "Hero Blast": {
+    "jpName": "ヒーロー・ブラスト",
+    "ruby": "ヒーロー・ブラスト",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "①：自分の墓地の「E・HERO」通常モンスター１体を対象として発動できる。そのモンスターを手札に加える。その後、手札に加えたモンスターの攻撃力以下の攻撃力を持つ相手フィールドのモンスター１体を選んで破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7637&iid=1"
   },
   "Miracle Fusion": {
     "jpName": "ミラクル・フュージョン",
@@ -1359,17 +1370,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：自分フィールドの表側表示のレベル４のデュアルモンスター１体をリリースし、フィールドのカード１枚を対象として発動できる。そのカードを破壊し、自分はデッキから１枚ドローする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8490&iid=1"
   },
-  "Hero Blast": {
-    "jpName": "ヒーロー・ブラスト",
-    "ruby": "ヒーロー・ブラスト",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "①：自分の墓地の「E・HERO」通常モンスター１体を対象として発動できる。そのモンスターを手札に加える。その後、手札に加えたモンスターの攻撃力以下の攻撃力を持つ相手フィールドのモンスター１体を選んで破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7637&iid=1"
-  },
   "Elemental HERO Ocean": {
     "jpName": "E・HERO オーシャン",
     "ruby": "エレメンタルヒーロー　オーシャン",
@@ -1384,22 +1384,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：１ターンに１度、自分スタンバイフェイズに自分のフィールド・墓地の「HERO」モンスター１体を対象として発動できる。その自分の「HERO」モンスターを持ち主の手札に戻す。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6733&iid=1"
-  },
-  "Elemental HERO Great Tornado": {
-    "jpName": "E・HERO Great TORNADO",
-    "ruby": "エレメンタルヒーロー　グレイト　トルネード",
-    "attribute": "風属性",
-    "level": "レベル 8",
-    "race": "戦士族",
-    "cardTypes": [
-      "融合",
-      "効果"
-    ],
-    "atk": "2800",
-    "def": "2200",
-    "effectIcons": [],
-    "text": "「E・HERO」モンスター＋風属性モンスター\nこのカードは融合召喚でしか特殊召喚できない。①：このカードが融合召喚に成功した場合に発動する。相手フィールドの全てのモンスターの攻撃力・守備力は半分になる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8592&iid=1"
   },
   "Elemental HERO Nova Master": {
     "jpName": "E・HERO ノヴァマスター",
@@ -1432,18 +1416,32 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカードは攻撃可能な場合には攻撃しなければならない。フィールド上に表側攻撃表示で存在するこのカードが攻撃対象に選択された時、このカードの表示形式を守備表示にする。このカードがリバースした時、フィールド上に表側表示で存在するモンスター１体を選択して墓地へ送る。また、このカードがリバースしたターン、このカードは相手プレイヤーに直接攻撃する事ができる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9099&iid=1"
   },
-  "Skill Drain": {
-    "jpName": "スキルドレイン",
-    "ruby": "スキルドレイン",
+  "Elemental HERO Great Tornado": {
+    "jpName": "E・HERO Great TORNADO",
+    "ruby": "エレメンタルヒーロー　グレイト　トルネード",
+    "attribute": "風属性",
+    "level": "レベル 8",
+    "race": "戦士族",
+    "cardTypes": [
+      "融合",
+      "効果"
+    ],
+    "atk": "2800",
+    "def": "2200",
+    "effectIcons": [],
+    "text": "「E・HERO」モンスター＋風属性モンスター\nこのカードは融合召喚でしか特殊召喚できない。①：このカードが融合召喚に成功した場合に発動する。相手フィールドの全てのモンスターの攻撃力・守備力は半分になる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8592&iid=1"
+  },
+  "Chain Disappearance": {
+    "jpName": "連鎖除外",
+    "ruby": "チェーン・ロスト",
     "attribute": "罠",
     "cardTypes": [
       "罠"
     ],
-    "effectIcons": [
-      "永続"
-    ],
-    "text": "１０００LPを払ってこのカードを発動できる。\n①：このカードが魔法＆罠ゾーンに存在する限り、フィールドの表側表示モンスターの効果は無効化される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5740&iid=1"
+    "effectIcons": [],
+    "text": "攻撃力１０００以下のモンスターが召喚・反転召喚・特殊召喚に成功した時に発動できる。その攻撃力１０００以下のモンスターをゲームから除外し、さらに除外したカードと同名カードを相手の手札・デッキから全て除外する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5856&iid=1"
   },
   "Rescue Rabbit": {
     "jpName": "レスキューラビット",
@@ -1460,17 +1458,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカードはデッキから特殊召喚できない。このカード名の効果は１ターンに１度しか使用できない。①：フィールドのこのカードを除外して発動できる。デッキからレベル４以下の同名の通常モンスター２体を特殊召喚する。この効果で特殊召喚したモンスターはエンドフェイズに破壊される。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9755&iid=1"
   },
-  "Chain Disappearance": {
-    "jpName": "連鎖除外",
-    "ruby": "チェーン・ロスト",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "攻撃力１０００以下のモンスターが召喚・反転召喚・特殊召喚に成功した時に発動できる。その攻撃力１０００以下のモンスターをゲームから除外し、さらに除外したカードと同名カードを相手の手札・デッキから全て除外する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5856&iid=1"
-  },
   "Cyber Dragon": {
     "jpName": "サイバー・ドラゴン",
     "ruby": "サイバー・ドラゴン",
@@ -1486,21 +1473,18 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：相手フィールドにのみモンスターが存在する場合、このカードは手札から特殊召喚できる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6390&iid=1"
   },
-  "Evolzar Laggia": {
-    "jpName": "エヴォルカイザー・ラギア",
-    "ruby": "エヴォルカイザー・ラギア",
-    "attribute": "炎属性",
-    "level": "ランク 4",
-    "race": "ドラゴン族",
+  "Skill Drain": {
+    "jpName": "スキルドレイン",
+    "ruby": "スキルドレイン",
+    "attribute": "罠",
     "cardTypes": [
-      "エクシーズ",
-      "効果"
+      "罠"
     ],
-    "atk": "2400",
-    "def": "2000",
-    "effectIcons": [],
-    "text": "恐竜族レベル４モンスター×２\n①：このカードのX素材を２つ取り除き、以下の効果を発動できる。\n●魔法・罠カードが発動した時に発動できる。その発動を無効にし破壊する。\n●自分か相手がモンスターを召喚・特殊召喚する際に発動できる。それを無効にし、そのモンスターを破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9761&iid=1"
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "１０００LPを払ってこのカードを発動できる。\n①：このカードが魔法＆罠ゾーンに存在する限り、フィールドの表側表示モンスターの効果は無効化される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5740&iid=1"
   },
   "Neo-Spacian Grand Mole": {
     "jpName": "N・グラン・モール",
@@ -1531,6 +1515,22 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "遺伝子操作により強化された人狼。本来の優しき心は完全に破壊され、闘う事でしか生きる事ができない体になってしまった。その破壊力は計り知れない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6960&iid=1"
+  },
+  "Evolzar Laggia": {
+    "jpName": "エヴォルカイザー・ラギア",
+    "ruby": "エヴォルカイザー・ラギア",
+    "attribute": "炎属性",
+    "level": "ランク 4",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "2400",
+    "def": "2000",
+    "effectIcons": [],
+    "text": "恐竜族レベル４モンスター×２\n①：このカードのX素材を２つ取り除き、以下の効果を発動できる。\n●魔法・罠カードが発動した時に発動できる。その発動を無効にし破壊する。\n●自分か相手がモンスターを召喚・特殊召喚する際に発動できる。それを無効にし、そのモンスターを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9761&iid=1"
   },
   "Sabersaurus": {
     "jpName": "セイバーザウルス",
@@ -1659,6 +1659,38 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：相手フィールドの守備力が一番高いモンスター１体を破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5905&iid=1"
   },
+  "The Agent of Mystery - Earth": {
+    "jpName": "神秘の代行者 アース",
+    "ruby": "しんぴのだいこうしゃ　アース",
+    "attribute": "光属性",
+    "level": "レベル 2",
+    "race": "天使族",
+    "cardTypes": [
+      "チューナー",
+      "効果"
+    ],
+    "atk": "1000",
+    "def": "800",
+    "effectIcons": [],
+    "text": "①：このカードが召喚に成功した時に発動できる。デッキから「神秘の代行者 アース」以外の「代行者」モンスター１体を手札に加える。フィールドに「天空の聖域」が存在する場合、手札に加えるモンスターを「マスター・ヒュペリオン」１体にできる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9288&iid=1"
+  },
+  "Herald of Orange Light": {
+    "jpName": "朱光の宣告者",
+    "ruby": "バーミリオン・デクレアラー",
+    "attribute": "光属性",
+    "level": "レベル 2",
+    "race": "天使族",
+    "cardTypes": [
+      "チューナー",
+      "効果"
+    ],
+    "atk": "300",
+    "def": "500",
+    "effectIcons": [],
+    "text": "①：相手がモンスターの効果を発動した時、手札からこのカードと天使族モンスター１体を墓地へ送って発動できる。その発動を無効にし破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7673&iid=1"
+  },
   "Archlord Kristya": {
     "jpName": "大天使クリスティア",
     "ruby": "だいてんしクリスティア",
@@ -1688,38 +1720,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：このカードは自分の手札・フィールド・墓地の「代行者」モンスター１体を除外し、手札から特殊召喚できる。②：１ターンに１度、自分の墓地から天使族・光属性モンスター１体を除外し、フィールドのカード１枚を対象として発動できる。そのカードを破壊する。フィールドに「天空の聖域」が存在する場合、この効果は１ターンに２度まで使用できる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9287&iid=1"
-  },
-  "Herald of Orange Light": {
-    "jpName": "朱光の宣告者",
-    "ruby": "バーミリオン・デクレアラー",
-    "attribute": "光属性",
-    "level": "レベル 2",
-    "race": "天使族",
-    "cardTypes": [
-      "チューナー",
-      "効果"
-    ],
-    "atk": "300",
-    "def": "500",
-    "effectIcons": [],
-    "text": "①：相手がモンスターの効果を発動した時、手札からこのカードと天使族モンスター１体を墓地へ送って発動できる。その発動を無効にし破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7673&iid=1"
-  },
-  "The Agent of Mystery - Earth": {
-    "jpName": "神秘の代行者 アース",
-    "ruby": "しんぴのだいこうしゃ　アース",
-    "attribute": "光属性",
-    "level": "レベル 2",
-    "race": "天使族",
-    "cardTypes": [
-      "チューナー",
-      "効果"
-    ],
-    "atk": "1000",
-    "def": "800",
-    "effectIcons": [],
-    "text": "①：このカードが召喚に成功した時に発動できる。デッキから「神秘の代行者 アース」以外の「代行者」モンスター１体を手札に加える。フィールドに「天空の聖域」が存在する場合、手札に加えるモンスターを「マスター・ヒュペリオン」１体にできる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9288&iid=1"
   },
   "Valhalla, Hall of the Fallen": {
     "jpName": "神の居城－ヴァルハラ",
@@ -1779,22 +1779,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：天使族・光属性モンスターをアドバンス召喚する場合、このカードは２体分のリリースにできる。②：このカードは戦闘では破壊されない。③：自分が戦闘・効果でダメージを受けた場合に発動する。フィールドの表側表示のこのカードを破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7052&iid=1"
   },
-  "Gachi Gachi Gantetsu": {
-    "jpName": "ガチガチガンテツ",
-    "ruby": "ガチガチガンテツ",
-    "attribute": "地属性",
-    "level": "ランク 2",
-    "race": "岩石族",
-    "cardTypes": [
-      "エクシーズ",
-      "効果"
-    ],
-    "atk": "500",
-    "def": "1800",
-    "effectIcons": [],
-    "text": "レベル２モンスター×２\n①：このカードがモンスターゾーンに存在する限り、自分フィールドのモンスターの攻撃力・守備力は、このカードのX素材の数×２００アップする。\n②：このカードが破壊される場合、代わりにこのカードのX素材を１つ取り除く事ができる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9576&iid=1"
-  },
   "Number 17: Leviathan Dragon": {
     "jpName": "No.17 リバイス・ドラゴン",
     "ruby": "ナンバーズ１７　リバイス・ドラゴン",
@@ -1827,6 +1811,22 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル２モンスター×２\n１ターンに１度、このカードのエクシーズ素材を１つ取り除き、自分フィールド上の風属性モンスター１体を選択して発動できる。このターン、選択したモンスターは１度のバトルフェイズ中に２回攻撃する事ができる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9605&iid=1"
   },
+  "Gachi Gachi Gantetsu": {
+    "jpName": "ガチガチガンテツ",
+    "ruby": "ガチガチガンテツ",
+    "attribute": "地属性",
+    "level": "ランク 2",
+    "race": "岩石族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "500",
+    "def": "1800",
+    "effectIcons": [],
+    "text": "レベル２モンスター×２\n①：このカードがモンスターゾーンに存在する限り、自分フィールドのモンスターの攻撃力・守備力は、このカードのX素材の数×２００アップする。\n②：このカードが破壊される場合、代わりにこのカードのX素材を１つ取り除く事ができる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9576&iid=1"
+  },
   "Stardust Dragon": {
     "jpName": "スターダスト・ドラゴン",
     "ruby": "スターダスト・ドラゴン",
@@ -1843,17 +1843,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "チューナー＋チューナー以外のモンスター１体以上\n①：フィールドのカードを破壊する魔法・罠・モンスターの効果が発動した時、このカードをリリースして発動できる。その発動を無効にし破壊する。\n②：このカードの①の効果を適用したターンのエンドフェイズに発動できる。その効果を発動するためにリリースしたこのカードを墓地から特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7734&iid=1"
   },
-  "Soul Taker": {
-    "jpName": "ソウルテイカー",
-    "ruby": "ソウルテイカー",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "①：相手フィールドの表側表示モンスター１体を対象として発動できる。その相手の表側表示モンスターを破壊する。その後、相手は１０００LP回復する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5743&iid=1"
-  },
   "Herald of Green Light": {
     "jpName": "緑光の宣告者",
     "ruby": "グリーン・デクレアラー",
@@ -1868,6 +1857,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：相手が魔法カードを発動した時、手札からこのカードと天使族モンスター１体を墓地へ送って発動できる。その発動を無効にし破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6693&iid=1"
+  },
+  "Soul Taker": {
+    "jpName": "ソウルテイカー",
+    "ruby": "ソウルテイカー",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：相手フィールドの表側表示モンスター１体を対象として発動できる。その相手の表側表示モンスターを破壊する。その後、相手は１０００LP回復する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5743&iid=1"
   },
   "Snowman Eater": {
     "jpName": "スノーマンイーター",
@@ -1900,21 +1900,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル２モンスター×２\n相手がモンスターの召喚・特殊召喚に成功した時、このカードのエクシーズ素材を１つ取り除いて発動できる。そのモンスターの攻撃力は５００ポイントダウンする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9837&iid=1"
   },
-  "Red Gadget": {
-    "jpName": "レッド・ガジェット",
-    "ruby": "レッド・ガジェット",
-    "attribute": "地属性",
-    "level": "レベル 4",
-    "race": "機械族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1300",
-    "def": "1500",
-    "effectIcons": [],
-    "text": "①：このカードが召喚・特殊召喚に成功した時に発動できる。デッキから「イエロー・ガジェット」１体を手札に加える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6155&iid=1"
-  },
   "Fiendish Chain": {
     "jpName": "デモンズ・チェーン",
     "ruby": "デモンズ・チェーン",
@@ -1942,6 +1927,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：このカードが召喚・特殊召喚に成功した時に発動できる。デッキから「レッド・ガジェット」１体を手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6151&iid=1"
+  },
+  "Red Gadget": {
+    "jpName": "レッド・ガジェット",
+    "ruby": "レッド・ガジェット",
+    "attribute": "地属性",
+    "level": "レベル 4",
+    "race": "機械族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1300",
+    "def": "1500",
+    "effectIcons": [],
+    "text": "①：このカードが召喚・特殊召喚に成功した時に発動できる。デッキから「イエロー・ガジェット」１体を手札に加える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6155&iid=1"
   },
   "Black Horn of Heaven": {
     "jpName": "昇天の黒角笛",
@@ -1972,20 +1972,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：相手フィールドにのみモンスターが存在する場合、このカードは手札から特殊召喚できる。\n②：フィールドのこのカードが破壊され墓地へ送られたターンのエンドフェイズに発動できる。デッキから「TG ストライカー」以外の「TG」モンスター１体を手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9488&iid=1"
   },
-  "T.G. Warwolf": {
-    "jpName": "TG ワーウルフ",
-    "ruby": "テックジーナス　ワーウルフ",
-    "attribute": "闇属性",
-    "level": "レベル 3",
-    "race": "獣戦士族",
+  "Yellow Gadget": {
+    "jpName": "イエロー・ガジェット",
+    "ruby": "イエロー・ガジェット",
+    "attribute": "地属性",
+    "level": "レベル 4",
+    "race": "機械族",
     "cardTypes": [
       "効果"
     ],
     "atk": "1200",
-    "def": "0",
+    "def": "1200",
     "effectIcons": [],
-    "text": "①：レベル４以下のモンスターが特殊召喚された時に発動できる。このカードを手札から特殊召喚する。\n②：フィールドのこのカードが破壊され墓地へ送られたターンのエンドフェイズに発動できる。デッキから「TG ワーウルフ」以外の「TG」モンスター１体を手札に加える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9491&iid=1"
+    "text": "①：このカードが召喚・特殊召喚に成功した時に発動できる。デッキから「グリーン・ガジェット」１体を手札に加える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6156&iid=1"
   },
   "T.G. Rush Rhino": {
     "jpName": "TG ラッシュ・ライノ",
@@ -2002,20 +2002,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカードが攻撃する場合、ダメージステップの間このカードの攻撃力は４００ポイントアップする。フィールド上に存在するこのカードが破壊され墓地へ送られたターンのエンドフェイズ時、自分のデッキから「TG ラッシュ・ライノ」以外の「TG」と名のついたモンスター１体を手札に加える事ができる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9492&iid=1"
   },
-  "Yellow Gadget": {
-    "jpName": "イエロー・ガジェット",
-    "ruby": "イエロー・ガジェット",
-    "attribute": "地属性",
-    "level": "レベル 4",
-    "race": "機械族",
+  "T.G. Warwolf": {
+    "jpName": "TG ワーウルフ",
+    "ruby": "テックジーナス　ワーウルフ",
+    "attribute": "闇属性",
+    "level": "レベル 3",
+    "race": "獣戦士族",
     "cardTypes": [
       "効果"
     ],
     "atk": "1200",
-    "def": "1200",
+    "def": "0",
     "effectIcons": [],
-    "text": "①：このカードが召喚・特殊召喚に成功した時に発動できる。デッキから「グリーン・ガジェット」１体を手札に加える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6156&iid=1"
+    "text": "①：レベル４以下のモンスターが特殊召喚された時に発動できる。このカードを手札から特殊召喚する。\n②：フィールドのこのカードが破壊され墓地へ送られたターンのエンドフェイズに発動できる。デッキから「TG ワーウルフ」以外の「TG」モンスター１体を手札に加える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9491&iid=1"
   },
   "T.G. Wonder Magician": {
     "jpName": "TG ワンダー・マジシャン",
@@ -2050,17 +2050,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "地属性チューナー＋チューナー以外の地属性モンスター１体以上\n①：罠カードが発動した時、自分の墓地のカード２枚を除外して発動できる。このカードがフィールドに表側表示で存在する場合、その発動を無効にし破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8260&iid=1"
   },
-  "TG1-EM1": {
-    "jpName": "TG1－EM1",
-    "ruby": "ＴＧ１－ＥＭ１",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "相手フィールド上に存在するモンスター１体と、自分フィールド上に表側表示で存在する「TG」と名のついたモンスター１体を選択して発動する。選択したモンスターのコントロールを入れ替える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9541&iid=1"
-  },
   "Ultimate Offering": {
     "jpName": "血の代償",
     "ruby": "ちのだいしょう",
@@ -2073,6 +2062,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "５００ライフポイントを払う事で、モンスター１体を通常召喚する。この効果は自分のメインフェイズ時及び相手のバトルフェイズ時にのみ発動できる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4851&iid=1"
+  },
+  "TG1-EM1": {
+    "jpName": "TG1－EM1",
+    "ruby": "ＴＧ１－ＥＭ１",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "相手フィールド上に存在するモンスター１体と、自分フィールド上に表側表示で存在する「TG」と名のついたモンスター１体を選択して発動する。選択したモンスターのコントロールを入れ替える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9541&iid=1"
   },
   "Mask of Restrict": {
     "jpName": "生贄封じの仮面",
@@ -2146,6 +2146,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードが召喚に成功した時に発動できる。手札からレベル４以下の「六武衆」モンスター１体を特殊召喚する。②：自分フィールドに「真六武衆－カゲキ」以外の「六武衆」モンスターが存在する場合、このカードの攻撃力は１５００アップする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9313&iid=1"
   },
+  "The Transmigration Prophecy": {
+    "jpName": "転生の予言",
+    "ruby": "てんせいのよげん",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "①：お互いの墓地のカードを合計２枚対象として発動できる。そのカードを持ち主のデッキに戻す。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7010&iid=1"
+  },
   "Grandmaster of the Six Samurai": {
     "jpName": "六武衆の師範",
     "ruby": "ろくぶしゅうのしはん",
@@ -2161,17 +2172,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：「六武衆の師範」は自分フィールドに１体しか表側表示で存在できない。②：自分フィールドに「六武衆」モンスターが存在する場合、このカードは手札から特殊召喚できる。③：このカードが相手の効果で破壊された場合、自分の墓地の「六武衆」モンスター１体を対象として発動する。そのモンスターを手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7145&iid=1"
   },
-  "The Transmigration Prophecy": {
-    "jpName": "転生の予言",
-    "ruby": "てんせいのよげん",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "①：お互いの墓地のカードを合計２枚対象として発動できる。そのカードを持ち主のデッキに戻す。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7010&iid=1"
-  },
   "Mind Crush": {
     "jpName": "マインドクラッシュ",
     "ruby": "マインドクラッシュ",
@@ -2182,21 +2182,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：カード名を１つ宣言して発動できる。宣言したカードが相手の手札にある場合、相手は手札のそのカードを全て捨てる。宣言したカードが相手の手札に無い場合、自分の手札をランダムに１枚選んで捨てる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6147&iid=1"
-  },
-  "Herald of the Six Samurai": {
-    "jpName": "六武衆の露払い",
-    "ruby": "ろくぶしゅうのつゆはらい",
-    "attribute": "炎属性",
-    "level": "レベル 3",
-    "race": "戦士族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1600",
-    "def": "1000",
-    "effectIcons": [],
-    "text": "自分フィールド上にこのカード以外の「六武衆」と名のついたモンスターが表側表示で存在する場合に発動する事ができる。自分フィールド上に存在する「六武衆」と名のついたモンスター１体をリリースする事で、フィールド上に存在するモンスター１体を破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7853&iid=1"
   },
   "The Six Samurai - Yaichi": {
     "jpName": "六武衆－ヤイチ",
@@ -2213,20 +2198,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "自分フィールド上に「六武衆－ヤイチ」以外の「六武衆」と名のついたモンスターが存在する場合、１ターンに１度、フィールド上にセットされた魔法・罠カード１枚を選択して破壊できる。この効果を発動するターン、このカードは攻撃宣言できない。また、フィールド上に表側表示で存在するこのカードが破壊される場合、代わりにこのカード以外の自分フィールド上に表側表示で存在する「六武衆」と名のついたモンスター１体を破壊できる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6966&iid=1"
   },
-  "Legendary Six Samurai - Kizan": {
-    "jpName": "真六武衆－キザン",
-    "ruby": "しんろくぶしゅう－キザン",
-    "attribute": "地属性",
-    "level": "レベル 4",
+  "Herald of the Six Samurai": {
+    "jpName": "六武衆の露払い",
+    "ruby": "ろくぶしゅうのつゆはらい",
+    "attribute": "炎属性",
+    "level": "レベル 3",
     "race": "戦士族",
     "cardTypes": [
       "効果"
     ],
-    "atk": "1800",
-    "def": "500",
+    "atk": "1600",
+    "def": "1000",
     "effectIcons": [],
-    "text": "①：自分フィールドに「真六武衆－キザン」以外の「六武衆」モンスターが存在する場合、このカードは手札から特殊召喚できる。②：自分フィールドにこのカード以外の「六武衆」モンスターが２体以上存在する場合、このカードの攻撃力・守備力は３００アップする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9311&iid=1"
+    "text": "自分フィールド上にこのカード以外の「六武衆」と名のついたモンスターが表側表示で存在する場合に発動する事ができる。自分フィールド上に存在する「六武衆」と名のついたモンスター１体をリリースする事で、フィールド上に存在するモンスター１体を破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7853&iid=1"
   },
   "Kagemusha of the Six Samurai": {
     "jpName": "六武衆の影武者",
@@ -2243,6 +2228,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "自分フィールド上に表側表示で存在する「六武衆」と名のついたモンスター１体が魔法・罠・効果モンスターの効果の対象になった時、その効果の対象をフィールド上に表側表示で存在するこのカードに移し替える事ができる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9316&iid=1"
+  },
+  "Legendary Six Samurai - Kizan": {
+    "jpName": "真六武衆－キザン",
+    "ruby": "しんろくぶしゅう－キザン",
+    "attribute": "地属性",
+    "level": "レベル 4",
+    "race": "戦士族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1800",
+    "def": "500",
+    "effectIcons": [],
+    "text": "①：自分フィールドに「真六武衆－キザン」以外の「六武衆」モンスターが存在する場合、このカードは手札から特殊召喚できる。②：自分フィールドにこのカード以外の「六武衆」モンスターが２体以上存在する場合、このカードの攻撃力・守備力は３００アップする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9311&iid=1"
   },
   "Shien's Smoke Signal": {
     "jpName": "紫炎の狼煙",
@@ -2268,21 +2268,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：「六武衆」モンスターが召喚・特殊召喚される度にこのカードに武士道カウンターを１つ置く（最大２つまで）。②：武士道カウンターが置かれているこのカードを墓地へ送って発動できる。このカードに置かれていた武士道カウンターの数だけ、自分はデッキからドローする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7458&iid=1"
   },
-  "Elder of the Six Samurai": {
-    "jpName": "六武衆のご隠居",
-    "ruby": "ろくぶしゅうのごいんきょ",
-    "attribute": "地属性",
-    "level": "レベル 3",
-    "race": "戦士族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "400",
-    "def": "0",
-    "effectIcons": [],
-    "text": "相手フィールド上にモンスターが存在し、自分フィールド上にモンスターが存在しない場合、このカードは手札から特殊召喚する事ができる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9499&iid=1"
-  },
   "Legendary Six Samurai - Enishi": {
     "jpName": "真六武衆－エニシ",
     "ruby": "しんろくぶしゅう－エニシ",
@@ -2298,40 +2283,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "自分フィールド上に「真六武衆－エニシ」以外の「六武衆」と名のついたモンスターが表側表示で存在する場合、１ターンに１度、自分の墓地に存在する「六武衆」と名のついたモンスター２体をゲームから除外する事で、フィールド上に表側表示で存在するモンスター１体を選択して手札に戻す。この効果は相手ターンでも発動する事ができる。また、自分フィールド上に「真六武衆－エニシ」以外の「六武衆」と名のついたモンスターが表側表示で２体以上存在する場合、このカードの攻撃力・守備力は５００ポイントアップする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9312&iid=1"
   },
-  "Six Samurai Ascetic Training": {
-    "jpName": "六武衆の荒行",
-    "ruby": "ろくぶしゅうのあらぎょう",
-    "attribute": "魔法",
+  "Elder of the Six Samurai": {
+    "jpName": "六武衆のご隠居",
+    "ruby": "ろくぶしゅうのごいんきょ",
+    "attribute": "地属性",
+    "level": "レベル 3",
+    "race": "戦士族",
     "cardTypes": [
-      "魔法"
+      "効果"
     ],
-    "effectIcons": [
-      "速攻"
-    ],
-    "text": "①：自分フィールドの「六武衆」モンスター１体を対象として発動できる。そのモンスターとはカード名が異なり、攻撃力が同じ「六武衆」モンスター１体をデッキから特殊召喚する。対象のモンスターはこのターンのエンドフェイズに破壊される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9341&iid=1"
-  },
-  "Double-Edged Sword Technique": {
-    "jpName": "諸刃の活人剣術",
-    "ruby": "もろはのかつじんけんじゅつ",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
+    "atk": "400",
+    "def": "0",
     "effectIcons": [],
-    "text": "①：自分の墓地の「六武衆」モンスター２体を対象として発動できる。そのモンスターを攻撃表示で特殊召喚する。この効果で特殊召喚したモンスターはこのターンのエンドフェイズに破壊され、自分は破壊されたモンスターの攻撃力の合計分のダメージを受ける。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7323&iid=1"
-  },
-  "Ultimate Last Stand": {
-    "jpName": "究極・背水の陣",
-    "ruby": "きゅうきょく・はいすいのじん",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "ライフポイントを１００ポイントになるように払って発動できる。自分の墓地の「六武衆」と名のついたモンスターを可能な限り特殊召喚する。（同名カードは１枚まで。ただし、フィールド上に存在する同名カードは特殊召喚できない。）",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7134&iid=1"
+    "text": "相手フィールド上にモンスターが存在し、自分フィールド上にモンスターが存在しない場合、このカードは手札から特殊召喚する事ができる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9499&iid=1"
   },
   "Gateway of the Six": {
     "jpName": "六武の門",
@@ -2345,6 +2310,41 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "①：「六武衆」モンスターが召喚・特殊召喚される度にこのカードに武士道カウンターを２つ置く。②：自分フィールドの武士道カウンターを以下の数だけ取り除き、その効果を発動できる。●２つ：フィールドの「六武衆」効果モンスターまたは「紫炎」効果モンスター１体を対象として発動できる。そのモンスターの攻撃力はターン終了時まで５００アップする。●４つ：自分のデッキ・墓地から「六武衆」モンスター１体を選んで手札に加える。●６つ：自分の墓地の「紫炎」効果モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8602&iid=1"
+  },
+  "Ultimate Last Stand": {
+    "jpName": "究極・背水の陣",
+    "ruby": "きゅうきょく・はいすいのじん",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "ライフポイントを１００ポイントになるように払って発動できる。自分の墓地の「六武衆」と名のついたモンスターを可能な限り特殊召喚する。（同名カードは１枚まで。ただし、フィールド上に存在する同名カードは特殊召喚できない。）",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7134&iid=1"
+  },
+  "Double-Edged Sword Technique": {
+    "jpName": "諸刃の活人剣術",
+    "ruby": "もろはのかつじんけんじゅつ",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "①：自分の墓地の「六武衆」モンスター２体を対象として発動できる。そのモンスターを攻撃表示で特殊召喚する。この効果で特殊召喚したモンスターはこのターンのエンドフェイズに破壊され、自分は破壊されたモンスターの攻撃力の合計分のダメージを受ける。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7323&iid=1"
+  },
+  "Six Samurai Ascetic Training": {
+    "jpName": "六武衆の荒行",
+    "ruby": "ろくぶしゅうのあらぎょう",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "速攻"
+    ],
+    "text": "①：自分フィールドの「六武衆」モンスター１体を対象として発動できる。そのモンスターとはカード名が異なり、攻撃力が同じ「六武衆」モンスター１体をデッキから特殊召喚する。対象のモンスターはこのターンのエンドフェイズに破壊される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9341&iid=1"
   },
   "Legendary Six Samurai - Shi En": {
     "jpName": "真六武衆－シエン",
@@ -2361,6 +2361,22 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "戦士族チューナー＋チューナー以外の「六武衆」モンスター１体以上\n①：１ターンに１度、相手が魔法・罠カードを発動した時に発動できる。その発動を無効にし破壊する。\n②：フィールドのこのカードが戦闘・効果で破壊される場合、代わりに自分フィールドの「六武衆」モンスター１体を破壊できる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9332&iid=1"
+  },
+  "Naturia Beast": {
+    "jpName": "ナチュル・ビースト",
+    "ruby": "ナチュル・ビースト",
+    "attribute": "地属性",
+    "level": "レベル 5",
+    "race": "獣族",
+    "cardTypes": [
+      "シンクロ",
+      "効果"
+    ],
+    "atk": "2200",
+    "def": "1700",
+    "effectIcons": [],
+    "text": "地属性チューナー＋チューナー以外の地属性モンスター１体以上\n①：魔法カードが発動した時、自分のデッキの上からカードを２枚墓地へ送って発動できる。このカードがフィールドに表側表示で存在する場合、その発動を無効にし破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7969&iid=1"
   },
   "Scrap Dragon": {
     "jpName": "スクラップ・ドラゴン",
@@ -2389,22 +2405,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカードを発動するターン、自分はバトルフェイズを行えない。①：デッキからレベル２以下の戦士族モンスター１体を特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8354&iid=1"
   },
-  "Naturia Beast": {
-    "jpName": "ナチュル・ビースト",
-    "ruby": "ナチュル・ビースト",
-    "attribute": "地属性",
-    "level": "レベル 5",
-    "race": "獣族",
-    "cardTypes": [
-      "シンクロ",
-      "効果"
-    ],
-    "atk": "2200",
-    "def": "1700",
-    "effectIcons": [],
-    "text": "地属性チューナー＋チューナー以外の地属性モンスター１体以上\n①：魔法カードが発動した時、自分のデッキの上からカードを２枚墓地へ送って発動できる。このカードがフィールドに表側表示で存在する場合、その発動を無効にし破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7969&iid=1"
-  },
   "Ally of Justice Decisive Armor": {
     "jpName": "A・O・J ディサイシブ・アームズ",
     "ruby": "アーリー・オブ・ジャスティス　ディサイシブ・アームズ",
@@ -2420,34 +2420,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "チューナー＋チューナー以外のモンスター２体以上\n相手フィールド上に光属性モンスターが存在する場合、１ターンに１度、以下の効果から１つを選択して発動できる。●相手フィールド上にセットされたカード１枚を選択して破壊する。●手札を１枚墓地へ送る事で、相手フィールド上の魔法・罠カードを全て破壊する。●自分の手札を全て墓地へ送る事で、相手の手札を確認してその中から光属性モンスターを全て墓地へ送る。その後、この効果で墓地へ送ったモンスターの攻撃力の合計分のダメージを相手ライフに与える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8417&iid=1"
-  },
-  "Messenger of Peace": {
-    "jpName": "平和の使者",
-    "ruby": "へいわのししゃ",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [
-      "永続"
-    ],
-    "text": "フィールド上に表側表示で存在する攻撃力１５００以上のモンスターは攻撃宣言をする事ができない。このカードのコントローラーは自分のスタンバイフェイズ毎に１００ライフポイントを払う。または、１００ライフポイント払わずにこのカードを破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4938&iid=1"
-  },
-  "Newdoria": {
-    "jpName": "ニュードリュア",
-    "ruby": "ニュードリュア",
-    "attribute": "闇属性",
-    "level": "レベル 4",
-    "race": "悪魔族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1200",
-    "def": "800",
-    "effectIcons": [],
-    "text": "①：このカードが戦闘で破壊され墓地へ送られた場合、フィールドのモンスター１体を対象として発動する。そのモンスターを破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5484&iid=1"
   },
   "Number 20: Giga-Brilliant": {
     "jpName": "No.20 蟻岩土ブリリアント",
@@ -2465,20 +2437,33 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル３モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。自分フィールドの全てのモンスターの攻撃力は３００アップする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9760&iid=1"
   },
-  "Karakuri Soldier mdl 236 \"Nisamu\"": {
-    "jpName": "カラクリ兵 弐参六",
-    "ruby": "カラクリへい　ニサム",
-    "attribute": "地属性",
+  "Newdoria": {
+    "jpName": "ニュードリュア",
+    "ruby": "ニュードリュア",
+    "attribute": "闇属性",
     "level": "レベル 4",
-    "race": "機械族",
+    "race": "悪魔族",
     "cardTypes": [
       "効果"
     ],
-    "atk": "1400",
-    "def": "200",
+    "atk": "1200",
+    "def": "800",
     "effectIcons": [],
-    "text": "このカードは攻撃可能な場合には攻撃しなければならない。フィールド上に表側攻撃表示で存在するこのカードが攻撃対象に選択された時、このカードの表示形式を守備表示にする。このカードが戦闘によって破壊され墓地へ送られた時、自分のデッキからレベル４以下の「カラクリ」と名のついたモンスター１体を表側攻撃表示で特殊召喚する事ができる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9096&iid=1"
+    "text": "①：このカードが戦闘で破壊され墓地へ送られた場合、フィールドのモンスター１体を対象として発動する。そのモンスターを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5484&iid=1"
+  },
+  "Messenger of Peace": {
+    "jpName": "平和の使者",
+    "ruby": "へいわのししゃ",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "フィールド上に表側表示で存在する攻撃力１５００以上のモンスターは攻撃宣言をする事ができない。このカードのコントローラーは自分のスタンバイフェイズ毎に１００ライフポイントを払う。または、１００ライフポイント払わずにこのカードを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4938&iid=1"
   },
   "Karakuri Merchant mdl 177 \"Inashichi\"": {
     "jpName": "カラクリ商人 壱七七",
@@ -2494,6 +2479,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "このカードは攻撃可能な場合には攻撃しなければならない。フィールド上に表側攻撃表示で存在するこのカードが攻撃対象に選択された時、このカードの表示形式を守備表示にする。このカードが召喚に成功した時、自分のデッキから「カラクリ」と名のついたカード１枚を手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9097&iid=1"
+  },
+  "Karakuri Soldier mdl 236 \"Nisamu\"": {
+    "jpName": "カラクリ兵 弐参六",
+    "ruby": "カラクリへい　ニサム",
+    "attribute": "地属性",
+    "level": "レベル 4",
+    "race": "機械族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1400",
+    "def": "200",
+    "effectIcons": [],
+    "text": "このカードは攻撃可能な場合には攻撃しなければならない。フィールド上に表側攻撃表示で存在するこのカードが攻撃対象に選択された時、このカードの表示形式を守備表示にする。このカードが戦闘によって破壊され墓地へ送られた時、自分のデッキからレベル４以下の「カラクリ」と名のついたモンスター１体を表側攻撃表示で特殊召喚する事ができる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9096&iid=1"
   },
   "Rivalry of Warlords": {
     "jpName": "群雄割拠",
@@ -2540,6 +2540,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカードは攻撃可能な場合には攻撃しなければならない。フィールド上に表側表示で存在するこのカードが攻撃対象に選択された時、このカードの表示形式を変更する。このカードの戦闘によって自分が戦闘ダメージを受けた時、自分フィールド上に表側表示で存在する「カラクリ」と名のついた全てのモンスターの攻撃力・守備力は、エンドフェイズ時まで８００ポイントアップする。また、このカードはフィールド上に表側攻撃表示で存在する限り戦闘では破壊されない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9318&iid=1"
   },
+  "Karakuri Ninja mdl 919 \"Kuikku\"": {
+    "jpName": "カラクリ忍者 九壱九",
+    "ruby": "カラクリにんじゃ　クイック",
+    "attribute": "地属性",
+    "level": "レベル 4",
+    "race": "機械族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1700",
+    "def": "1500",
+    "effectIcons": [],
+    "text": "このカードは攻撃可能な場合には攻撃しなければならない。フィールド上に表側表示で存在するこのカードが攻撃対象に選択された時、このカードの表示形式を変更する。このカードが戦闘によって相手モンスターを破壊し墓地へ送った時、自分の墓地に存在するレベル４以下の「カラクリ」と名のついたモンスター１体を選択して表側守備表示で特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9319&iid=1"
+  },
   "Karakuri Strategist mdl 248 \"Nishipachi\"": {
     "jpName": "カラクリ参謀 弐四八",
     "ruby": "カラクリさんぼう　ニシパチ",
@@ -2567,21 +2582,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "自分フィールド上に表側表示で存在する「カラクリ」と名のついたモンスター１体を選択して発動する。自分のデッキからレベル４以下の「カラクリ」と名のついたモンスター１体を手札に加え、選択したモンスターの表示形式を変更する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9343&iid=1"
   },
-  "Karakuri Ninja mdl 919 \"Kuikku\"": {
-    "jpName": "カラクリ忍者 九壱九",
-    "ruby": "カラクリにんじゃ　クイック",
-    "attribute": "地属性",
-    "level": "レベル 4",
-    "race": "機械族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1700",
-    "def": "1500",
-    "effectIcons": [],
-    "text": "このカードは攻撃可能な場合には攻撃しなければならない。フィールド上に表側表示で存在するこのカードが攻撃対象に選択された時、このカードの表示形式を変更する。このカードが戦闘によって相手モンスターを破壊し墓地へ送った時、自分の墓地に存在するレベル４以下の「カラクリ」と名のついたモンスター１体を選択して表側守備表示で特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9319&iid=1"
-  },
   "Karakuri Supreme Shogun mdl 00 \"Bureido\"": {
     "jpName": "カラクリ大将軍 無零怒",
     "ruby": "カラクリだいしょうぐん　ブレイド",
@@ -2598,16 +2598,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "チューナー＋チューナー以外の機械族モンスター１体以上\n①：このカードがS召喚に成功した時に発動できる。デッキから「カラクリ」モンスター１体を特殊召喚する。②：１ターンに１度、自分フィールドの表側表示の「カラクリ」モンスターの表示形式が変更された場合に発動する。自分はデッキから１枚ドローする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9333&iid=1"
   },
-  "Trap Stun": {
-    "jpName": "トラップ・スタン",
-    "ruby": "トラップ・スタン",
-    "attribute": "罠",
+  "Instant Fusion": {
+    "jpName": "簡易融合",
+    "ruby": "インスタントフュージョン",
+    "attribute": "魔法",
     "cardTypes": [
-      "罠"
+      "魔法"
     ],
     "effectIcons": [],
-    "text": "①：このターン中、フィールドの他の罠カードの効果は無効化される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8223&iid=1"
+    "text": "このカード名のカードは１ターンに１枚しか発動できない。\n①：１０００LPを払って発動できる。レベル５以下の融合モンスター１体を融合召喚扱いでEXデッキから特殊召喚する。この効果で特殊召喚したモンスターは攻撃できず、エンドフェイズに破壊される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6901&iid=1"
   },
   "Karakuri Disassembly Primer": {
     "jpName": "カラクリ解体新書",
@@ -2622,16 +2622,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "「カラクリ」と名のついたモンスターの表示形式が変更される度に、このカードにカラクリカウンターを１つ置く（最大２つまで）。また、フィールド上に存在するこのカードを墓地へ送る事で、このカードに乗っているカラクリカウンターの数だけ自分のデッキからカードをドローする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9125&iid=1"
   },
-  "Instant Fusion": {
-    "jpName": "簡易融合",
-    "ruby": "インスタントフュージョン",
-    "attribute": "魔法",
+  "Trap Stun": {
+    "jpName": "トラップ・スタン",
+    "ruby": "トラップ・スタン",
+    "attribute": "罠",
     "cardTypes": [
-      "魔法"
+      "罠"
     ],
     "effectIcons": [],
-    "text": "このカード名のカードは１ターンに１枚しか発動できない。\n①：１０００LPを払って発動できる。レベル５以下の融合モンスター１体を融合召喚扱いでEXデッキから特殊召喚する。この効果で特殊召喚したモンスターは攻撃できず、エンドフェイズに破壊される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6901&iid=1"
+    "text": "①：このターン中、フィールドの他の罠カードの効果は無効化される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8223&iid=1"
   },
   "Number 30: Acid Golem of Destruction": {
     "jpName": "No.30 破滅のアシッド・ゴーレム",
@@ -2696,21 +2696,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "地属性チューナー＋チューナー以外の地属性モンスター１体以上\nこのカードがフィールド上に表側表示で存在する限り、手札の魔法カード１枚を墓地へ送る事で、効果モンスターの効果の発動を無効にし破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8578&iid=1"
   },
-  "Grapha, Dragon Lord of Dark World": {
-    "jpName": "暗黒界の龍神 グラファ",
-    "ruby": "あんこくかいのりゅうしん　グラファ",
-    "attribute": "闇属性",
-    "level": "レベル 8",
-    "race": "悪魔族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "2700",
-    "def": "1800",
-    "effectIcons": [],
-    "text": "①：このカードは「暗黒界の龍神 グラファ」以外の自分フィールドの「暗黒界」モンスター１体を持ち主の手札に戻し、墓地から特殊召喚できる。②：このカードが効果で手札から墓地へ捨てられた場合、相手フィールドのカード１枚を対象として発動する。その相手のカードを破壊する。相手の効果で捨てられた場合、さらに相手の手札をランダムに１枚選んで確認する。それがモンスターだった場合、そのモンスターを自分フィールドに特殊召喚できる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9712&iid=1"
-  },
   "Snoww, Unlight of Dark World": {
     "jpName": "暗黒界の術師 スノウ",
     "ruby": "あんこくかいのじゅつし　スノウ",
@@ -2725,6 +2710,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：このカードが効果で手札から墓地へ捨てられた場合に発動する。デッキから「暗黒界」カード１枚を手札に加える。相手の効果で捨てられた場合、発動時に相手の墓地のモンスター１体を対象にできる。その場合、さらに以下の効果を適用する。\n●対象のモンスターを自分フィールドに守備表示で特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9713&iid=1"
+  },
+  "Grapha, Dragon Lord of Dark World": {
+    "jpName": "暗黒界の龍神 グラファ",
+    "ruby": "あんこくかいのりゅうしん　グラファ",
+    "attribute": "闇属性",
+    "level": "レベル 8",
+    "race": "悪魔族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "2700",
+    "def": "1800",
+    "effectIcons": [],
+    "text": "①：このカードは「暗黒界の龍神 グラファ」以外の自分フィールドの「暗黒界」モンスター１体を持ち主の手札に戻し、墓地から特殊召喚できる。②：このカードが効果で手札から墓地へ捨てられた場合、相手フィールドのカード１枚を対象として発動する。その相手のカードを破壊する。相手の効果で捨てられた場合、さらに相手の手札をランダムに１枚選んで確認する。それがモンスターだった場合、そのモンスターを自分フィールドに特殊召喚できる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9712&iid=1"
   },
   "Carbonara Warrior": {
     "jpName": "カルボナーラ戦士",
@@ -2753,21 +2753,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "①：このカードが魔法＆罠ゾーンに存在する限り、お互いのフィールドにそれぞれ１種類の属性のモンスターしか表側表示で存在できない。お互いのプレイヤーは自身のフィールドの表側表示モンスターの属性が２種類以上の場合には１種類になるように墓地へ送らなければならない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7934&iid=1"
-  },
-  "Broww, Huntsman of Dark World": {
-    "jpName": "暗黒界の狩人 ブラウ",
-    "ruby": "あんこくかいのかりうど　ブラウ",
-    "attribute": "闇属性",
-    "level": "レベル 3",
-    "race": "悪魔族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1400",
-    "def": "800",
-    "effectIcons": [],
-    "text": "①：このカードが効果で手札から墓地へ捨てられた場合に発動する。自分はデッキから１枚ドローする。相手の効果で捨てられた場合、この効果でドローする枚数は２枚になる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6502&iid=1"
   },
   "Beiige, Vanguard of Dark World": {
     "jpName": "暗黒界の尖兵 ベージ",
@@ -2799,6 +2784,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードが戦闘で破壊され墓地へ送られた場合に発動する。デッキからレベル４以下の「暗黒界」モンスター１体を手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6506&iid=1"
   },
+  "Broww, Huntsman of Dark World": {
+    "jpName": "暗黒界の狩人 ブラウ",
+    "ruby": "あんこくかいのかりうど　ブラウ",
+    "attribute": "闇属性",
+    "level": "レベル 3",
+    "race": "悪魔族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1400",
+    "def": "800",
+    "effectIcons": [],
+    "text": "①：このカードが効果で手札から墓地へ捨てられた場合に発動する。自分はデッキから１枚ドローする。相手の効果で捨てられた場合、この効果でドローする枚数は２枚になる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6502&iid=1"
+  },
   "Killer Tomato": {
     "jpName": "キラー・トマト",
     "ruby": "キラー・トマト",
@@ -2814,6 +2814,28 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードが戦闘で破壊され墓地へ送られた時に発動できる。デッキから攻撃力１５００以下の闇属性モンスター１体を攻撃表示で特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4930&iid=1"
   },
+  "Dark World Dealings": {
+    "jpName": "暗黒界の取引",
+    "ruby": "あんこくかいのとりひき",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：お互いはそれぞれデッキから１枚ドローする。その後、ドローしたプレイヤーは自身の手札を１枚選んで捨てる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7002&iid=1"
+  },
+  "Card Destruction": {
+    "jpName": "手札抹殺",
+    "ruby": "てふだまっさつ",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：手札があるプレイヤーは、その手札を全て捨てる。その後、そのプレイヤーは自身が捨てた枚数分ドローする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4821&iid=1"
+  },
   "Gateway to Dark World": {
     "jpName": "暗黒界の門",
     "ruby": "あんこくかいのもん",
@@ -2827,17 +2849,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：フィールドの悪魔族モンスターの攻撃力・守備力は３００アップする。②：１ターンに１度、自分の墓地から悪魔族モンスター１体を除外して発動できる。手札から悪魔族モンスター１体を選んで捨てる。その後、自分はデッキから１枚ドローする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9715&iid=1"
   },
-  "Dark World Dealings": {
-    "jpName": "暗黒界の取引",
-    "ruby": "あんこくかいのとりひき",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "①：お互いはそれぞれデッキから１枚ドローする。その後、ドローしたプレイヤーは自身の手札を１枚選んで捨てる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7002&iid=1"
-  },
   "Dragged Down into the Grave": {
     "jpName": "墓穴の道連れ",
     "ruby": "はかあなのみちづれ",
@@ -2849,16 +2860,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：お互いは、それぞれ相手の手札を確認し、その中からカードを１枚選んで捨てる。その後、お互いはそれぞれデッキから１枚ドローする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5352&iid=1"
   },
-  "Card Destruction": {
-    "jpName": "手札抹殺",
-    "ruby": "てふだまっさつ",
+  "Upstart Goblin": {
+    "jpName": "成金ゴブリン",
+    "ruby": "なりきんゴブリン",
     "attribute": "魔法",
     "cardTypes": [
       "魔法"
     ],
     "effectIcons": [],
-    "text": "①：手札があるプレイヤーは、その手札を全て捨てる。その後、そのプレイヤーは自身が捨てた枚数分ドローする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4821&iid=1"
+    "text": "①：自分は１枚ドローする。その後、相手は１０００LP回復する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4895&iid=1"
   },
   "Scapegoat": {
     "jpName": "スケープ・ゴート",
@@ -2872,17 +2883,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "このカードを発動するターン、自分はこのカードの効果以外ではモンスターを召喚・反転召喚・特殊召喚できない。\n①：自分フィールドに「羊トークン」（獣族・地・星１・攻／守０）４体を守備表示で特殊召喚する。このトークンはA召喚のためにはリリースできない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4818&iid=1"
-  },
-  "Dark Deck-Destruction Virus": {
-    "jpName": "闇のデッキ破壊ウイルス",
-    "ruby": "やみのデッキはかいウイルス",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "①：自分フィールドの攻撃力２５００以上の闇属性モンスター１体をリリースし、カードの種類（魔法・罠）を宣言して発動できる。相手フィールドの魔法・罠カード、相手の手札、相手ターンで数えて３ターンの間に相手がドローしたカードを全て確認し、その内の宣言した種類のカードを全て破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7153&iid=1"
   },
   "Leviair the Sea Dragon": {
     "jpName": "虚空海竜リヴァイエール",
@@ -2900,63 +2900,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル３モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除き、自分か相手の除外状態のレベル４以下のモンスター１体を対象として発動できる。そのモンスターを自分フィールドに特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9660&iid=1"
   },
-  "Upstart Goblin": {
-    "jpName": "成金ゴブリン",
-    "ruby": "なりきんゴブリン",
-    "attribute": "魔法",
+  "Dark Deck-Destruction Virus": {
+    "jpName": "闇のデッキ破壊ウイルス",
+    "ruby": "やみのデッキはかいウイルス",
+    "attribute": "罠",
     "cardTypes": [
-      "魔法"
+      "罠"
     ],
     "effectIcons": [],
-    "text": "①：自分は１枚ドローする。その後、相手は１０００LP回復する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4895&iid=1"
-  },
-  "Machina Gearframe": {
-    "jpName": "マシンナーズ・ギアフレーム",
-    "ruby": "マシンナーズ・ギアフレーム",
-    "attribute": "地属性",
-    "level": "レベル 4",
-    "race": "機械族",
-    "cardTypes": [
-      "ユニオン",
-      "効果"
-    ],
-    "atk": "1800",
-    "def": "0",
-    "effectIcons": [],
-    "text": "①：このカードが召喚に成功した時に発動できる。デッキから「マシンナーズ・ギアフレーム」以外の「マシンナーズ」モンスター１体を手札に加える。②：１ターンに１度、以下の効果から１つを選択して発動できる。●自分フィールドの機械族モンスター１体を対象とし、このカードを装備カード扱いとしてそのモンスターに装備する。装備モンスターが戦闘・効果で破壊される場合、代わりにこのカードを破壊する。●装備されているこのカードを特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8693&iid=1"
-  },
-  "Blackwing - Gale the Whirlwind": {
-    "jpName": "BF－疾風のゲイル",
-    "ruby": "ブラックフェザー－しっぷうのゲイル",
-    "attribute": "闇属性",
-    "level": "レベル 3",
-    "race": "鳥獣族",
-    "cardTypes": [
-      "チューナー",
-      "効果"
-    ],
-    "atk": "1300",
-    "def": "400",
-    "effectIcons": [],
-    "text": "①：自分フィールドに「BF－疾風のゲイル」以外の「BF」モンスターが存在する場合、このカードは手札から特殊召喚できる。②：１ターンに１度、相手フィールドの表側表示モンスター１体を対象として発動できる。その相手モンスターの攻撃力・守備力を半分にする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8011&iid=1"
-  },
-  "Machina Fortress": {
-    "jpName": "マシンナーズ・フォートレス",
-    "ruby": "マシンナーズ・フォートレス",
-    "attribute": "地属性",
-    "level": "レベル 7",
-    "race": "機械族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "2500",
-    "def": "1600",
-    "effectIcons": [],
-    "text": "①：このカードはレベルの合計が８以上になるように手札の機械族モンスターを捨てて、手札・墓地から特殊召喚できる（自身を捨てた場合、墓地から特殊召喚する）。②：このカードがモンスターゾーンに存在する限り、このカードを対象として発動した相手モンスターの効果が適用される際に、相手の手札を確認し、その中からカード１枚を選んで捨てる。③：このカードが戦闘で破壊され墓地へ送られた場合、相手フィールドのカード１枚を対象として発動する。その相手のカードを破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8692&iid=1"
+    "text": "①：自分フィールドの攻撃力２５００以上の闇属性モンスター１体をリリースし、カードの種類（魔法・罠）を宣言して発動できる。相手フィールドの魔法・罠カード、相手の手札、相手ターンで数えて３ターンの間に相手がドローしたカードを全て確認し、その内の宣言した種類のカードを全て破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7153&iid=1"
   },
   "Vision HERO Trinity": {
     "jpName": "V・HERO トリニティー",
@@ -2974,6 +2927,53 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "「HERO」モンスター×３\n①：このカードは直接攻撃できない。\n②：このカードが融合召喚した時に適用する。このカードの攻撃力はターン終了時まで元々の攻撃力の倍になる。\n③：融合召喚したこのカードは１度のバトルフェイズ中に３回攻撃できる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9196&iid=1"
   },
+  "Machina Gearframe": {
+    "jpName": "マシンナーズ・ギアフレーム",
+    "ruby": "マシンナーズ・ギアフレーム",
+    "attribute": "地属性",
+    "level": "レベル 4",
+    "race": "機械族",
+    "cardTypes": [
+      "ユニオン",
+      "効果"
+    ],
+    "atk": "1800",
+    "def": "0",
+    "effectIcons": [],
+    "text": "①：このカードが召喚に成功した時に発動できる。デッキから「マシンナーズ・ギアフレーム」以外の「マシンナーズ」モンスター１体を手札に加える。②：１ターンに１度、以下の効果から１つを選択して発動できる。●自分フィールドの機械族モンスター１体を対象とし、このカードを装備カード扱いとしてそのモンスターに装備する。装備モンスターが戦闘・効果で破壊される場合、代わりにこのカードを破壊する。●装備されているこのカードを特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8693&iid=1"
+  },
+  "Machina Fortress": {
+    "jpName": "マシンナーズ・フォートレス",
+    "ruby": "マシンナーズ・フォートレス",
+    "attribute": "地属性",
+    "level": "レベル 7",
+    "race": "機械族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "2500",
+    "def": "1600",
+    "effectIcons": [],
+    "text": "①：このカードはレベルの合計が８以上になるように手札の機械族モンスターを捨てて、手札・墓地から特殊召喚できる（自身を捨てた場合、墓地から特殊召喚する）。②：このカードがモンスターゾーンに存在する限り、このカードを対象として発動した相手モンスターの効果が適用される際に、相手の手札を確認し、その中からカード１枚を選んで捨てる。③：このカードが戦闘で破壊され墓地へ送られた場合、相手フィールドのカード１枚を対象として発動する。その相手のカードを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8692&iid=1"
+  },
+  "Blackwing - Gale the Whirlwind": {
+    "jpName": "BF－疾風のゲイル",
+    "ruby": "ブラックフェザー－しっぷうのゲイル",
+    "attribute": "闇属性",
+    "level": "レベル 3",
+    "race": "鳥獣族",
+    "cardTypes": [
+      "チューナー",
+      "効果"
+    ],
+    "atk": "1300",
+    "def": "400",
+    "effectIcons": [],
+    "text": "①：自分フィールドに「BF－疾風のゲイル」以外の「BF」モンスターが存在する場合、このカードは手札から特殊召喚できる。②：１ターンに１度、相手フィールドの表側表示モンスター１体を対象として発動できる。その相手モンスターの攻撃力・守備力を半分にする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8011&iid=1"
+  },
   "Number 11: Big Eye": {
     "jpName": "No.11 ビッグ・アイ",
     "ruby": "ナンバーズ１１　ビッグ・アイ",
@@ -2989,19 +2989,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "レベル７モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除き、相手フィールドのモンスター１体を対象として発動できる（この効果を発動するターン、このカードは攻撃できない）。そのモンスターのコントロールを得る。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9861&iid=1"
-  },
-  "Call of the Haunted": {
-    "jpName": "リビングデッドの呼び声",
-    "ruby": "リビングデッドのよびごえ",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [
-      "永続"
-    ],
-    "text": "①：自分の墓地のモンスター１体を対象としてこのカードを発動できる。そのモンスターを攻撃表示で特殊召喚する。このカードがフィールドから離れる時にそのモンスターは破壊される。そのモンスターが破壊される時にこのカードは破壊される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4989&iid=1"
   },
   "Blackwing - Zephyros the Elite": {
     "jpName": "BF－精鋭のゼピュロス",
@@ -3034,16 +3021,18 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "「BF」チューナー＋チューナー以外のモンスター１体以上\n①：このカードは戦闘では破壊されず、このカードの戦闘で発生する自分への戦闘ダメージは０になる。②：このカードがモンスターを攻撃したダメージステップ終了時に発動できる。そのモンスターに楔カウンターを１つ置く（最大１つまで）。③：相手フィールドの楔カウンターを全て取り除いて発動できる。楔カウンターが置かれていた全てのモンスターの攻撃力・守備力をターン終了時まで０にする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8036&iid=1"
   },
-  "Phoenix Wing Wind Blast": {
-    "jpName": "鳳翼の爆風",
-    "ruby": "ほうよくのばくふう",
+  "Call of the Haunted": {
+    "jpName": "リビングデッドの呼び声",
+    "ruby": "リビングデッドのよびごえ",
     "attribute": "罠",
     "cardTypes": [
       "罠"
     ],
-    "effectIcons": [],
-    "text": "①：手札を１枚捨て、相手フィールドのカード１枚を対象として発動できる。その相手のカードを持ち主のデッキの一番上に戻す。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6279&iid=1"
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "①：自分の墓地のモンスター１体を対象としてこのカードを発動できる。そのモンスターを攻撃表示で特殊召喚する。このカードがフィールドから離れる時にそのモンスターは破壊される。そのモンスターが破壊される時にこのカードは破壊される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4989&iid=1"
   },
   "R-Righteous Justice": {
     "jpName": "R－ライトジャスティス",
@@ -3055,6 +3044,19 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：自分フィールドの「E・HERO」カードの数だけ、フィールドの魔法・罠カードを選んで破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6673&iid=1"
+  },
+  "Future Fusion": {
+    "jpName": "未来融合－フューチャー・フュージョン",
+    "ruby": "みらいゆうごう－フューチャー・フュージョン",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "①：このカードの発動後１回目の自分スタンバイフェイズに発動する。EXデッキの融合モンスター１体を相手に見せ、そのモンスターによって決められた融合素材モンスターをデッキから墓地へ送る。\n②：このカードの発動後２回目の自分スタンバイフェイズに発動する。このカードの①の効果で見せたモンスターと同名の融合モンスター１体を融合召喚する。このカードがフィールドから離れる時にそのモンスターは破壊される。そのモンスターが破壊される時にこのカードは破壊される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6782&iid=1"
   },
   "D.D. Assailant": {
     "jpName": "D.D.アサイラント",
@@ -3071,32 +3073,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードが相手モンスターとの戦闘で破壊されたダメージ計算後に発動する。その戦闘を行ったそれぞれのモンスターを除外する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5932&iid=1"
   },
-  "Future Fusion": {
-    "jpName": "未来融合－フューチャー・フュージョン",
-    "ruby": "みらいゆうごう－フューチャー・フュージョン",
-    "attribute": "魔法",
+  "Phoenix Wing Wind Blast": {
+    "jpName": "鳳翼の爆風",
+    "ruby": "ほうよくのばくふう",
+    "attribute": "罠",
     "cardTypes": [
-      "魔法"
+      "罠"
     ],
-    "effectIcons": [
-      "永続"
-    ],
-    "text": "①：このカードの発動後１回目の自分スタンバイフェイズに発動する。EXデッキの融合モンスター１体を相手に見せ、そのモンスターによって決められた融合素材モンスターをデッキから墓地へ送る。\n②：このカードの発動後２回目の自分スタンバイフェイズに発動する。このカードの①の効果で見せたモンスターと同名の融合モンスター１体を融合召喚する。このカードがフィールドから離れる時にそのモンスターは破壊される。そのモンスターが破壊される時にこのカードは破壊される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6782&iid=1"
-  },
-  "Hand of the Six Samurai": {
-    "jpName": "Hand of the Six Samurai",
-    "attribute": "FIRE",
-    "level": "レベル 3",
-    "race": "Warrior",
-    "cardTypes": [
-      "Effect Monster"
-    ],
-    "atk": "1600",
-    "def": "1000",
     "effectIcons": [],
-    "text": "If you control another \"Six Samurai\" monster: You can Tribute 1 \"Six Samurai\" monster, then target 1 monster on the field; destroy that target.",
-    "url": "https://ygoprodeck.com/card/hand-of-the-six-samurai-6620"
+    "text": "①：手札を１枚捨て、相手フィールドのカード１枚を対象として発動できる。その相手のカードを持ち主のデッキの一番上に戻す。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6279&iid=1"
   },
   "Enishi, Shien's Chancellor": {
     "jpName": "紫炎の老中 エニシ",
@@ -3114,6 +3100,31 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカードは通常召喚できない。自分の墓地の「六武衆」と名のついたモンスター２体をゲームから除外した場合のみ特殊召喚できる。１ターンに１度、フィールド上に表側表示で存在するモンスター１体を選択して破壊できる。この効果を発動するターン、このカードは攻撃宣言できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7297&iid=1"
   },
+  "Hand of the Six Samurai": {
+    "jpName": "Hand of the Six Samurai",
+    "attribute": "FIRE",
+    "level": "レベル 3",
+    "race": "Warrior",
+    "cardTypes": [
+      "Effect Monster"
+    ],
+    "atk": "1600",
+    "def": "1000",
+    "effectIcons": [],
+    "text": "If you control another \"Six Samurai\" monster: You can Tribute 1 \"Six Samurai\" monster, then target 1 monster on the field; destroy that target.",
+    "url": "https://ygoprodeck.com/card/hand-of-the-six-samurai-6620"
+  },
+  "Return from the Different Dimension": {
+    "jpName": "異次元からの帰還",
+    "ruby": "いじげんからのきかん",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "ライフポイントを半分払って発動できる。ゲームから除外されている自分のモンスターを可能な限り自分フィールド上に特殊召喚する。この効果で特殊召喚したモンスターはエンドフェイズ時にゲームから除外される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6078&iid=1"
+  },
   "Musakani Magatama": {
     "jpName": "六尺瓊勾玉",
     "ruby": "むさかにのまがたま",
@@ -3127,16 +3138,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：自分フィールドに「六武衆」モンスターが存在し、カードを破壊するモンスターの効果・魔法・罠カードを相手が発動した時に発動できる。その発動を無効にし破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9365&iid=1"
   },
-  "Return from the Different Dimension": {
-    "jpName": "異次元からの帰還",
-    "ruby": "いじげんからのきかん",
-    "attribute": "罠",
+  "Colossal Fighter": {
+    "jpName": "ギガンテック・ファイター",
+    "ruby": "ギガンテック・ファイター",
+    "attribute": "闇属性",
+    "level": "レベル 8",
+    "race": "戦士族",
     "cardTypes": [
-      "罠"
+      "シンクロ",
+      "効果"
     ],
+    "atk": "2800",
+    "def": "1000",
     "effectIcons": [],
-    "text": "ライフポイントを半分払って発動できる。ゲームから除外されている自分のモンスターを可能な限り自分フィールド上に特殊召喚する。この効果で特殊召喚したモンスターはエンドフェイズ時にゲームから除外される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6078&iid=1"
+    "text": "チューナー＋チューナー以外のモンスター１体以上\nこのカードの攻撃力は、お互いの墓地の戦士族モンスターの数×１００ポイントアップする。このカードが戦闘によって破壊され墓地へ送られた時、自分または相手の墓地の戦士族モンスター１体を選択し、自分フィールド上に特殊召喚できる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7698&iid=1"
   },
   "Mist Wurm": {
     "jpName": "ミスト・ウォーム",
@@ -3185,22 +3201,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "チューナー＋チューナー以外のモンスター１体以上\n自分のエンドフェイズ時、自分フィールド上のサイキック族モンスター１体につき、自分は６００ライフポイント回復する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7737&iid=1"
   },
-  "Colossal Fighter": {
-    "jpName": "ギガンテック・ファイター",
-    "ruby": "ギガンテック・ファイター",
-    "attribute": "闇属性",
-    "level": "レベル 8",
-    "race": "戦士族",
-    "cardTypes": [
-      "シンクロ",
-      "効果"
-    ],
-    "atk": "2800",
-    "def": "1000",
-    "effectIcons": [],
-    "text": "チューナー＋チューナー以外のモンスター１体以上\nこのカードの攻撃力は、お互いの墓地の戦士族モンスターの数×１００ポイントアップする。このカードが戦闘によって破壊され墓地へ送られた時、自分または相手の墓地の戦士族モンスター１体を選択し、自分フィールド上に特殊召喚できる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7698&iid=1"
-  },
   "Nobleman of Crossout": {
     "jpName": "抹殺の使徒",
     "ruby": "まっさつのしと",
@@ -3228,20 +3228,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "チューナー＋チューナー以外のモンスター１体以上\nこのカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：自分メインフェイズに発動できる。手札からレベル４以下のモンスター１体を特殊召喚する。この効果を発動するターン、自分はバトルフェイズを行えない。②：自分メインフェイズに発動できる。フィールドゾーンのカードを全て破壊し、自分は１０００LP回復する。その後、破壊したカードとはカード名が異なるフィールド魔法カード１枚をデッキから手札に加える事ができる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8090&iid=1"
   },
-  "Swap Frog": {
-    "jpName": "Swap Frog",
-    "attribute": "WATER",
-    "level": "レベル 2",
-    "race": "Aqua",
-    "cardTypes": [
-      "Effect Monster"
-    ],
-    "atk": "1000",
-    "def": "500",
-    "effectIcons": [],
-    "text": "You can Special Summon this card (from your hand) by discarding 1 other WATER monster. When this card is Summoned: You can send 1 Level 2 or lower WATER Aqua monster from your Deck or face-up field to the GY. Once per turn: You can return 1 monster you control to the hand; you can Normal Summon 1 \"Frog\" monster during your Main Phase this turn, except \"Swap Frog\", in addition to your Normal Summon/Set. (You can only gain this effect once per turn.)",
-    "url": "https://ygoprodeck.com/card/swap-frog-774"
-  },
   "Superancient Deepsea King Coelacanth": {
     "jpName": "Superancient Deepsea King Coelacanth",
     "attribute": "WATER",
@@ -3255,6 +3241,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "Once per turn: You can discard 1 card; Special Summon as many Level 4 or lower Fish-Type monsters as possible from your Deck, but they cannot declare an attack and their effects are negated. During either player's turn, when this face-up card on the field is targeted by a card effect: You can Tribute 1 other Fish-Type monster; negate the activation, and if you do, destroy that card.",
     "url": "https://ygoprodeck.com/card/superancient-deepsea-king-coelacanth-7390"
+  },
+  "Swap Frog": {
+    "jpName": "Swap Frog",
+    "attribute": "WATER",
+    "level": "レベル 2",
+    "race": "Aqua",
+    "cardTypes": [
+      "Effect Monster"
+    ],
+    "atk": "1000",
+    "def": "500",
+    "effectIcons": [],
+    "text": "You can Special Summon this card (from your hand) by discarding 1 other WATER monster. When this card is Summoned: You can send 1 Level 2 or lower WATER Aqua monster from your Deck or face-up field to the GY. Once per turn: You can return 1 monster you control to the hand; you can Normal Summon 1 \"Frog\" monster during your Main Phase this turn, except \"Swap Frog\", in addition to your Normal Summon/Set. (You can only gain this effect once per turn.)",
+    "url": "https://ygoprodeck.com/card/swap-frog-774"
   },
   "Treeborn Frog": {
     "jpName": "黄泉ガエル",
@@ -3286,20 +3286,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカードが戦闘で破壊される以外の方法でフィールド上から墓地へ送られた時、自分フィールド上に「オイスタートークン」（魚族・水・星１・攻／守０）１体を特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7663&iid=1"
   },
-  "Dupe Frog": {
-    "jpName": "Dupe Frog",
-    "attribute": "WATER",
-    "level": "レベル 2",
-    "race": "Aqua",
-    "cardTypes": [
-      "Effect Monster"
-    ],
-    "atk": "100",
-    "def": "2000",
-    "effectIcons": [],
-    "text": "This card's name becomes \"Des Frog\" while it is on the field. Monsters your opponent controls cannot target monsters for attacks, except this one. When this card is sent from the field to the Graveyard: You can add 1 \"Frog\" monster from your Deck or Graveyard to your hand, except \"Dupe Frog\".",
-    "url": "https://ygoprodeck.com/card/dupe-frog-3942"
-  },
   "Fishborg Blaster": {
     "jpName": "Fishborg Blaster",
     "attribute": "WATER",
@@ -3313,6 +3299,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "If you control a face-up Level 3 or lower WATER monster: You can discard 1 card; Special Summon this card from your Graveyard. If this card is used as a Synchro Material Monster, all other Synchro Material Monsters must be WATER.",
     "url": "https://ygoprodeck.com/card/fishborg-blaster-7773"
+  },
+  "Dupe Frog": {
+    "jpName": "Dupe Frog",
+    "attribute": "WATER",
+    "level": "レベル 2",
+    "race": "Aqua",
+    "cardTypes": [
+      "Effect Monster"
+    ],
+    "atk": "100",
+    "def": "2000",
+    "effectIcons": [],
+    "text": "This card's name becomes \"Des Frog\" while it is on the field. Monsters your opponent controls cannot target monsters for attacks, except this one. When this card is sent from the field to the Graveyard: You can add 1 \"Frog\" monster from your Deck or Graveyard to your hand, except \"Dupe Frog\".",
+    "url": "https://ygoprodeck.com/card/dupe-frog-3942"
   },
   "Ronintoadin": {
     "jpName": "Ronintoadin",
@@ -3328,6 +3328,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "Cannot be used as a Synchro Material. This card's name becomes \"Des Frog\" while it is on the field. If this card is in your Graveyard: You can banish 1 \"Frog\" monster from your Graveyard; Special Summon this card.",
     "url": "https://ygoprodeck.com/card/ronintoadin-116"
   },
+  "Moray of Greed": {
+    "jpName": "強欲なウツボ",
+    "ruby": "ごうよくなウツボ",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：手札から水属性モンスター２体をデッキに戻してシャッフルする。その後、自分は３枚ドローする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8493&iid=1"
+  },
   "Enemy Controller": {
     "jpName": "エネミーコントローラー",
     "ruby": "エネミーコントローラー",
@@ -3340,17 +3351,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "①：以下の効果から１つを選択して発動できる。\n●相手フィールドの表側表示モンスター１体を対象として発動できる。その相手の表側表示モンスターの表示形式を変更する。\n●自分フィールドのモンスター１体をリリースし、相手フィールドの表側表示モンスター１体を対象として発動できる。その表側表示モンスターのコントロールをエンドフェイズまで得る。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5505&iid=1"
-  },
-  "Moray of Greed": {
-    "jpName": "強欲なウツボ",
-    "ruby": "ごうよくなウツボ",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "①：手札から水属性モンスター２体をデッキに戻してシャッフルする。その後、自分は３枚ドローする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8493&iid=1"
   },
   "Light and Darkness Dragon": {
     "jpName": "Light and Darkness Dragon",
@@ -3365,6 +3365,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "Cannot be Special Summoned. While face-up on the field, this card is also DARK-Attribute. Once per Chain, during either player's turn, when a Spell Card, Trap Card, or monster effect is activated: This card loses exactly 500 ATK and DEF and that activation is negated. When this card is destroyed and sent to the Graveyard: Target 1 monster in your Graveyard (if possible); destroy all cards you control, also Special Summon that monster (if any).",
     "url": "https://ygoprodeck.com/card/light-and-darkness-dragon-4034"
+  },
+  "Gold Sarcophagus": {
+    "jpName": "封印の黄金櫃",
+    "ruby": "ふういんのおうごんひつ",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：デッキからカード１枚を選んで除外する。このカードの発動後２回目の自分スタンバイフェイズに、この効果で除外されているカードを手札に加える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6161&iid=1"
   },
   "Red Dragon Archfiend": {
     "jpName": "レッド・デーモンズ・ドラゴン",
@@ -3381,17 +3392,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "チューナー＋チューナー以外のモンスター１体以上\n①：このカードが相手の守備表示モンスターに攻撃を行ったダメージ計算後に発動する。相手フィールドの守備表示モンスターを全て破壊する。\n②：自分エンドフェイズに発動する。このカードがフィールドに表側表示で存在する場合、このターン攻撃宣言をしていない自分フィールドの他のモンスターを全て破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7735&iid=1"
-  },
-  "Gold Sarcophagus": {
-    "jpName": "封印の黄金櫃",
-    "ruby": "ふういんのおうごんひつ",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "①：デッキからカード１枚を選んで除外する。このカードの発動後２回目の自分スタンバイフェイズに、この効果で除外されているカードを手札に加える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6161&iid=1"
   },
   "Shooting Star Dragon": {
     "jpName": "スターダスト・ドラゴン／バスター",
@@ -3544,22 +3544,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "This card cannot be destroyed by battle. During each of your opponent's Standby Phases: You take 1000 damage. You must control this card in face-up Defense Position to activate and to resolve this effect.",
     "url": "https://ygoprodeck.com/card/x-saber-pashuul-1984"
   },
-  "X-Saber Urbellum": {
-    "jpName": "X－セイバー ウルベルム",
-    "ruby": "エックス－セイバー　ウルベルム",
-    "attribute": "地属性",
-    "level": "レベル 7",
-    "race": "戦士族",
-    "cardTypes": [
-      "シンクロ",
-      "効果"
-    ],
-    "atk": "2200",
-    "def": "1300",
-    "effectIcons": [],
-    "text": "チューナー＋チューナー以外のモンスター１体以上\n相手の手札が４枚以上の場合、このカードが相手ライフに戦闘ダメージを与えた時、相手の手札をランダムに１枚選んで持ち主のデッキの一番上に戻す。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7551&iid=1"
-  },
   "XX-Saber Hyunlei": {
     "jpName": "XX－セイバー ヒュンレイ",
     "ruby": "ダブルエックス－セイバー　ヒュンレイ",
@@ -3576,15 +3560,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "チューナー＋チューナー以外の「X－セイバー」モンスター１体以上\n①：このカードがS召喚した時、フィールドの魔法・罠カードを３枚まで対象として発動できる。そのカードを破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8655&iid=1"
   },
-  "Gottoms' Emergency Call": {
-    "jpName": "Gottoms' Emergency Call",
-    "race": "Normal",
+  "X-Saber Urbellum": {
+    "jpName": "X－セイバー ウルベルム",
+    "ruby": "エックス－セイバー　ウルベルム",
+    "attribute": "地属性",
+    "level": "レベル 7",
+    "race": "戦士族",
     "cardTypes": [
-      "Normal Trap"
+      "シンクロ",
+      "効果"
     ],
+    "atk": "2200",
+    "def": "1300",
     "effectIcons": [],
-    "text": "If a face-up \"X-Saber\" monster is on the field: Target 2 \"X-Saber\" monsters in any Graveyard; Special Summon both to your side of the field.",
-    "url": "https://ygoprodeck.com/card/gottoms-emergency-call-1158"
+    "text": "チューナー＋チューナー以外のモンスター１体以上\n相手の手札が４枚以上の場合、このカードが相手ライフに戦闘ダメージを与えた時、相手の手札をランダムに１枚選んで持ち主のデッキの一番上に戻す。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7551&iid=1"
   },
   "Super-Nimble Mega Hamster": {
     "jpName": "Super-Nimble Mega Hamster",
@@ -3599,6 +3589,31 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "FLIP: You can Special Summon 1 Level 3 or lower Beast-Type monster from your Deck in face-down Defense Position.",
     "url": "https://ygoprodeck.com/card/super-nimble-mega-hamster-459"
+  },
+  "Gottoms' Emergency Call": {
+    "jpName": "Gottoms' Emergency Call",
+    "race": "Normal",
+    "cardTypes": [
+      "Normal Trap"
+    ],
+    "effectIcons": [],
+    "text": "If a face-up \"X-Saber\" monster is on the field: Target 2 \"X-Saber\" monsters in any Graveyard; Special Summon both to your side of the field.",
+    "url": "https://ygoprodeck.com/card/gottoms-emergency-call-1158"
+  },
+  "Kinetic Soldier": {
+    "jpName": "サイファー・スカウター",
+    "ruby": "サイファー・スカウター",
+    "attribute": "地属性",
+    "level": "レベル 3",
+    "race": "機械族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1350",
+    "def": "1800",
+    "effectIcons": [],
+    "text": "このカードが戦士族モンスターと戦闘を行うダメージ計算時に発動する。このカードの攻撃力・守備力は、そのダメージ計算時のみ２０００ポイントアップする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5034&iid=1"
   },
   "XX-Saber Gottoms": {
     "jpName": "XX－セイバー ガトムズ",
@@ -3616,31 +3631,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "チューナー＋地属性モンスター１体以上\n①：自分フィールドの「X－セイバー」モンスター１体をリリースして発動できる。相手の手札をランダムに１枚捨てる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8334&iid=1"
   },
-  "Kinetic Soldier": {
-    "jpName": "サイファー・スカウター",
-    "ruby": "サイファー・スカウター",
-    "attribute": "地属性",
-    "level": "レベル 3",
-    "race": "機械族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1350",
-    "def": "1800",
-    "effectIcons": [],
-    "text": "このカードが戦士族モンスターと戦闘を行うダメージ計算時に発動する。このカードの攻撃力・守備力は、そのダメージ計算時のみ２０００ポイントアップする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5034&iid=1"
-  },
-  "Shadow-Imprisoning Mirror": {
-    "jpName": "Shadow-Imprisoning Mirror",
-    "race": "Continuous",
-    "cardTypes": [
-      "Continuous Trap"
-    ],
-    "effectIcons": [],
-    "text": "Negate all DARK monster effects activated on the field or in the Graveyard.",
-    "url": "https://ygoprodeck.com/card/shadow-imprisoning-mirror-8282"
-  },
   "Maxx \"C\"": {
     "jpName": "Maxx \"C\"",
     "attribute": "EARTH",
@@ -3655,21 +3645,15 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "During either player's turn: You can send this card from your hand to the Graveyard; this turn, each time your opponent Special Summons a monster(s), immediately draw 1 card. You can only use 1 \"Maxx \"C\"\" per turn.",
     "url": "https://ygoprodeck.com/card/maxx-c-2021"
   },
-  "Dragunity Aklys": {
-    "jpName": "ドラグニティ－アキュリス",
-    "ruby": "ドラグニティ－アキュリス",
-    "attribute": "風属性",
-    "level": "レベル 2",
-    "race": "ドラゴン族",
+  "Shadow-Imprisoning Mirror": {
+    "jpName": "Shadow-Imprisoning Mirror",
+    "race": "Continuous",
     "cardTypes": [
-      "チューナー",
-      "効果"
+      "Continuous Trap"
     ],
-    "atk": "1000",
-    "def": "800",
     "effectIcons": [],
-    "text": "①：このカードが召喚に成功した時に発動できる。手札から「ドラグニティ」モンスター１体を特殊召喚し、その後、自分フィールドの表側表示のこのカードを装備カード扱いとしてその特殊召喚したモンスターに装備する。②：モンスターに装備されているこのカードが墓地へ送られた場合、フィールドのカード１枚を対象として発動する。そのカードを破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9048&iid=1"
+    "text": "Negate all DARK monster effects activated on the field or in the Graveyard.",
+    "url": "https://ygoprodeck.com/card/shadow-imprisoning-mirror-8282"
   },
   "Dragunity Dux": {
     "jpName": "ドラグニティ－ドゥクス",
@@ -3702,6 +3686,22 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードが装備されている場合、１ターンに１度、自分メインフェイズに発動できる。このカードを特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8392&iid=1"
   },
+  "Dragunity Aklys": {
+    "jpName": "ドラグニティ－アキュリス",
+    "ruby": "ドラグニティ－アキュリス",
+    "attribute": "風属性",
+    "level": "レベル 2",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "チューナー",
+      "効果"
+    ],
+    "atk": "1000",
+    "def": "800",
+    "effectIcons": [],
+    "text": "①：このカードが召喚に成功した時に発動できる。手札から「ドラグニティ」モンスター１体を特殊召喚し、その後、自分フィールドの表側表示のこのカードを装備カード扱いとしてその特殊召喚したモンスターに装備する。②：モンスターに装備されているこのカードが墓地へ送られた場合、フィールドのカード１枚を対象として発動する。そのカードを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9048&iid=1"
+  },
   "Dragunity Legionnaire": {
     "jpName": "Dragunity Legionnaire",
     "attribute": "WIND",
@@ -3727,16 +3727,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：デッキからフィールド魔法カード１枚を手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5537&iid=1"
   },
-  "Dragon Ravine": {
-    "jpName": "Dragon Ravine",
-    "race": "Field",
-    "cardTypes": [
-      "Field Spell"
-    ],
-    "effectIcons": [],
-    "text": "Once per turn: You can discard 1 card, then activate 1 of these effects;\r\n● Add 1 Level 4 or lower \"Dragunity\" monster from your Deck to your hand.\r\n● Send 1 Dragon monster from your Deck to the GY.",
-    "url": "https://ygoprodeck.com/card/dragon-ravine-5265"
-  },
   "Cards of Consonance": {
     "jpName": "Cards of Consonance",
     "race": "Normal",
@@ -3746,6 +3736,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "Discard 1 Dragon Tuner with 1000 or less ATK; draw 2 cards.",
     "url": "https://ygoprodeck.com/card/cards-of-consonance-3363"
+  },
+  "Dragon Ravine": {
+    "jpName": "Dragon Ravine",
+    "race": "Field",
+    "cardTypes": [
+      "Field Spell"
+    ],
+    "effectIcons": [],
+    "text": "Once per turn: You can discard 1 card, then activate 1 of these effects;\r\n● Add 1 Level 4 or lower \"Dragunity\" monster from your Deck to your hand.\r\n● Send 1 Dragon monster from your Deck to the GY.",
+    "url": "https://ygoprodeck.com/card/dragon-ravine-5265"
   },
   "Dragunity Knight - Vajrayana": {
     "jpName": "Dragunity Knight - Vajrayana",
@@ -3817,20 +3817,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "1 Dragon-Type Tuner + 1 or more non-Tuner Dragon-Type monsters\nMust be Synchro Summoned, and cannot be Special Summoned by other ways. When this card is Synchro Summoned: You can target up to 2 other cards you control; destroy those targets, and if you do, for each destroyed card, this card gains 1 additional attack during each Battle Phase this turn.",
     "url": "https://ygoprodeck.com/card/trident-dragion-3341"
   },
-  "Caius the Shadow Monarch": {
-    "jpName": "Caius the Shadow Monarch",
-    "attribute": "DARK",
-    "level": "レベル 6",
-    "race": "Fiend",
-    "cardTypes": [
-      "Effect Monster"
-    ],
-    "atk": "2400",
-    "def": "1000",
-    "effectIcons": [],
-    "text": "If this card is Tribute Summoned: Target 1 card on the field; banish that target, and if you do, inflict 1000 damage to your opponent if it is a DARK monster.",
-    "url": "https://ygoprodeck.com/card/caius-the-shadow-monarch-823"
-  },
   "Reborn Tengu": {
     "jpName": "Reborn Tengu",
     "attribute": "WIND",
@@ -3844,6 +3830,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "If this face-up card leaves the field: Special Summon 1 \"Reborn Tengu\" from your Deck.",
     "url": "https://ygoprodeck.com/card/reborn-tengu-868"
+  },
+  "Caius the Shadow Monarch": {
+    "jpName": "Caius the Shadow Monarch",
+    "attribute": "DARK",
+    "level": "レベル 6",
+    "race": "Fiend",
+    "cardTypes": [
+      "Effect Monster"
+    ],
+    "atk": "2400",
+    "def": "1000",
+    "effectIcons": [],
+    "text": "If this card is Tribute Summoned: Target 1 card on the field; banish that target, and if you do, inflict 1000 damage to your opponent if it is a DARK monster.",
+    "url": "https://ygoprodeck.com/card/caius-the-shadow-monarch-823"
   },
   "Lonefire Blossom": {
     "jpName": "Lonefire Blossom",
@@ -3872,22 +3872,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "1 Tuner + 1 or more non-Tuner Machine-Type monsters\nWhen this card is Synchro Summoned: You can Special Summon 1 \"Karakuri\" monster from your Deck. Once per turn, when the battle position of a face-up \"Karakuri\" monster you control is changed (and remains face-up): Draw 1 card.",
     "url": "https://ygoprodeck.com/card/karakuri-steel-shogun-mdl-00x-bureido-5627"
-  },
-  "Debris Dragon": {
-    "jpName": "デブリ・ドラゴン",
-    "ruby": "デブリ・ドラゴン",
-    "attribute": "風属性",
-    "level": "レベル 4",
-    "race": "ドラゴン族",
-    "cardTypes": [
-      "チューナー",
-      "効果"
-    ],
-    "atk": "1000",
-    "def": "2000",
-    "effectIcons": [],
-    "text": "このカードをS素材とする場合、ドラゴン族モンスターのS召喚にしか使用できず、他のS素材モンスターは全てレベル４以外のモンスターでなければならない。①：このカードが召喚に成功した時、自分の墓地の攻撃力５００以下のモンスター１体を対象として発動できる。そのモンスターを攻撃表示で特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8005&iid=1"
   },
   "Limit Reverse": {
     "jpName": "リミット・リバース",
@@ -3918,6 +3902,22 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカード名の効果はデュエル中に１度しか使用できない。①：このカードが墓地に存在する場合、自分の墓地からこのカード以外の植物族モンスター１体を除外して発動できる。このカードを特殊召喚する。この効果で特殊召喚したこのカードのレベルは除外したモンスターのレベル分だけ上がる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8795&iid=1"
   },
+  "Debris Dragon": {
+    "jpName": "デブリ・ドラゴン",
+    "ruby": "デブリ・ドラゴン",
+    "attribute": "風属性",
+    "level": "レベル 4",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "チューナー",
+      "効果"
+    ],
+    "atk": "1000",
+    "def": "2000",
+    "effectIcons": [],
+    "text": "このカードをS素材とする場合、ドラゴン族モンスターのS召喚にしか使用できず、他のS素材モンスターは全てレベル４以外のモンスターでなければならない。①：このカードが召喚に成功した時、自分の墓地の攻撃力５００以下のモンスター１体を対象として発動できる。そのモンスターを攻撃表示で特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8005&iid=1"
+  },
   "Iron Chain Dragon": {
     "jpName": "Iron Chain Dragon",
     "attribute": "EARTH",
@@ -3931,21 +3931,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "1 Tuner + 1 or more non-Tuner monsters\nYou can remove from play all \"Iron Chain\" monsters from your Graveyard to have this card gain 200 ATK for each card removed, until the End Phase. When this card inflicts Battle Damage to your opponent, send the top 3 cards of your opponent's Deck to the Graveyard.",
     "url": "https://ygoprodeck.com/card/iron-chain-dragon-1714"
-  },
-  "Infernity Necromancer": {
-    "jpName": "インフェルニティ・ネクロマンサー",
-    "ruby": "インフェルニティ・ネクロマンサー",
-    "attribute": "闇属性",
-    "level": "レベル 3",
-    "race": "悪魔族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "0",
-    "def": "2000",
-    "effectIcons": [],
-    "text": "①：このカードが召喚した場合に発動する。このカードを守備表示にする。\n②：１ターンに１度、自分の手札が０枚の場合、「インフェルニティ・ネクロマンサー」以外の自分の墓地の「インフェルニティ」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8443&iid=1"
   },
   "Infernity Beetle": {
     "jpName": "インフェルニティ・ビートル",
@@ -3962,6 +3947,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "自分の手札が０枚の場合、このカードをリリースする事で、デッキから「インフェルニティ・ビートル」を２体まで特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8790&iid=1"
+  },
+  "Infernity Necromancer": {
+    "jpName": "インフェルニティ・ネクロマンサー",
+    "ruby": "インフェルニティ・ネクロマンサー",
+    "attribute": "闇属性",
+    "level": "レベル 3",
+    "race": "悪魔族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "0",
+    "def": "2000",
+    "effectIcons": [],
+    "text": "①：このカードが召喚した場合に発動する。このカードを守備表示にする。\n②：１ターンに１度、自分の手札が０枚の場合、「インフェルニティ・ネクロマンサー」以外の自分の墓地の「インフェルニティ」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8443&iid=1"
   },
   "Infernity Archfiend": {
     "jpName": "Infernity Archfiend",
@@ -4005,6 +4005,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "When this card is Summoned: You can send 1 DARK monster from your Deck to the GY.",
     "url": "https://ygoprodeck.com/card/armageddon-knight-2458"
   },
+  "Stygian Street Patrol": {
+    "jpName": "Stygian Street Patrol",
+    "attribute": "DARK",
+    "level": "レベル 4",
+    "race": "Fiend",
+    "cardTypes": [
+      "Effect Monster"
+    ],
+    "atk": "1600",
+    "def": "1200",
+    "effectIcons": [],
+    "text": "If this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to the original Level of that monster in the GY x 100. You can banish this card from your GY; Special Summon 1 Fiend monster with 2000 or less ATK from your hand.",
+    "url": "https://ygoprodeck.com/card/stygian-street-patrol-1160"
+  },
   "Infernity Mirage": {
     "jpName": "インフェルニティ・ミラージュ",
     "ruby": "インフェルニティ・ミラージュ",
@@ -4019,20 +4033,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "このカードは墓地からの特殊召喚はできない。自分の手札が０枚の場合、このカードをリリースし、自分の墓地の「インフェルニティ」と名のついたモンスター２体を選択して発動できる。選択したモンスターを特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8788&iid=1"
-  },
-  "Stygian Street Patrol": {
-    "jpName": "Stygian Street Patrol",
-    "attribute": "DARK",
-    "level": "レベル 4",
-    "race": "Fiend",
-    "cardTypes": [
-      "Effect Monster"
-    ],
-    "atk": "1600",
-    "def": "1200",
-    "effectIcons": [],
-    "text": "If this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to the original Level of that monster in the GY x 100. You can banish this card from your GY; Special Summon 1 Fiend monster with 2000 or less ATK from your hand.",
-    "url": "https://ygoprodeck.com/card/stygian-street-patrol-1160"
   },
   "Dark Grepher": {
     "jpName": "Dark Grepher",
@@ -4058,30 +4058,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "Target 1 DARK monster with 1500 or less ATK in your GY; add that target to your hand.",
     "url": "https://ygoprodeck.com/card/dark-eruption-62"
   },
-  "Mystic Tomato": {
-    "jpName": "Mystic Tomato",
-    "attribute": "DARK",
-    "level": "レベル 4",
-    "race": "Plant",
-    "cardTypes": [
-      "Effect Monster"
-    ],
-    "atk": "1400",
-    "def": "1100",
-    "effectIcons": [],
-    "text": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 DARK monster with 1500 or less ATK from your Deck, in face-up Attack Position.",
-    "url": "https://ygoprodeck.com/card/mystic-tomato-6969"
-  },
-  "Infernity Launcher": {
-    "jpName": "Infernity Launcher",
-    "race": "Continuous",
-    "cardTypes": [
-      "Continuous Spell"
-    ],
-    "effectIcons": [],
-    "text": "Once per turn: You can send 1 \"Infernity\" monster from your hand to the Graveyard. You can send this card to the Graveyard, then target up to 2 \"Infernity\" monsters in your Graveyard; Special Summon them. You must have no cards in your hand to activate and to resolve this effect.",
-    "url": "https://ygoprodeck.com/card/infernity-launcher-5623"
-  },
   "Infernity Avenger": {
     "jpName": "Infernity Avenger",
     "attribute": "DARK",
@@ -4096,16 +4072,29 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "When a monster you control, except \"Infernity Avenger\", is destroyed by battle with an opponent's monster and sent to the Graveyard, while you have no cards in your hand, you can Special Summon this card from your Graveyard. In that case, the Level of this card is equal to the Level of your destroyed monster.",
     "url": "https://ygoprodeck.com/card/infernity-avenger-7163"
   },
-  "Infernity Inferno": {
-    "jpName": "インフェルニティ・インフェルノ",
-    "ruby": "インフェルニティ・インフェルノ",
-    "attribute": "罠",
+  "Infernity Launcher": {
+    "jpName": "Infernity Launcher",
+    "race": "Continuous",
     "cardTypes": [
-      "罠"
+      "Continuous Spell"
     ],
     "effectIcons": [],
-    "text": "自分の手札を２枚まで捨てる。その後、この効果で捨てた枚数分だけデッキから「インフェルニティ」と名のついたカードを墓地へ送る。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8846&iid=1"
+    "text": "Once per turn: You can send 1 \"Infernity\" monster from your hand to the Graveyard. You can send this card to the Graveyard, then target up to 2 \"Infernity\" monsters in your Graveyard; Special Summon them. You must have no cards in your hand to activate and to resolve this effect.",
+    "url": "https://ygoprodeck.com/card/infernity-launcher-5623"
+  },
+  "Mystic Tomato": {
+    "jpName": "Mystic Tomato",
+    "attribute": "DARK",
+    "level": "レベル 4",
+    "race": "Plant",
+    "cardTypes": [
+      "Effect Monster"
+    ],
+    "atk": "1400",
+    "def": "1100",
+    "effectIcons": [],
+    "text": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 DARK monster with 1500 or less ATK from your Deck, in face-up Attack Position.",
+    "url": "https://ygoprodeck.com/card/mystic-tomato-6969"
   },
   "Infernity Barrier": {
     "jpName": "インフェルニティ・バリア",
@@ -4119,6 +4108,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "自分フィールド上に「インフェルニティ」と名のついたモンスターが表側攻撃表示で存在し、自分の手札が０枚の場合に発動する事ができる。相手が発動した効果モンスターの効果・魔法・罠カードの発動を無効にし破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9036&iid=1"
+  },
+  "Infernity Inferno": {
+    "jpName": "インフェルニティ・インフェルノ",
+    "ruby": "インフェルニティ・インフェルノ",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "自分の手札を２枚まで捨てる。その後、この効果で捨てた枚数分だけデッキから「インフェルニティ」と名のついたカードを墓地へ送る。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8846&iid=1"
   },
   "Infernity Doom Dragon": {
     "jpName": "Infernity Doom Dragon",
@@ -4160,6 +4160,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "チューナー＋チューナー以外の闇属性モンスター１体以上\n１ターンに１度、このカードの攻撃力・守備力を５００ポイントダウンし、相手フィールド上に存在するモンスター１体を墓地へ送る事ができる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7371&iid=1"
   },
+  "Lightning Vortex": {
+    "jpName": "ライトニング・ボルテックス",
+    "ruby": "ライトニング・ボルテックス",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：手札を１枚捨てて発動できる。相手フィールドの表側表示モンスターを全て破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5217&iid=1"
+  },
   "Imperial Iron Wall": {
     "jpName": "王宮の鉄壁",
     "ruby": "おうきゅうのてっぺき",
@@ -4172,17 +4183,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "①：このカードが魔法＆罠ゾーンに存在する限り、お互いにカードを除外できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7858&iid=1"
-  },
-  "Lightning Vortex": {
-    "jpName": "ライトニング・ボルテックス",
-    "ruby": "ライトニング・ボルテックス",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "①：手札を１枚捨てて発動できる。相手フィールドの表側表示モンスターを全て破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5217&iid=1"
   },
   "Escape from the Dark Dimension": {
     "jpName": "Escape from the Dark Dimension",
@@ -4209,19 +4209,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードは「ドラグニティ」カードを装備した自分フィールドのモンスター１体を除外し、手札・墓地から特殊召喚できる。②：このカードが召喚・特殊召喚に成功した時、「ドラグニティアームズ－レヴァテイン」以外の自分の墓地のドラゴン族モンスター１体を対象として発動できる。そのドラゴン族モンスターを装備カード扱いとしてこのカードに装備する。③：このカードが相手の効果で墓地へ送られた時、このカードに装備されていた自分・相手の墓地のモンスター１体を対象として発動できる。そのモンスターを特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9046&iid=1"
   },
-  "Forbidden Holy Lance": {
-    "jpName": "禁じられた聖槍",
-    "ruby": "きんじられたせいそう",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [
-      "速攻"
-    ],
-    "text": "①：フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターはターン終了時まで、攻撃力が８００ダウンし、他の魔法・罠カードの効果を受けない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9352&iid=1"
-  },
   "Dragunity Aclys": {
     "jpName": "ドラグニティ－アキュリス",
     "ruby": "ドラグニティ－アキュリス",
@@ -4238,6 +4225,19 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードが召喚に成功した時に発動できる。手札から「ドラグニティ」モンスター１体を特殊召喚し、その後、自分フィールドの表側表示のこのカードを装備カード扱いとしてその特殊召喚したモンスターに装備する。②：モンスターに装備されているこのカードが墓地へ送られた場合、フィールドのカード１枚を対象として発動する。そのカードを破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9048&iid=1"
   },
+  "Forbidden Holy Lance": {
+    "jpName": "禁じられた聖槍",
+    "ruby": "きんじられたせいそう",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "速攻"
+    ],
+    "text": "①：フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターはターン終了時まで、攻撃力が８００ダウンし、他の魔法・罠カードの効果を受けない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9352&iid=1"
+  },
   "Tech Genus Hyper Librarian": {
     "jpName": "TG ハイパー・ライブラリアン",
     "ruby": "テックジーナス　ハイパー・ライブラリアン",
@@ -4253,6 +4253,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "チューナー＋チューナー以外のモンスター１体以上\n①：このカードがモンスターゾーンに存在する状態で、自分か相手がSモンスターをS召喚した場合に発動する。このカードがフィールドに表側表示で存在する場合、自分は１枚ドローする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9554&iid=1"
+  },
+  "Starlight Road": {
+    "jpName": "スターライト・ロード",
+    "ruby": "スターライト・ロード",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "①：自分フィールドのカードを２枚以上破壊する魔法・罠・モンスターの効果が発動した時に発動できる。その効果を無効にし破壊する。その後、「スターダスト・ドラゴン」１体をEXデッキから特殊召喚できる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8609&iid=1"
   },
   "Five God Dragon": {
     "jpName": "F・G・D",
@@ -4283,17 +4294,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：１ターンに１度、手札を１枚捨て、以下の効果から１つを選択して発動できる。\n●デッキからレベル４以下の「ドラグニティ」モンスター１体を手札に加える。\n●デッキからドラゴン族モンスター１体を墓地へ送る。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9049&iid=1"
   },
-  "Starlight Road": {
-    "jpName": "スターライト・ロード",
-    "ruby": "スターライト・ロード",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "①：自分フィールドのカードを２枚以上破壊する魔法・罠・モンスターの効果が発動した時に発動できる。その効果を無効にし破壊する。その後、「スターダスト・ドラゴン」１体をEXデッキから特殊召喚できる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8609&iid=1"
-  },
   "Ally of Justice Decisive Arms": {
     "jpName": "A・O・J ディサイシブ・アームズ",
     "ruby": "アーリー・オブ・ジャスティス　ディサイシブ・アームズ",
@@ -4321,22 +4321,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：フィールドの魔法・罠カードを全て破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4891&iid=1"
   },
-  "Dragunity Knight - Gadjilard": {
-    "jpName": "ドラグニティナイト－ガジャルグ",
-    "ruby": "ドラグニティナイト－ガジャルグ",
-    "attribute": "風属性",
-    "level": "レベル 6",
-    "race": "ドラゴン族",
-    "cardTypes": [
-      "シンクロ",
-      "効果"
-    ],
-    "atk": "2400",
-    "def": "800",
-    "effectIcons": [],
-    "text": "ドラゴン族チューナー＋チューナー以外の鳥獣族モンスター１体以上\n①：１ターンに１度、自分メインフェイズに発動できる。デッキからレベル４以下のドラゴン族・鳥獣族モンスター１体を手札に加える。その後、手札からドラゴン族・鳥獣族モンスター１体を選んで捨てる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8427&iid=1"
-  },
   "Mindsphere Daemon": {
     "jpName": "メンタルスフィア・デーモン",
     "ruby": "メンタルスフィア・デーモン",
@@ -4352,6 +4336,22 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "チューナー＋チューナー以外のモンスター１体以上\n①：このカードが戦闘でモンスターを破壊し墓地へ送った場合に発動する。そのモンスターの元々の攻撃力分だけ自分のLPを回復する。②：サイキック族モンスター１体のみを対象とする魔法・罠カードが発動した時、１０００LPを払って発動できる。その発動を無効にし破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7738&iid=1"
+  },
+  "Dragunity Knight - Gadjilard": {
+    "jpName": "ドラグニティナイト－ガジャルグ",
+    "ruby": "ドラグニティナイト－ガジャルグ",
+    "attribute": "風属性",
+    "level": "レベル 6",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "シンクロ",
+      "効果"
+    ],
+    "atk": "2400",
+    "def": "800",
+    "effectIcons": [],
+    "text": "ドラゴン族チューナー＋チューナー以外の鳥獣族モンスター１体以上\n①：１ターンに１度、自分メインフェイズに発動できる。デッキからレベル４以下のドラゴン族・鳥獣族モンスター１体を手札に加える。その後、手札からドラゴン族・鳥獣族モンスター１体を選んで捨てる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8427&iid=1"
   },
   "Machina Force": {
     "jpName": "Machina Force",
@@ -4464,20 +4464,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：相手モンスターの直接攻撃宣言時に発動できる。このカードを手札から特殊召喚する。その後、バトルフェイズを終了する。この効果で特殊召喚したこのカードは、フィールドから離れた場合に除外される。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8617&iid=1"
   },
-  "Mobius the Frost Monarch": {
-    "jpName": "Mobius the Frost Monarch",
-    "attribute": "WATER",
-    "level": "レベル 6",
-    "race": "Aqua",
-    "cardTypes": [
-      "Effect Monster"
-    ],
-    "atk": "2400",
-    "def": "1000",
-    "effectIcons": [],
-    "text": "When this card is Tribute Summoned: You can target up to 2 Spell/Trap Cards on the field; destroy those targets.",
-    "url": "https://ygoprodeck.com/card/mobius-the-frost-monarch-439"
-  },
   "Raiza the Storm Monarch": {
     "jpName": "Raiza the Storm Monarch",
     "attribute": "WIND",
@@ -4492,6 +4478,35 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "If this card is Tribute Summoned: Target 1 card on the field; place that target on the top of the Deck.",
     "url": "https://ygoprodeck.com/card/raiza-the-storm-monarch-6138"
   },
+  "Mobius the Frost Monarch": {
+    "jpName": "Mobius the Frost Monarch",
+    "attribute": "WATER",
+    "level": "レベル 6",
+    "race": "Aqua",
+    "cardTypes": [
+      "Effect Monster"
+    ],
+    "atk": "2400",
+    "def": "1000",
+    "effectIcons": [],
+    "text": "When this card is Tribute Summoned: You can target up to 2 Spell/Trap Cards on the field; destroy those targets.",
+    "url": "https://ygoprodeck.com/card/mobius-the-frost-monarch-439"
+  },
+  "Genex Ally Duradark": {
+    "jpName": "A・ジェネクス・ドゥルダーク",
+    "ruby": "アーリー・ジェネクス・ドゥルダーク",
+    "attribute": "闇属性",
+    "level": "レベル 4",
+    "race": "機械族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1800",
+    "def": "200",
+    "effectIcons": [],
+    "text": "①：１ターンに１度、属性がこのカードと同じとなる相手フィールドの攻撃表示モンスター１体を対象として発動できる（この効果を発動するターン、このカードは攻撃できない）。属性がこのカードと同じとなる、その相手の攻撃表示モンスターを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8546&iid=1"
+  },
   "Soul Exchange": {
     "jpName": "Soul Exchange",
     "race": "Normal",
@@ -4502,50 +4517,641 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "Target 1 monster your opponent controls; this turn, if you Tribute a monster, you must Tribute that target, as if you controlled it. You cannot conduct your Battle Phase the turn you activate this card.",
     "url": "https://ygoprodeck.com/card/soul-exchange-5715"
   },
-  "Black Luster Soldier - Envoy of the Beginning": {
-    "jpName": "カオス・ソルジャー －開闢の使者－",
-    "ruby": "カオス・ソルジャー　－かいびゃくのししゃ－",
-    "attribute": "光属性",
-    "level": "レベル 8",
-    "race": "戦士族",
+  "Dragon Knight Draco-Equiste": {
+    "jpName": "波動竜騎士 ドラゴエクィテス",
+    "ruby": "はどうりゅうきし　ドラゴエクィテス",
+    "attribute": "風属性",
+    "level": "レベル 10",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "融合",
+      "効果"
+    ],
+    "atk": "3200",
+    "def": "2000",
+    "effectIcons": [],
+    "text": "ドラゴン族シンクロモンスター＋戦士族モンスター\nこのカードは融合召喚でのみエクストラデッキから特殊召喚する事ができる。１ターンに１度、墓地に存在するドラゴン族のシンクロモンスター１体をゲームから除外し、エンドフェイズ時までそのモンスターと同名カードとして扱い、同じ効果を得る事ができる。また、このカードがフィールド上に表側攻撃表示で存在する限り、相手のカードの効果によって発生する自分への効果ダメージは代わりに相手が受ける。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8969&iid=1"
+  },
+  "Cipher Soldier": {
+    "jpName": "サイファー・スカウター",
+    "ruby": "サイファー・スカウター",
+    "attribute": "地属性",
+    "level": "レベル 3",
+    "race": "機械族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1350",
+    "def": "1800",
+    "effectIcons": [],
+    "text": "このカードが戦士族モンスターと戦闘を行うダメージ計算時に発動する。このカードの攻撃力・守備力は、そのダメージ計算時のみ２０００ポイントアップする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5034&iid=1"
+  },
+  "Pulling the Rug": {
+    "jpName": "畳返し",
+    "ruby": "たたみがえし",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [
+      "カウンター"
+    ],
+    "text": "召喚成功時に発動する効果モンスターの効果の発動を無効にし破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7016&iid=1"
+  },
+  "Penguin Soldier": {
+    "jpName": "ペンギン・ソルジャー",
+    "ruby": "ペンギン・ソルジャー",
+    "attribute": "水属性",
+    "level": "レベル 2",
+    "race": "水族",
+    "cardTypes": [
+      "リバース",
+      "効果"
+    ],
+    "atk": "750",
+    "def": "500",
+    "effectIcons": [],
+    "text": "①：このカードがリバースした場合、フィールドのモンスターを２体まで対象として発動できる。そのモンスターを持ち主の手札に戻す。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4608&iid=1"
+  },
+  "Dekoichi the Battlechanted Locomotive": {
+    "jpName": "魔装機関車 デコイチ",
+    "ruby": "まそうきかんしゃ　デコイチ",
+    "attribute": "闇属性",
+    "level": "レベル 4",
+    "race": "機械族",
+    "cardTypes": [
+      "リバース",
+      "効果"
+    ],
+    "atk": "1400",
+    "def": "1000",
+    "effectIcons": [],
+    "text": "リバース：カードを１枚ドローする。自分フィールド上に「魔貨物車両 ボコイチ」が表側表示で存在する場合、さらにその枚数分カードをドローする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6201&iid=1"
+  },
+  "Spirit Reaper": {
+    "jpName": "魂を削る死霊",
+    "ruby": "たましいをけずるしりょう",
+    "attribute": "闇属性",
+    "level": "レベル 3",
+    "race": "アンデット族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "300",
+    "def": "200",
+    "effectIcons": [],
+    "text": "①：このカードは戦闘では破壊されない。②：このカードが直接攻撃で相手に戦闘ダメージを与えた場合に発動する。相手の手札をランダムに１枚選んで捨てる。③：フィールドの表側表示のこのカードは効果の対象になった場合に破壊される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5526&iid=1"
+  },
+  "Summon Limit": {
+    "jpName": "サモンリミッター",
+    "ruby": "サモンリミッター",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "①：このターン中にモンスターの召喚・反転召喚・特殊召喚に合計２回以上成功しているプレイヤーは、このカードが魔法＆罠ゾーンに存在する限り、モンスターを召喚・反転召喚・特殊召喚できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7652&iid=1"
+  },
+  "Doomcaliber Knight": {
+    "jpName": "死霊騎士デスカリバー・ナイト",
+    "ruby": "しりょうきしデスカリバー・ナイト",
+    "attribute": "闇属性",
+    "level": "レベル 4",
+    "race": "悪魔族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1900",
+    "def": "1800",
+    "effectIcons": [],
+    "text": "このカードは特殊召喚できない。①：モンスターの効果が発動した時、このカードをリリースして発動する。その発動を無効にし破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6001&iid=1"
+  },
+  "Black Salvo": {
+    "jpName": "ブラック・ボンバー",
+    "ruby": "ブラック・ボンバー",
+    "attribute": "闇属性",
+    "level": "レベル 3",
+    "race": "機械族",
+    "cardTypes": [
+      "チューナー",
+      "効果"
+    ],
+    "atk": "100",
+    "def": "1100",
+    "effectIcons": [],
+    "text": "このカードが召喚に成功した時、自分の墓地から機械族・闇属性・レベル４のモンスター１体を選択して表側守備表示で特殊召喚できる。この効果で特殊召喚したモンスターの効果は無効化される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8001&iid=1"
+  },
+  "Blackwing Armor Master": {
+    "jpName": "BF－アーマード・ウィング",
+    "ruby": "ブラックフェザー－アーマード・ウィング",
+    "attribute": "闇属性",
+    "level": "レベル 7",
+    "race": "鳥獣族",
+    "cardTypes": [
+      "シンクロ",
+      "効果"
+    ],
+    "atk": "2500",
+    "def": "1500",
+    "effectIcons": [],
+    "text": "「BF」チューナー＋チューナー以外のモンスター１体以上\n①：このカードは戦闘では破壊されず、このカードの戦闘で発生する自分への戦闘ダメージは０になる。②：このカードがモンスターを攻撃したダメージステップ終了時に発動できる。そのモンスターに楔カウンターを１つ置く（最大１つまで）。③：相手フィールドの楔カウンターを全て取り除いて発動できる。楔カウンターが置かれていた全てのモンスターの攻撃力・守備力をターン終了時まで０にする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8036&iid=1"
+  },
+  "Chaos Sorcerer": {
+    "jpName": "カオス・ソーサラー",
+    "ruby": "カオス・ソーサラー",
+    "attribute": "闇属性",
+    "level": "レベル 6",
+    "race": "魔法使い族",
     "cardTypes": [
       "特殊召喚",
       "効果"
     ],
-    "atk": "3000",
-    "def": "2500",
+    "atk": "2300",
+    "def": "2000",
     "effectIcons": [],
-    "text": "このカードは通常召喚できない。\n自分の墓地から光・闇属性モンスターを１体ずつ除外した場合に特殊召喚できる。\nこのカードの①②の効果は１ターンに１度、いずれか１つしか使用できない。\n①：フィールドのモンスター１体を対象として発動できる（この効果を発動するターン、このカードは攻撃できない）。そのモンスターを除外する。\n②：このカードの攻撃で相手モンスターを破壊した時に発動できる。このカードはもう１度だけ続けて攻撃できる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5835&iid=1"
+    "text": "このカードは通常召喚できない。\n自分の墓地から光・闇属性モンスターを１体ずつ除外した場合に特殊召喚できる。\n①：１ターンに１度、フィールドの表側表示モンスター１体を対象として発動できる（この効果を発動するターン、このカードは攻撃できない）。その表側表示モンスターを除外する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5833&iid=1"
   },
-  "Dark Magician of Chaos": {
-    "jpName": "混沌の黒魔術師",
-    "ruby": "こんとんのくろまじゅつし",
+  "Arcanite Magician": {
+    "jpName": "アーカナイト・マジシャン",
+    "ruby": "アーカナイト・マジシャン",
+    "attribute": "光属性",
+    "level": "レベル 7",
+    "race": "魔法使い族",
+    "cardTypes": [
+      "シンクロ",
+      "効果"
+    ],
+    "atk": "400",
+    "def": "1800",
+    "effectIcons": [],
+    "text": "チューナー＋チューナー以外の魔法使い族モンスター１体以上\n①：このカードがS召喚した場合に発動する。このカードに魔力カウンターを２つ置く。\n②：このカードの攻撃力は、このカードの魔力カウンターの数×１０００アップする。\n③：自分フィールドの魔力カウンターを１つ取り除き、相手フィールドのカード１枚を対象として発動できる。その相手のカードを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8038&iid=1"
+  },
+  "Malefic Cyber End Dragon": {
+    "jpName": "Sin サイバー・エンド・ドラゴン",
+    "ruby": "シン サイバー・エンド・ドラゴン",
+    "attribute": "闇属性",
+    "level": "レベル 10",
+    "race": "機械族",
+    "cardTypes": [
+      "特殊召喚",
+      "効果"
+    ],
+    "atk": "4000",
+    "def": "2800",
+    "effectIcons": [],
+    "text": "このカードは通常召喚できない。EXデッキから「サイバー・エンド・ドラゴン」１体を除外した場合のみ特殊召喚できる。①：「Sin」モンスターはフィールドに１体しか表側表示で存在できない。②：このカードがモンスターゾーンに存在する限り、他の自分のモンスターは攻撃宣言できない。③：フィールド魔法カードが表側表示で存在しない場合にこのカードは破壊される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9041&iid=1"
+  },
+  "Cyber End Dragon": {
+    "jpName": "サイバー・エンド・ドラゴン",
+    "ruby": "サイバー・エンド・ドラゴン",
+    "attribute": "光属性",
+    "level": "レベル 10",
+    "race": "機械族",
+    "cardTypes": [
+      "融合",
+      "効果"
+    ],
+    "atk": "4000",
+    "def": "2800",
+    "effectIcons": [],
+    "text": "「サイバー・ドラゴン」＋「サイバー・ドラゴン」＋「サイバー・ドラゴン」\nこのカードの融合召喚は上記のカードでしか行えない。\n①：このカードが守備表示モンスターを攻撃した場合、その守備力を攻撃力が超えた分だけ相手に戦闘ダメージを与える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6397&iid=1"
+  },
+  "Magic Drain": {
+    "jpName": "マジック・ドレイン",
+    "ruby": "マジック・ドレイン",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [
+      "カウンター"
+    ],
+    "text": "相手が魔法カードを発動した時に発動する事ができる。相手は手札から魔法カード１枚を捨ててこのカードの効果を無効にする事ができる。捨てなかった場合、相手の魔法カードの発動を無効にし破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5133&iid=1"
+  },
+  "Goldd, Wu-Lord of Dark World": {
+    "jpName": "暗黒界の武神 ゴルド",
+    "ruby": "あんこくかいのぶしん　ゴルド",
+    "attribute": "闇属性",
+    "level": "レベル 5",
+    "race": "悪魔族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "2300",
+    "def": "1400",
+    "effectIcons": [],
+    "text": "①：このカードが効果で手札から墓地へ捨てられた場合に発動する。このカードを特殊召喚する。相手の効果で捨てられた場合、発動時に相手フィールドのカードを２枚まで対象にできる。その場合、さらに以下の効果を適用する。\n●対象の相手のカードを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6505&iid=1"
+  },
+  "Deck Devastation Virus": {
+    "jpName": "魔のデッキ破壊ウイルス",
+    "ruby": "まのデッキはかいウイルス",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "①：自分フィールドの攻撃力２０００以上の闇属性モンスター１体をリリースして発動できる。相手フィールドのモンスター、相手の手札、相手ターンで数えて３ターンの間に相手がドローしたカードを全て確認し、その内の攻撃力１５００以下のモンスターを全て破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6284&iid=1"
+  },
+  "Mystik Wok": {
+    "jpName": "神秘の中華なべ",
+    "ruby": "しんぴのちゅうかなべ",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "速攻"
+    ],
+    "text": "自分フィールド上のモンスター１体を生け贄に捧げる。生け贄に捧げたモンスターの攻撃力か守備力を選択し、その数値だけ自分のライフポイントを回復する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5978&iid=1"
+  },
+  "Xing Zhen Hu": {
+    "jpName": "心鎮壷",
+    "ruby": "シン・ツェン・フー",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "フィールドの裏側表示の魔法・罠カード２枚を対象としてこのカードを発動できる。\n①：このカードが魔法＆罠ゾーンに存在する限り、対象の魔法・罠カードは発動できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6218&iid=1"
+  },
+  "Emergency Provisions": {
+    "jpName": "非常食",
+    "ruby": "ひじょうしょく",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "速攻"
+    ],
+    "text": "①：このカード以外の自分フィールドの魔法・罠カードを任意の数だけ墓地へ送って発動できる。自分はこのカードを発動するために墓地へ送ったカードの数×１０００LP回復する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5350&iid=1"
+  },
+  "Blackwing - Sirocco the Dawn": {
+    "jpName": "BF－暁のシロッコ",
+    "ruby": "ブラックフェザー－あかつきのシロッコ",
+    "attribute": "闇属性",
+    "level": "レベル 5",
+    "race": "鳥獣族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "2000",
+    "def": "900",
+    "effectIcons": [],
+    "text": "①：相手フィールドにモンスターが存在し、自分フィールドにモンスターが存在しない場合、このカードはリリースなしで通常召喚できる。②：１ターンに１度、自分メインフェイズ１に自分フィールドの「BF」モンスター１体を対象として発動できる。そのモンスターの攻撃力はターン終了時まで、そのモンスター以外のフィールドの「BF」モンスターの攻撃力の合計分アップする。この効果を発動するターン、対象のモンスターしか攻撃できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8013&iid=1"
+  },
+  "Genex Ally Crusher": {
+    "jpName": "A・ジェネクス・クラッシャー",
+    "ruby": "アーリー・ジェネクス・クラッシャー",
+    "attribute": "闇属性",
+    "level": "レベル 4",
+    "race": "機械族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1000",
+    "def": "2000",
+    "effectIcons": [],
+    "text": "①：１ターンに１度、このカードと同じ属性を持つモンスターが自分フィールドに召喚された時、相手フィールドのカード１枚を対象として発動できる。その相手のカードを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8711&iid=1"
+  },
+  "Blackwing - Vayu the Emblem of Honor": {
+    "jpName": "BF－大旆のヴァーユ",
+    "ruby": "ブラックフェザー－たいはいのヴァーユ",
+    "attribute": "闇属性",
+    "level": "レベル 1",
+    "race": "鳥獣族",
+    "cardTypes": [
+      "チューナー",
+      "効果"
+    ],
+    "atk": "800",
+    "def": "0",
+    "effectIcons": [],
+    "text": "①：このカードはモンスターゾーンに存在する限り、S素材にできない。②：このカードが墓地に存在する場合、チューナー以外の自分の墓地の「BF」モンスター１体を対象として発動できる。そのモンスターとこのカードを墓地から除外し、その２体のレベルの合計と同じレベルを持つ「BF」Sモンスター１体をエクストラデッキから特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8296&iid=1"
+  },
+  "Spell Shield Type-8": {
+    "jpName": "八式対魔法多重結界",
+    "ruby": "はちしきたいまほうたじゅうけっかい",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [
+      "カウンター"
+    ],
+    "text": "次の効果から１つを選択して発動する。\n●フィールド上のモンスター１体を対象にした魔法の発動と効果を無効にし、そのカードを破壊する。\n●手札から魔法カード１枚を墓地に送る事で魔法の発動と効果を無効にし、そのカードを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5617&iid=1"
+  },
+  "Plaguespreader Zombie": {
+    "jpName": "ゾンビキャリア",
+    "ruby": "ゾンビキャリア",
+    "attribute": "闇属性",
+    "level": "レベル 2",
+    "race": "アンデット族",
+    "cardTypes": [
+      "チューナー",
+      "効果"
+    ],
+    "atk": "400",
+    "def": "200",
+    "effectIcons": [],
+    "text": "①：このカードが墓地に存在する場合、手札を１枚デッキの一番上に戻して発動できる。このカードを特殊召喚する。この効果で特殊召喚したこのカードは、フィールドから離れた場合に除外される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7849&iid=1"
+  },
+  "Burial from a Different Dimension": {
+    "jpName": "異次元からの埋葬",
+    "ruby": "いじげんからのまいそう",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "速攻"
+    ],
+    "text": "①：除外されている自分及び相手のモンスターの中から合計３体まで対象として発動できる。そのモンスターを墓地に戻す。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6941&iid=1"
+  },
+  "Blackwing - Silverwind the Ascendant": {
+    "jpName": "BF－孤高のシルバー・ウィンド",
+    "ruby": "ブラックフェザー－ここうのシルバー・ウィンド",
     "attribute": "闇属性",
     "level": "レベル 8",
+    "race": "鳥獣族",
+    "cardTypes": [
+      "シンクロ",
+      "効果"
+    ],
+    "atk": "2800",
+    "def": "2000",
+    "effectIcons": [],
+    "text": "「BF」チューナー＋チューナー以外のモンスター２体以上\n①：このカードがS召喚した時、フィールドの表側表示モンスターを２体まで対象として発動できる（この効果を発動するターン、自分はバトルフェイズを行えない）。このカードの攻撃力より低い守備力を持つ対象のモンスターを破壊する。\n②：このカードがモンスターゾーンに存在する限り、相手ターンに１度だけ、自分の「BF」モンスターは戦闘では破壊されない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8476&iid=1"
+  },
+  "Icarus Attack": {
+    "jpName": "ゴッドバードアタック",
+    "ruby": "ゴッドバードアタック",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "①：自分フィールドの鳥獣族モンスター１体をリリースし、フィールドのカード２枚を対象として発動できる。そのカードを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6709&iid=1"
+  },
+  "Yamata Dragon": {
+    "jpName": "八俣大蛇",
+    "ruby": "ヤマタノドラゴン",
+    "attribute": "炎属性",
+    "level": "レベル 7",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "スピリット",
+      "効果"
+    ],
+    "atk": "2600",
+    "def": "3100",
+    "effectIcons": [],
+    "text": "このカードは特殊召喚できない。①：このカードが相手に戦闘ダメージを与えた場合に発動する。自分は手札が５枚になるようにデッキからドローする。②：このカードが召喚・リバースしたターンのエンドフェイズに発動する。このカードを持ち主の手札に戻す。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5377&iid=1"
+  },
+  "The Six Samurai - Yariza": {
+    "jpName": "六武衆－ヤリザ",
+    "ruby": "ろくぶしゅう－ヤリザ",
+    "attribute": "地属性",
+    "level": "レベル 3",
+    "race": "戦士族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1000",
+    "def": "500",
+    "effectIcons": [],
+    "text": "自分フィールド上に「六武衆－ヤリザ」以外の「六武衆」と名のついたモンスターが存在する場合、このカードは相手プレイヤーに直接攻撃できる。また、フィールド上に表側表示で存在するこのカードが破壊される場合、代わりにこのカード以外の自分フィールド上に表側表示で存在する「六武衆」と名のついたモンスター１体を破壊できる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6963&iid=1"
+  },
+  "Delta Crow - Anti Reverse": {
+    "jpName": "デルタ・クロウ－アンチ・リバース",
+    "ruby": "デルタ・クロウ－アンチ・リバース",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "自分フィールドの「BF」モンスターが３体のみの場合、このカードの発動は手札からもできる。①：自分フィールドに「BF」モンスターが存在する場合に発動できる。相手フィールドにセットされた魔法・罠カードを全て破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8220&iid=1"
+  },
+  "Machina Cannon": {
+    "jpName": "マシンナーズ・カノン",
+    "ruby": "マシンナーズ・カノン",
+    "attribute": "地属性",
+    "level": "レベル 8",
+    "race": "機械族",
+    "cardTypes": [
+      "特殊召喚",
+      "効果"
+    ],
+    "atk": "0",
+    "def": "2200",
+    "effectIcons": [],
+    "text": "このカードは通常召喚できない。このカード以外の手札の機械族モンスターを任意の枚数墓地へ送った場合に特殊召喚できる。①：このカードの攻撃力は、このカードを特殊召喚するために墓地へ送ったモンスターの数×８００アップする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9434&iid=1"
+  },
+  "Lyla, Lightsworn Sorceress": {
+    "jpName": "ライトロード・マジシャン ライラ",
+    "ruby": "ライトロード・マジシャン　ライラ",
+    "attribute": "光属性",
+    "level": "レベル 4",
     "race": "魔法使い族",
     "cardTypes": [
       "効果"
     ],
-    "atk": "2800",
-    "def": "2600",
+    "atk": "1700",
+    "def": "200",
     "effectIcons": [],
-    "text": "このカード名の①の効果は１ターンに１度しか使用できない。\n①：このカードが召喚・特殊召喚したターンのエンドフェイズに、自分の墓地の魔法カード１枚を対象として発動できる。そのカードを手札に加える。\n②：このカードが戦闘で相手モンスターを破壊したダメージ計算後に発動する。その相手モンスターを除外する。\n③：表側表示のこのカードはフィールドから離れた場合に除外される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5880&iid=1"
+    "text": "①：相手フィールドの魔法・罠カード１枚を対象として発動できる。自分フィールドの表側攻撃表示のこのカードを守備表示にし、対象の相手のカードを破壊する。この効果の発動後、次の自分ターンの終了時までこのカードは表示形式を変更できない。\n②：自分エンドフェイズに発動する。自分のデッキの上からカードを３枚墓地へ送る。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7592&iid=1"
   },
-  "Chaos Emperor Dragon - Envoy of the End": {
-    "jpName": "Chaos Emperor Dragon - Envoy of the End",
-    "attribute": "DARK",
-    "level": "レベル 8",
-    "race": "Dragon",
+  "Dimensional Fissure": {
+    "jpName": "次元の裂け目",
+    "ruby": "じげんのさけめ",
+    "attribute": "魔法",
     "cardTypes": [
-      "Effect Monster"
+      "魔法"
+    ],
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "①：このカードが魔法＆罠ゾーンに存在する限り、墓地へ送られるモンスターは墓地へは行かず除外される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6707&iid=1"
+  },
+  "Gigantes": {
+    "jpName": "ギガンテス",
+    "ruby": "ギガンテス",
+    "attribute": "地属性",
+    "level": "レベル 4",
+    "race": "岩石族",
+    "cardTypes": [
+      "特殊召喚",
+      "効果"
+    ],
+    "atk": "1900",
+    "def": "1300",
+    "effectIcons": [],
+    "text": "このカードは通常召喚できない。自分の墓地から地属性モンスター１体を除外した場合に特殊召喚できる。①：このカードが戦闘で破壊され墓地へ送られた場合に発動する。フィールドの魔法・罠カードを全て破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5831&iid=1"
+  },
+  "Nitro Warrior": {
+    "jpName": "ニトロ・ウォリアー",
+    "ruby": "ニトロ・ウォリアー",
+    "attribute": "炎属性",
+    "level": "レベル 7",
+    "race": "戦士族",
+    "cardTypes": [
+      "シンクロ",
+      "効果"
+    ],
+    "atk": "2800",
+    "def": "1800",
+    "effectIcons": [],
+    "text": "「ニトロ・シンクロン」＋チューナー以外のモンスター１体以上\nこのカードがフィールド上に表側表示で存在する限り、自分のターンに自分が魔法カードを発動した場合、このカードの攻撃力はそのターンのダメージ計算時のみ１度だけ１０００ポイントアップする。また、このカードの攻撃によって相手モンスターを破壊したダメージ計算後に発動できる。相手フィールド上に表側守備表示で存在するモンスター１体を選択して攻撃表示にし、そのモンスターにもう１度だけ続けて攻撃できる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7733&iid=1"
+  },
+  "Beast King Barbaros": {
+    "jpName": "神獣王バルバロス",
+    "ruby": "しんじゅうおうバルバロス",
+    "attribute": "地属性",
+    "level": "レベル 8",
+    "race": "獣戦士族",
+    "cardTypes": [
+      "効果"
     ],
     "atk": "3000",
-    "def": "2500",
+    "def": "1200",
     "effectIcons": [],
-    "text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by banishing 1 LIGHT and 1 DARK monster from your GY. Once per turn: You can pay 1000 LP; send as many cards in both players' hands and on the field as possible to the GY, then inflict 300 damage to your opponent for each card sent to the opponent's GY by this effect. You cannot activate other cards or effects during the turn you activate this card's effect.",
-    "url": "https://ygoprodeck.com/card/chaos-emperor-dragon-envoy-of-the-end-6915"
+    "text": "①：このカードはリリースなしで通常召喚できる。②：このカードの①の方法で通常召喚したこのカードの元々の攻撃力は１９００になる。③：このカードはモンスター３体をリリースして召喚する事もできる。④：このカードがこのカードの③の方法で召喚に成功した場合に発動する。相手フィールドのカードを全て破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7346&iid=1"
+  },
+  "Horn of the Phantom Beast": {
+    "jpName": "幻獣の角",
+    "ruby": "げんじゅうのつの",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "発動後このカードは攻撃力８００ポイントアップの装備カードとなり、自分フィールド上の獣族・獣戦士族モンスター１体に装備する。装備モンスターが戦闘によって相手モンスターを破壊し墓地へ送った時、自分のデッキからカードを１枚ドローする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9006&iid=1"
+  },
+  "Creature Swap": {
+    "jpName": "強制転移",
+    "ruby": "きょうせいてんい",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：お互いのプレイヤーは、それぞれ自身のフィールドのモンスター１体を選ぶ。そのモンスター２体のコントロールを入れ替える。このターン、そのモンスターは表示形式を変更できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5162&iid=1"
+  },
+  "T.G. Cyber Magician": {
+    "jpName": "TG サイバー・マジシャン",
+    "ruby": "テックジーナス　サイバー・マジシャン",
+    "attribute": "光属性",
+    "level": "レベル 1",
+    "race": "魔法使い族",
+    "cardTypes": [
+      "チューナー",
+      "効果"
+    ],
+    "atk": "0",
+    "def": "0",
+    "effectIcons": [],
+    "text": "自分フィールド上に表側表示で存在するこのカードを「TG」と名のついたシンクロモンスターのシンクロ素材とする場合、手札の「TG」と名のついたモンスターを他のチューナー以外のシンクロ素材とする事ができる。フィールド上に存在するこのカードが破壊され墓地へ送られたターンのエンドフェイズ時、自分のデッキから「TG サイバー・マジシャン」以外の「TG」と名のついたモンスター１体を手札に加える事ができる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9487&iid=1"
+  },
+  "Ancient Sacred Wyvern": {
+    "jpName": "エンシェント・ホーリー・ワイバーン",
+    "ruby": "エンシェント・ホーリー・ワイバーン",
+    "attribute": "光属性",
+    "level": "レベル 7",
+    "race": "天使族",
+    "cardTypes": [
+      "シンクロ",
+      "効果"
+    ],
+    "atk": "2100",
+    "def": "2000",
+    "effectIcons": [],
+    "text": "光属性チューナー＋チューナー以外のモンスター１体以上\n自分のライフポイントが相手より多い場合、このカードの攻撃力はその差の数値分アップする。自分のライフポイントが相手より少ない場合、このカードの攻撃力はその差の数値分ダウンする。また、このカードが戦闘によって破壊され墓地へ送られた時、１０００ライフポイントを払う事でこのカードを墓地から特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8333&iid=1"
+  },
+  "Marshmallon": {
+    "jpName": "マシュマロン",
+    "ruby": "マシュマロン",
+    "attribute": "光属性",
+    "level": "レベル 3",
+    "race": "天使族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "300",
+    "def": "500",
+    "effectIcons": [],
+    "text": "①：このカードは戦闘では破壊されない。\n②：裏側表示のこのカードへの攻撃が行われたダメージ計算後に発動する。攻撃したプレイヤーに１０００ダメージを与える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6000&iid=1"
+  },
+  "The Agent of Miracles - Jupiter": {
+    "jpName": "奇跡の代行者 ジュピター",
+    "ruby": "きせきのだいこうしゃ　ジュピター",
+    "attribute": "光属性",
+    "level": "レベル 4",
+    "race": "天使族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1800",
+    "def": "1000",
+    "effectIcons": [],
+    "text": "①：１ターンに１度、自分の墓地から「代行者」モンスター１体を除外し、自分フィールドの天使族・光属性モンスター１体を対象として発動できる。その自分の天使族・光属性モンスターの攻撃力はターン終了時まで８００アップする。②：１ターンに１度、手札から天使族モンスター１体を捨て、除外されている自分の天使族・光属性モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。この効果はフィールドに「天空の聖域」が存在する場合に発動と処理ができる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9289&iid=1"
+  },
+  "Cards from the Sky": {
+    "jpName": "天空の宝札",
+    "ruby": "てんくうのほうさつ",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "このカードを発動するターン、自分はモンスターを特殊召喚できず、バトルフェイズを行えない。①：手札から天使族・光属性モンスター１体を除外し、自分はデッキから２枚ドローする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9290&iid=1"
   },
   "Cyber-Stein": {
     "jpName": "デビル・フランケン",
@@ -4578,6 +5184,36 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードがリバースした場合に発動する。フィールドのモンスターを全て破壊する。その後、お互いにデッキの上からカードを５枚めくり、その中のレベル４以下で特殊召喚可能なモンスターを全て表側攻撃表示か裏側守備表示で特殊召喚する。残りのめくったカードは全て手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4913&iid=1"
   },
+  "Chaos Emperor Dragon - Envoy of the End": {
+    "jpName": "Chaos Emperor Dragon - Envoy of the End",
+    "attribute": "DARK",
+    "level": "レベル 8",
+    "race": "Dragon",
+    "cardTypes": [
+      "Effect Monster"
+    ],
+    "atk": "3000",
+    "def": "2500",
+    "effectIcons": [],
+    "text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by banishing 1 LIGHT and 1 DARK monster from your GY. Once per turn: You can pay 1000 LP; send as many cards in both players' hands and on the field as possible to the GY, then inflict 300 damage to your opponent for each card sent to the opponent's GY by this effect. You cannot activate other cards or effects during the turn you activate this card's effect.",
+    "url": "https://ygoprodeck.com/card/chaos-emperor-dragon-envoy-of-the-end-6915"
+  },
+  "Black Luster Soldier - Envoy of the Beginning": {
+    "jpName": "カオス・ソルジャー －開闢の使者－",
+    "ruby": "カオス・ソルジャー　－かいびゃくのししゃ－",
+    "attribute": "光属性",
+    "level": "レベル 8",
+    "race": "戦士族",
+    "cardTypes": [
+      "特殊召喚",
+      "効果"
+    ],
+    "atk": "3000",
+    "def": "2500",
+    "effectIcons": [],
+    "text": "このカードは通常召喚できない。\n自分の墓地から光・闇属性モンスターを１体ずつ除外した場合に特殊召喚できる。\nこのカードの①②の効果は１ターンに１度、いずれか１つしか使用できない。\n①：フィールドのモンスター１体を対象として発動できる（この効果を発動するターン、このカードは攻撃できない）。そのモンスターを除外する。\n②：このカードの攻撃で相手モンスターを破壊した時に発動できる。このカードはもう１度だけ続けて攻撃できる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5835&iid=1"
+  },
   "Destiny HERO - Disk Commander": {
     "jpName": "D-HERO ディスクガイ",
     "ruby": "デステニーヒーロー　ディスクガイ",
@@ -4593,37 +5229,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカード名の効果はデュエル中に１度しか使用できない。\nこのカードは墓地へ送られたターンには墓地から特殊召喚できない。\n①：このカードが墓地から特殊召喚した場合に発動できる。自分は２枚ドローする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7095&iid=1"
   },
-  "Goyo Guardian": {
-    "jpName": "ゴヨウ・ガーディアン",
-    "ruby": "ゴヨウ・ガーディアン",
-    "attribute": "地属性",
-    "level": "レベル 6",
-    "race": "戦士族",
+  "Dark Magician of Chaos": {
+    "jpName": "混沌の黒魔術師",
+    "ruby": "こんとんのくろまじゅつし",
+    "attribute": "闇属性",
+    "level": "レベル 8",
+    "race": "魔法使い族",
     "cardTypes": [
-      "シンクロ",
       "効果"
     ],
     "atk": "2800",
-    "def": "2000",
+    "def": "2600",
     "effectIcons": [],
-    "text": "地属性チューナー＋チューナー以外のモンスター１体以上\n①：このカードが戦闘で相手モンスターを破壊し墓地へ送った時に発動できる。そのモンスターを自分フィールドに守備表示で特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7736&iid=1"
-  },
-  "Dark Strike Fighter": {
-    "jpName": "ダーク・ダイブ・ボンバー",
-    "ruby": "ダーク・ダイブ・ボンバー",
-    "attribute": "闇属性",
-    "level": "レベル 7",
-    "race": "機械族",
-    "cardTypes": [
-      "シンクロ",
-      "効果"
-    ],
-    "atk": "2600",
-    "def": "1800",
-    "effectIcons": [],
-    "text": "チューナー＋チューナー以外のモンスター１体以上\n「ダーク・ダイブ・ボンバー」の効果は１ターンに１度しか使用できない。①：自分メインフェイズ１に自分フィールドのモンスター１体をリリースして発動できる。リリースしたモンスターのレベル×２００ダメージを相手に与える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8035&iid=1"
+    "text": "このカード名の①の効果は１ターンに１度しか使用できない。\n①：このカードが召喚・特殊召喚したターンのエンドフェイズに、自分の墓地の魔法カード１枚を対象として発動できる。そのカードを手札に加える。\n②：このカードが戦闘で相手モンスターを破壊したダメージ計算後に発動する。その相手モンスターを除外する。\n③：表側表示のこのカードはフィールドから離れた場合に除外される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5880&iid=1"
   },
   "Fiber Jar": {
     "jpName": "ファイバーポッド",
@@ -4641,20 +5260,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "リバース：お互いの手札・フィールド上・墓地のカードを全て持ち主のデッキに加えてシャッフルする。その後、お互いにデッキからカードを５枚ドローする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5371&iid=1"
   },
-  "Rescue Cat": {
-    "jpName": "レスキューキャット",
-    "ruby": "レスキューキャット",
-    "attribute": "地属性",
-    "level": "レベル 4",
-    "race": "獣族",
+  "Dark Strike Fighter": {
+    "jpName": "ダーク・ダイブ・ボンバー",
+    "ruby": "ダーク・ダイブ・ボンバー",
+    "attribute": "闇属性",
+    "level": "レベル 7",
+    "race": "機械族",
     "cardTypes": [
+      "シンクロ",
       "効果"
     ],
-    "atk": "300",
-    "def": "100",
+    "atk": "2600",
+    "def": "1800",
     "effectIcons": [],
-    "text": "このカード名の効果は１ターンに１度しか使用できない。\n①：フィールドのこのカードを墓地へ送って発動できる。デッキからレベル３以下の獣族モンスター２体を特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化され、エンドフェイズに破壊される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6262&iid=1"
+    "text": "チューナー＋チューナー以外のモンスター１体以上\n「ダーク・ダイブ・ボンバー」の効果は１ターンに１度しか使用できない。①：自分メインフェイズ１に自分フィールドのモンスター１体をリリースして発動できる。リリースしたモンスターのレベル×２００ダメージを相手に与える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8035&iid=1"
   },
   "Makyura the Destructor": {
     "jpName": "処刑人－マキュラ",
@@ -4702,6 +5322,22 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "１０００ライフポイントを払う事で、融合デッキからレベル６以下の融合モンスター１体を特殊召喚する。この融合モンスターは相手プレイヤーに直接攻撃する事はできず、ターン終了時に融合デッキに戻る。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5657&iid=1"
   },
+  "Goyo Guardian": {
+    "jpName": "ゴヨウ・ガーディアン",
+    "ruby": "ゴヨウ・ガーディアン",
+    "attribute": "地属性",
+    "level": "レベル 6",
+    "race": "戦士族",
+    "cardTypes": [
+      "シンクロ",
+      "効果"
+    ],
+    "atk": "2800",
+    "def": "2000",
+    "effectIcons": [],
+    "text": "地属性チューナー＋チューナー以外のモンスター１体以上\n①：このカードが戦闘で相手モンスターを破壊し墓地へ送った時に発動できる。そのモンスターを自分フィールドに守備表示で特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7736&iid=1"
+  },
   "Substitoad": {
     "jpName": "イレカエル",
     "ruby": "イレカエル",
@@ -4717,20 +5353,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "自分フィールド上に存在するモンスター１体を生け贄に捧げる。自分のデッキから「ガエル」と名のついたモンスター１体を選択し、自分フィールド上に特殊召喚する。このカードがフィールド上に存在する限り、「ガエル」と名のついたモンスターは戦闘によっては破壊されない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7601&iid=1"
   },
-  "Tribe-Infecting Virus": {
-    "jpName": "同族感染ウィルス",
-    "ruby": "どうぞくかんせんウィルス",
+  "Sinister Serpent": {
+    "jpName": "キラー・スネーク",
+    "ruby": "キラー・スネーク",
     "attribute": "水属性",
-    "level": "レベル 4",
-    "race": "水族",
+    "level": "レベル 1",
+    "race": "爬虫類族",
     "cardTypes": [
       "効果"
     ],
-    "atk": "1600",
-    "def": "1000",
+    "atk": "300",
+    "def": "250",
     "effectIcons": [],
-    "text": "①：手札を１枚捨て、種族を１つ宣言して発動できる。フィールドの宣言した種族のモンスターを全て破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5660&iid=1"
+    "text": "「キラー・スネーク」の効果は１ターンに１度しか使用できない。①：このカードが墓地に存在する場合、自分スタンバイフェイズに発動できる。このカードを手札に戻す。次の相手エンドフェイズに自分の墓地の「キラー・スネーク」１体を選んで除外する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4481&iid=1"
   },
   "Thousand-Eyes Restrict": {
     "jpName": "サウザンド・アイズ・サクリファイス",
@@ -4748,20 +5384,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "「サクリファイス」＋「千眼の邪教神」\n①：このカードがモンスターゾーンに存在する限り、このカード以外のフィールドのモンスターは攻撃できず、表示形式の変更もできない。②：１ターンに１度、相手フィールドのモンスター１体を対象として発動できる。その相手モンスターを装備カード扱いとしてこのカードに装備する（１体のみ装備可能）。③：このカードの攻撃力・守備力は、このカードの効果で装備したモンスターのそれぞれの数値になり、このカードが戦闘で破壊される場合、代わりに装備したそのモンスターを破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4740&iid=1"
   },
-  "Sinister Serpent": {
-    "jpName": "キラー・スネーク",
-    "ruby": "キラー・スネーク",
-    "attribute": "水属性",
-    "level": "レベル 1",
-    "race": "爬虫類族",
+  "Rescue Cat": {
+    "jpName": "レスキューキャット",
+    "ruby": "レスキューキャット",
+    "attribute": "地属性",
+    "level": "レベル 4",
+    "race": "獣族",
     "cardTypes": [
       "効果"
     ],
     "atk": "300",
-    "def": "250",
+    "def": "100",
     "effectIcons": [],
-    "text": "「キラー・スネーク」の効果は１ターンに１度しか使用できない。①：このカードが墓地に存在する場合、自分スタンバイフェイズに発動できる。このカードを手札に戻す。次の相手エンドフェイズに自分の墓地の「キラー・スネーク」１体を選んで除外する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4481&iid=1"
+    "text": "このカード名の効果は１ターンに１度しか使用できない。\n①：フィールドのこのカードを墓地へ送って発動できる。デッキからレベル３以下の獣族モンスター２体を特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化され、エンドフェイズに破壊される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6262&iid=1"
   },
   "Victory Dragon": {
     "jpName": "ヴィクトリー・ドラゴン",
@@ -4777,6 +5413,37 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "このカードは特殊召喚できない。自分フィールド上のドラゴン族モンスター３体を生け贄にして生け贄召喚しなければならない。このカードの直接攻撃によって相手ライフを０にした場合、このカードのコントローラーはマッチに勝利する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5868&iid=1"
+  },
+  "Tribe-Infecting Virus": {
+    "jpName": "同族感染ウィルス",
+    "ruby": "どうぞくかんせんウィルス",
+    "attribute": "水属性",
+    "level": "レベル 4",
+    "race": "水族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1600",
+    "def": "1000",
+    "effectIcons": [],
+    "text": "①：手札を１枚捨て、種族を１つ宣言して発動できる。フィールドの宣言した種族のモンスターを全て破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5660&iid=1"
+  },
+  "Tsukuyomi": {
+    "jpName": "月読命",
+    "ruby": "ツクヨミ",
+    "attribute": "闇属性",
+    "level": "レベル 4",
+    "race": "魔法使い族",
+    "cardTypes": [
+      "スピリット",
+      "効果"
+    ],
+    "atk": "1100",
+    "def": "1400",
+    "effectIcons": [],
+    "text": "このカードは特殊召喚できない。①：このカードが召喚・リバースした場合、フィールドの表側表示モンスター１体を対象として発動する。そのモンスターを裏側守備表示にする。②：このカードが召喚・リバースしたターンのエンドフェイズに発動する。このカードを持ち主の手札に戻す。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5780&iid=1"
   },
   "Witch of the Black Forest": {
     "jpName": "黒き森のウィッチ",
@@ -4808,22 +5475,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "このカードは特殊召喚できない。\n①：このカードが相手に戦闘ダメージを与えた場合に発動する。次の相手ドローフェイズをスキップする。\n②：このカードが召喚・リバースしたターンのエンドフェイズに発動する。このカードを手札に戻す。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5375&iid=1"
-  },
-  "Tsukuyomi": {
-    "jpName": "月読命",
-    "ruby": "ツクヨミ",
-    "attribute": "闇属性",
-    "level": "レベル 4",
-    "race": "魔法使い族",
-    "cardTypes": [
-      "スピリット",
-      "効果"
-    ],
-    "atk": "1100",
-    "def": "1400",
-    "effectIcons": [],
-    "text": "このカードは特殊召喚できない。①：このカードが召喚・リバースした場合、フィールドの表側表示モンスター１体を対象として発動する。そのモンスターを裏側守備表示にする。②：このカードが召喚・リバースしたターンのエンドフェイズに発動する。このカードを持ち主の手札に戻す。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5780&iid=1"
   },
   "Butterfly Dagger - Elma": {
     "jpName": "蝶の短剣－エルマ",
@@ -4862,39 +5513,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：自分の墓地からモンスターが特殊召喚された時に発動できる。自分は１枚ドローする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5123&iid=1"
   },
-  "Change of Heart": {
-    "jpName": "心変わり",
-    "ruby": "こころがわり",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "①：相手フィールドのモンスター１体を対象として発動できる。そのモンスターのコントロールをエンドフェイズまで得る。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4860&iid=1"
-  },
-  "Dimension Fusion": {
-    "jpName": "次元融合",
-    "ruby": "じげんゆうごう",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "２０００ライフポイントを払う。お互いに除外されたモンスターをそれぞれのフィールド上に可能な限り特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5906&iid=1"
-  },
-  "Cold Wave": {
-    "jpName": "大寒波",
-    "ruby": "だいかんぱ",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "メインフェイズ１の開始時に発動する事ができる。次の自分のドローフェイズ時まで、お互いに魔法・罠カードの効果の使用及び発動・セットはできない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5127&iid=1"
-  },
   "Delinquent Duo": {
     "jpName": "いたずら好きな双子悪魔",
     "ruby": "いたずらずきなふたごあくま",
@@ -4905,6 +5523,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "１０００ライフポイントを払って発動する。相手は手札をランダムに１枚捨て、さらにもう１枚選択して捨てる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4901&iid=1"
+  },
+  "Change of Heart": {
+    "jpName": "心変わり",
+    "ruby": "こころがわり",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：相手フィールドのモンスター１体を対象として発動できる。そのモンスターのコントロールをエンドフェイズまで得る。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4860&iid=1"
   },
   "Confiscation": {
     "jpName": "押収",
@@ -4917,18 +5546,27 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "１０００ライフポイントを払って発動する。相手の手札を確認し、その中からカードを１枚捨てる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4900&iid=1"
   },
-  "Mass Driver": {
-    "jpName": "マスドライバー",
-    "ruby": "マスドライバー",
+  "Cold Wave": {
+    "jpName": "大寒波",
+    "ruby": "だいかんぱ",
     "attribute": "魔法",
     "cardTypes": [
       "魔法"
     ],
-    "effectIcons": [
-      "永続"
+    "effectIcons": [],
+    "text": "メインフェイズ１の開始時に発動する事ができる。次の自分のドローフェイズ時まで、お互いに魔法・罠カードの効果の使用及び発動・セットはできない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5127&iid=1"
+  },
+  "Harpie's Feather Duster": {
+    "jpName": "ハーピィの羽根帚",
+    "ruby": "ハーピィのはねぼうき",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
     ],
-    "text": "自分フィールド上のモンスター１体を生け贄に捧げる度に、相手ライフに４００ポイントダメージを与える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5671&iid=1"
+    "effectIcons": [],
+    "text": "①：相手フィールドの魔法・罠カードを全て破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4678&iid=1"
   },
   "Graceful Charity": {
     "jpName": "天使の施し",
@@ -4952,27 +5590,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このターンに自分フィールド上のモンスターが自分の墓地へ送られた時、デッキから攻撃力１５００以下のモンスター１体を特殊召喚する事ができる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4885&iid=1"
   },
-  "Harpie's Feather Duster": {
-    "jpName": "ハーピィの羽根帚",
-    "ruby": "ハーピィのはねぼうき",
+  "Dimension Fusion": {
+    "jpName": "次元融合",
+    "ruby": "じげんゆうごう",
     "attribute": "魔法",
     "cardTypes": [
       "魔法"
     ],
     "effectIcons": [],
-    "text": "①：相手フィールドの魔法・罠カードを全て破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4678&iid=1"
-  },
-  "Pot of Greed": {
-    "jpName": "強欲な壺",
-    "ruby": "ごうよくなつぼ",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "①：自分は２枚ドローする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4844&iid=1"
+    "text": "２０００ライフポイントを払う。お互いに除外されたモンスターをそれぞれのフィールド上に可能な限り特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5906&iid=1"
   },
   "Painful Choice": {
     "jpName": "苦渋の選択",
@@ -4998,6 +5625,19 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：相手スタンバイフェイズに発動する。自分は手札が４枚になるようにドローする。\n②：このカードの①の効果でドローした場合、次の自分スタンバイフェイズに発動する。そのドローした数だけ自分の手札をランダムに捨てる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5433&iid=1"
   },
+  "Mass Driver": {
+    "jpName": "マスドライバー",
+    "ruby": "マスドライバー",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "自分フィールド上のモンスター１体を生け贄に捧げる度に、相手ライフに４００ポイントダメージを与える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5671&iid=1"
+  },
   "Metamorphosis": {
     "jpName": "突然変異",
     "ruby": "メタモルフォーゼ",
@@ -5008,32 +5648,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：自分フィールドのモンスター１体をリリースして発動できる。レベルがそのモンスターと同じ融合モンスター１体をEXデッキから特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5539&iid=1"
-  },
-  "Temple of the Kings": {
-    "jpName": "王家の神殿",
-    "ruby": "おうけのしんでん",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [
-      "永続"
-    ],
-    "text": "このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。\n①：自分は罠カード１枚をセットしたターンに発動できる。\n②：自分フィールドの表側表示の「聖獣セルケト」１体とこのカードを墓地へ送って発動できる。手札・デッキのモンスター１体またはEXデッキの融合モンスター１体を特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5231&iid=1"
-  },
-  "Snatch Steal": {
-    "jpName": "強奪",
-    "ruby": "ごうだつ",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [
-      "装備"
-    ],
-    "text": "相手フィールドのモンスターに装備できる。\n①：装備モンスターのコントロールを得る。\n②：相手スタンバイフェイズに発動する。相手は１０００LP回復する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4898&iid=1"
   },
   "Premature Burial": {
     "jpName": "早すぎた埋葬",
@@ -5048,6 +5662,30 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：８００LPを払い、自分の墓地のモンスター１体を対象としてこのカードを発動できる。そのモンスターを攻撃表示で特殊召喚し、このカードを装備する。このカードが破壊される時にそのモンスターは破壊される。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4966&iid=1"
   },
+  "Snatch Steal": {
+    "jpName": "強奪",
+    "ruby": "ごうだつ",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "装備"
+    ],
+    "text": "相手フィールドのモンスターに装備できる。\n①：装備モンスターのコントロールを得る。\n②：相手スタンバイフェイズに発動する。相手は１０００LP回復する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4898&iid=1"
+  },
+  "Pot of Greed": {
+    "jpName": "強欲な壺",
+    "ruby": "ごうよくなつぼ",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：自分は２枚ドローする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4844&iid=1"
+  },
   "Raigeki": {
     "jpName": "サンダー・ボルト",
     "ruby": "サンダー・ボルト",
@@ -5058,6 +5696,52 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：相手フィールドのモンスターを全て破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4343&iid=1"
+  },
+  "The Forceful Sentry": {
+    "jpName": "強引な番兵",
+    "ruby": "ごういんなばんぺい",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "相手の手札を確認し、その中からカードを１枚デッキに戻す。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4907&iid=1"
+  },
+  "Crush Card Virus": {
+    "jpName": "死のデッキ破壊ウイルス",
+    "ruby": "しのデッキはかいウイルス",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "①：自分フィールドの攻撃力１０００以下の闇属性モンスター１体をリリースして発動できる。相手フィールドのモンスター及び相手の手札を全て確認し、その内の攻撃力１５００以上のモンスターを全て破壊する。その後、相手はデッキから攻撃力１５００以上のモンスターを３体まで選んで破壊できる。このカードの発動後、次のターンの終了時まで相手が受ける全てのダメージは０になる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4667&iid=1"
+  },
+  "Exchange of the Spirit": {
+    "jpName": "現世と冥界の逆転",
+    "ruby": "げんせとめいかいのぎゃくてん",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "このカード名のカードはデュエル中に１枚しか発動できない。①：お互いの墓地のカードがそれぞれ１５枚以上の場合に１０００LPを払って発動できる。お互いのプレイヤーは、それぞれ自身のデッキと墓地のカードを全て入れ替え、その後デッキをシャッフルする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5360&iid=1"
+  },
+  "Temple of the Kings": {
+    "jpName": "王家の神殿",
+    "ruby": "おうけのしんでん",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。\n①：自分は罠カード１枚をセットしたターンに発動できる。\n②：自分フィールドの表側表示の「聖獣セルケト」１体とこのカードを墓地へ送って発動できる。手札・デッキのモンスター１体またはEXデッキの融合モンスター１体を特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5231&iid=1"
   },
   "Imperial Order": {
     "jpName": "王宮の勅命",
@@ -5071,39 +5755,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "このカードのコントローラーはお互いのスタンバイフェイズ毎に７００LPを払う。７００LP払えない場合このカードを破壊する。①：このカードが魔法＆罠ゾーンに存在する限り、フィールドの全ての魔法カードの効果は無効化される。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4960&iid=1"
-  },
-  "Crush Card Virus": {
-    "jpName": "死のデッキ破壊ウイルス",
-    "ruby": "しのデッキはかいウイルス",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "①：自分フィールドの攻撃力１０００以下の闇属性モンスター１体をリリースして発動できる。相手フィールドのモンスター及び相手の手札を全て確認し、その内の攻撃力１５００以上のモンスターを全て破壊する。その後、相手はデッキから攻撃力１５００以上のモンスターを３体まで選んで破壊できる。このカードの発動後、次のターンの終了時まで相手が受ける全てのダメージは０になる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4667&iid=1"
-  },
-  "The Forceful Sentry": {
-    "jpName": "強引な番兵",
-    "ruby": "ごういんなばんぺい",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "相手の手札を確認し、その中からカードを１枚デッキに戻す。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4907&iid=1"
-  },
-  "Exchange of the Spirit": {
-    "jpName": "現世と冥界の逆転",
-    "ruby": "げんせとめいかいのぎゃくてん",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "このカード名のカードはデュエル中に１枚しか発動できない。①：お互いの墓地のカードがそれぞれ１５枚以上の場合に１０００LPを払って発動できる。お互いのプレイヤーは、それぞれ自身のデッキと墓地のカードを全て入れ替え、その後デッキをシャッフルする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5360&iid=1"
   },
   "Last Turn": {
     "jpName": "ラストバトル！",
@@ -5126,17 +5777,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "自分は１から６までの数字の内２つを宣言する。相手がサイコロを１回振り、宣言した数字の内どちらか１つが出た場合、その枚数自分はカードをドローする。ハズレの場合、出た目の枚数デッキの上からカードを墓地へ送る。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5945&iid=1"
-  },
-  "Time Seal": {
-    "jpName": "刻の封印",
-    "ruby": "ときのふういん",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "①：次の相手ドローフェイズをスキップする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4984&iid=1"
   },
   "Ring of Destruction": {
     "jpName": "破壊輪",
@@ -5164,35 +5804,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：自分の「BF」モンスターが戦闘を行うダメージステップ開始時からダメージ計算前までに、このカードを手札から墓地へ送って発動できる。そのモンスターの攻撃力はターン終了時まで１４００アップする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8164&iid=1"
   },
-  "Left Arm of the Forbidden One": {
-    "jpName": "封印されし者の左腕",
-    "ruby": "ふういんされしもののひだりうで",
-    "attribute": "闇属性",
-    "level": "レベル 1",
-    "race": "魔法使い族",
+  "Time Seal": {
+    "jpName": "刻の封印",
+    "ruby": "ときのふういん",
+    "attribute": "罠",
     "cardTypes": [
-      "通常"
+      "罠"
     ],
-    "atk": "200",
-    "def": "300",
     "effectIcons": [],
-    "text": "封印された左腕。封印を解くと、無限の力を得られる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4026&iid=1"
-  },
-  "Gladiator Beast Bestiari": {
-    "jpName": "剣闘獣ベストロウリィ",
-    "ruby": "グラディアルビーストベストロウリィ",
-    "attribute": "風属性",
-    "level": "レベル 4",
-    "race": "鳥獣族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1500",
-    "def": "800",
-    "effectIcons": [],
-    "text": "①：このカードが「剣闘獣」モンスターの効果で特殊召喚に成功した場合、フィールドの魔法・罠カード１枚を対象として発動する。そのカードを破壊する。②：このカードが戦闘を行ったバトルフェイズ終了時にこのカードを持ち主のデッキに戻して発動できる。デッキから「剣闘獣ベストロウリィ」以外の「剣闘獣」モンスター１体を特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7285&iid=1"
+    "text": "①：次の相手ドローフェイズをスキップする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4984&iid=1"
   },
   "Exodia the Forbidden One": {
     "jpName": "封印されしエクゾディア",
@@ -5209,6 +5830,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカードと「封印されし者の右腕」「封印されし者の左腕」「封印されし者の右足」「封印されし者の左足」が手札に全て揃った時、自分はデュエルに勝利する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4027&iid=1"
   },
+  "Gladiator Beast Bestiari": {
+    "jpName": "剣闘獣ベストロウリィ",
+    "ruby": "グラディアルビーストベストロウリィ",
+    "attribute": "風属性",
+    "level": "レベル 4",
+    "race": "鳥獣族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1500",
+    "def": "800",
+    "effectIcons": [],
+    "text": "①：このカードが「剣闘獣」モンスターの効果で特殊召喚に成功した場合、フィールドの魔法・罠カード１枚を対象として発動する。そのカードを破壊する。②：このカードが戦闘を行ったバトルフェイズ終了時にこのカードを持ち主のデッキに戻して発動できる。デッキから「剣闘獣ベストロウリィ」以外の「剣闘獣」モンスター１体を特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7285&iid=1"
+  },
   "Lumina, Lightsworn Summoner": {
     "jpName": "ライトロード・サモナー ルミナス",
     "ruby": "ライトロード・サモナー　ルミナス",
@@ -5224,20 +5860,35 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：１ターンに１度、手札を１枚捨て、自分の墓地のレベル４以下の「ライトロード」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。\n②：自分エンドフェイズに発動する。自分のデッキの上からカードを３枚墓地へ送る。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7594&iid=1"
   },
-  "Marshmallon": {
-    "jpName": "マシュマロン",
-    "ruby": "マシュマロン",
-    "attribute": "光属性",
-    "level": "レベル 3",
-    "race": "天使族",
+  "Left Arm of the Forbidden One": {
+    "jpName": "封印されし者の左腕",
+    "ruby": "ふういんされしもののひだりうで",
+    "attribute": "闇属性",
+    "level": "レベル 1",
+    "race": "魔法使い族",
     "cardTypes": [
-      "効果"
+      "通常"
     ],
-    "atk": "300",
-    "def": "500",
+    "atk": "200",
+    "def": "300",
     "effectIcons": [],
-    "text": "①：このカードは戦闘では破壊されない。\n②：裏側表示のこのカードへの攻撃が行われたダメージ計算後に発動する。攻撃したプレイヤーに１０００ダメージを与える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6000&iid=1"
+    "text": "封印された左腕。封印を解くと、無限の力を得られる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4026&iid=1"
+  },
+  "Left Leg of the Forbidden One": {
+    "jpName": "封印されし者の左足",
+    "ruby": "ふういんされしもののひだりあし",
+    "attribute": "闇属性",
+    "level": "レベル 1",
+    "race": "魔法使い族",
+    "cardTypes": [
+      "通常"
+    ],
+    "atk": "200",
+    "def": "300",
+    "effectIcons": [],
+    "text": "封印された左足。封印を解くと、無限の力を得られる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4024&iid=1"
   },
   "Mezuki": {
     "jpName": "馬頭鬼",
@@ -5254,20 +5905,35 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：墓地のこのカードを除外し、自分の墓地のアンデット族モンスター１体を対象として発動できる。そのアンデット族モンスターを特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7359&iid=1"
   },
-  "Left Leg of the Forbidden One": {
-    "jpName": "封印されし者の左足",
-    "ruby": "ふういんされしもののひだりあし",
+  "Necroface": {
+    "jpName": "ネクロフェイス",
+    "ruby": "ネクロフェイス",
     "attribute": "闇属性",
-    "level": "レベル 1",
-    "race": "魔法使い族",
+    "level": "レベル 4",
+    "race": "アンデット族",
     "cardTypes": [
-      "通常"
+      "効果"
     ],
-    "atk": "200",
-    "def": "300",
+    "atk": "1200",
+    "def": "1800",
     "effectIcons": [],
-    "text": "封印された左足。封印を解くと、無限の力を得られる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4024&iid=1"
+    "text": "①：このカードが召喚に成功した場合に発動する。除外されているお互いのカードを全て持ち主のデッキに戻す。このカードの攻撃力は、この効果でデッキに戻った数×１００アップする。②：このカードが除外された場合に発動する。お互いのプレイヤーは、それぞれ自身のデッキの上からカードを５枚除外する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6075&iid=1"
+  },
+  "Necro Gardna": {
+    "jpName": "ネクロ・ガードナー",
+    "ruby": "ネクロ・ガードナー",
+    "attribute": "闇属性",
+    "level": "レベル 3",
+    "race": "戦士族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "600",
+    "def": "1300",
+    "effectIcons": [],
+    "text": "①：相手ターンに墓地のこのカードを除外して発動できる。このターン、相手モンスターの攻撃を１度だけ無効にする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7178&iid=1"
   },
   "Morphing Jar": {
     "jpName": "メタモルポット",
@@ -5301,67 +5967,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカード名の効果は１ターンに１度しか使用できない。\n①：８００LPを払い、自分フィールドのサイキック族モンスター１体をリリースして発動できる。デッキからレベル４以下のサイキック族モンスター１体を攻撃表示で特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7714&iid=1"
   },
-  "Necro Gardna": {
-    "jpName": "ネクロ・ガードナー",
-    "ruby": "ネクロ・ガードナー",
-    "attribute": "闇属性",
-    "level": "レベル 3",
-    "race": "戦士族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "600",
-    "def": "1300",
-    "effectIcons": [],
-    "text": "①：相手ターンに墓地のこのカードを除外して発動できる。このターン、相手モンスターの攻撃を１度だけ無効にする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7178&iid=1"
-  },
-  "Necroface": {
-    "jpName": "ネクロフェイス",
-    "ruby": "ネクロフェイス",
-    "attribute": "闇属性",
-    "level": "レベル 4",
-    "race": "アンデット族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1200",
-    "def": "1800",
-    "effectIcons": [],
-    "text": "①：このカードが召喚に成功した場合に発動する。除外されているお互いのカードを全て持ち主のデッキに戻す。このカードの攻撃力は、この効果でデッキに戻った数×１００アップする。②：このカードが除外された場合に発動する。お互いのプレイヤーは、それぞれ自身のデッキの上からカードを５枚除外する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6075&iid=1"
-  },
-  "Plaguespreader Zombie": {
-    "jpName": "ゾンビキャリア",
-    "ruby": "ゾンビキャリア",
-    "attribute": "闇属性",
-    "level": "レベル 2",
-    "race": "アンデット族",
-    "cardTypes": [
-      "チューナー",
-      "効果"
-    ],
-    "atk": "400",
-    "def": "200",
-    "effectIcons": [],
-    "text": "①：このカードが墓地に存在する場合、手札を１枚デッキの一番上に戻して発動できる。このカードを特殊召喚する。この効果で特殊召喚したこのカードは、フィールドから離れた場合に除外される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7849&iid=1"
-  },
-  "Right Leg of the Forbidden One": {
-    "jpName": "封印されし者の右足",
-    "ruby": "ふういんされしもののみぎあし",
-    "attribute": "闇属性",
-    "level": "レベル 1",
-    "race": "魔法使い族",
-    "cardTypes": [
-      "通常"
-    ],
-    "atk": "200",
-    "def": "300",
-    "effectIcons": [],
-    "text": "封印された右足。封印を解くと、無限の力を得られる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4023&iid=1"
-  },
   "Right Arm of the Forbidden One": {
     "jpName": "封印されし者の右腕",
     "ruby": "ふういんされしもののみぎうで",
@@ -5393,44 +5998,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードがリバースした場合、相手フィールドのモンスター１体を対象として発動する。その相手モンスターを破壊する。②：このカードが手札から墓地へ送られた場合、「深淵の暗殺者」以外の自分の墓地のリバースモンスター１体を対象として発動する。そのモンスターを手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6042&iid=1"
   },
-  "Black Whirlwind": {
-    "jpName": "黒い旋風",
-    "ruby": "くろいせんぷう",
-    "attribute": "魔法",
+  "Right Leg of the Forbidden One": {
+    "jpName": "封印されし者の右足",
+    "ruby": "ふういんされしもののみぎあし",
+    "attribute": "闇属性",
+    "level": "レベル 1",
+    "race": "魔法使い族",
     "cardTypes": [
-      "魔法"
+      "通常"
     ],
-    "effectIcons": [
-      "永続"
-    ],
-    "text": "①：自分フィールドに「BF」モンスターが召喚された時に発動できる。そのモンスターより低い攻撃力を持つ「BF」モンスター１体をデッキから手札に加える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8203&iid=1"
-  },
-  "Burial from a Different Dimension": {
-    "jpName": "異次元からの埋葬",
-    "ruby": "いじげんからのまいそう",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [
-      "速攻"
-    ],
-    "text": "①：除外されている自分及び相手のモンスターの中から合計３体まで対象として発動できる。そのモンスターを墓地に戻す。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6941&iid=1"
-  },
-  "Advanced Ritual Art": {
-    "jpName": "高等儀式術",
-    "ruby": "こうとうぎしきじゅつ",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [
-      "儀式"
-    ],
-    "text": "①：レベルの合計が儀式召喚するモンスターと同じになるように、デッキの通常モンスターを墓地へ送り、手札から儀式モンスター１体を儀式召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6996&iid=1"
+    "atk": "200",
+    "def": "300",
+    "effectIcons": [],
+    "text": "封印された右足。封印を解くと、無限の力を得られる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4023&iid=1"
   },
   "Summoner Monk": {
     "jpName": "召喚僧サモンプリースト",
@@ -5447,27 +6028,18 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードが召喚・反転召喚した場合に発動する。このカードを守備表示にする。\n②：このカードがモンスターゾーンに存在する限り、このカードはリリースできない。\n③：１ターンに１度、手札から魔法カード１枚を捨てて発動できる。デッキからレベル４モンスター１体を特殊召喚する。この効果で特殊召喚したモンスターはこのターン攻撃できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6400&iid=1"
   },
-  "Destiny Draw": {
-    "jpName": "デステニー・ドロー",
-    "ruby": "デステニー・ドロー",
+  "Black Whirlwind": {
+    "jpName": "黒い旋風",
+    "ruby": "くろいせんぷう",
     "attribute": "魔法",
     "cardTypes": [
       "魔法"
     ],
-    "effectIcons": [],
-    "text": "①：手札から「D-HERO」カード１枚を捨てて発動できる。自分はデッキから２枚ドローする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6950&iid=1"
-  },
-  "Reasoning": {
-    "jpName": "名推理",
-    "ruby": "めいすいり",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
+    "effectIcons": [
+      "永続"
     ],
-    "effectIcons": [],
-    "text": "①：相手は１～１２までの任意のレベルを宣言する。通常召喚可能なモンスターが出るまで自分のデッキの上からカードをめくり、そのモンスターのレベルが宣言されたレベルと同じ場合、めくったカードを全て墓地へ送る。違った場合、そのモンスターを特殊召喚し、残りのめくったカードは全て墓地へ送る。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5530&iid=1"
+    "text": "①：自分フィールドに「BF」モンスターが召喚された時に発動できる。そのモンスターより低い攻撃力を持つ「BF」モンスター１体をデッキから手札に加える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8203&iid=1"
   },
   "Emergency Teleport": {
     "jpName": "緊急テレポート",
@@ -5481,6 +6053,52 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "①：手札・デッキからレベル３以下のサイキック族モンスター１体を特殊召喚する。この効果で特殊召喚したモンスターはこのターンのエンドフェイズに除外される。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7747&iid=1"
+  },
+  "Destiny Draw": {
+    "jpName": "デステニー・ドロー",
+    "ruby": "デステニー・ドロー",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：手札から「D-HERO」カード１枚を捨てて発動できる。自分はデッキから２枚ドローする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6950&iid=1"
+  },
+  "Advanced Ritual Art": {
+    "jpName": "高等儀式術",
+    "ruby": "こうとうぎしきじゅつ",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "儀式"
+    ],
+    "text": "①：レベルの合計が儀式召喚するモンスターと同じになるように、デッキの通常モンスターを墓地へ送り、手札から儀式モンスター１体を儀式召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6996&iid=1"
+  },
+  "Reasoning": {
+    "jpName": "名推理",
+    "ruby": "めいすいり",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：相手は１～１２までの任意のレベルを宣言する。通常召喚可能なモンスターが出るまで自分のデッキの上からカードをめくり、そのモンスターのレベルが宣言されたレベルと同じ場合、めくったカードを全て墓地へ送る。違った場合、そのモンスターを特殊召喚し、残りのめくったカードは全て墓地へ送る。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5530&iid=1"
+  },
+  "Swords of Revealing Light": {
+    "jpName": "光の護封剣",
+    "ruby": "ひかりのごふうけん",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "このカードは発動後、フィールドに残り続け、相手ターンで数えて３ターン後の相手エンドフェイズに破壊される。\n①：このカードの発動時の効果処理として、相手フィールドに裏側表示モンスターが存在する場合、それらを全て表側表示にする。\n②：このカードが魔法＆罠ゾーンに存在する限り、相手モンスターは攻撃宣言できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4354&iid=1"
   },
   "Monster Gate": {
     "jpName": "モンスターゲート",
@@ -5504,20 +6122,9 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：フィールドに効果モンスターまたは裏側守備表示モンスターが存在する場合に発動できる。フィールドの裏側守備表示モンスターを全て表側守備表示にする。この時、リバースモンスターの効果は発動しない。フィールドの効果モンスターの数×５００ダメージを相手に与える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4956&iid=1"
   },
-  "Swords of Revealing Light": {
-    "jpName": "光の護封剣",
-    "ruby": "ひかりのごふうけん",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "このカードは発動後、フィールドに残り続け、相手ターンで数えて３ターン後の相手エンドフェイズに破壊される。\n①：このカードの発動時の効果処理として、相手フィールドに裏側表示モンスターが存在する場合、それらを全て表側表示にする。\n②：このカードが魔法＆罠ゾーンに存在する限り、相手モンスターは攻撃宣言できない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4354&iid=1"
-  },
-  "Gravity Bind": {
-    "jpName": "グラヴィティ・バインド－超重力の網－",
-    "ruby": "グラヴィティ・バインド－ちょうじゅうりょくのあみ－",
+  "Wall of Revealing Light": {
+    "jpName": "光の護封壁",
+    "ruby": "ひかりのごふうへき",
     "attribute": "罠",
     "cardTypes": [
       "罠"
@@ -5525,35 +6132,8 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [
       "永続"
     ],
-    "text": "フィールド上のレベル４以上のモンスターは攻撃できない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5134&iid=1"
-  },
-  "Magical Explosion": {
-    "jpName": "マジカル・エクスプロージョン",
-    "ruby": "マジカル・エクスプロージョン",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "自分の手札が０枚の時に発動する事ができる。自分の墓地に存在する魔法カードの枚数×２００ポイントダメージを相手ライフに与える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6444&iid=1"
-  },
-  "Judgment Dragon": {
-    "jpName": "裁きの龍",
-    "ruby": "ジャッジメント・ドラグーン",
-    "attribute": "光属性",
-    "level": "レベル 8",
-    "race": "ドラゴン族",
-    "cardTypes": [
-      "特殊召喚",
-      "効果"
-    ],
-    "atk": "3000",
-    "def": "2600",
-    "effectIcons": [],
-    "text": "このカードは通常召喚できない。\n自分の墓地の「ライトロード」モンスターが４種類以上の場合のみ特殊召喚できる。\n①：１０００LPを払って発動できる。フィールドの他のカードを全て破壊する。\n②：自分エンドフェイズに発動する。自分のデッキの上からカードを４枚墓地へ送る。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7599&iid=1"
+    "text": "１０００の倍数のライフポイントを払って発動する。このカードがフィールド上に存在する限り、払った数値以下の攻撃力を持つ相手モンスターは攻撃をする事ができない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5990&iid=1"
   },
   "Destiny HERO - Malicious": {
     "jpName": "D-HERO ディアボリックガイ",
@@ -5570,9 +6150,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：墓地のこのカードを除外して発動できる。デッキから「D-HERO ディアボリックガイ」１体を特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6949&iid=1"
   },
-  "Wall of Revealing Light": {
-    "jpName": "光の護封壁",
-    "ruby": "ひかりのごふうへき",
+  "Magical Explosion": {
+    "jpName": "マジカル・エクスプロージョン",
+    "ruby": "マジカル・エクスプロージョン",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "自分の手札が０枚の時に発動する事ができる。自分の墓地に存在する魔法カードの枚数×２００ポイントダメージを相手ライフに与える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6444&iid=1"
+  },
+  "Gravity Bind": {
+    "jpName": "グラヴィティ・バインド－超重力の網－",
+    "ruby": "グラヴィティ・バインド－ちょうじゅうりょくのあみ－",
     "attribute": "罠",
     "cardTypes": [
       "罠"
@@ -5580,47 +6171,24 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [
       "永続"
     ],
-    "text": "１０００の倍数のライフポイントを払って発動する。このカードがフィールド上に存在する限り、払った数値以下の攻撃力を持つ相手モンスターは攻撃をする事ができない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5990&iid=1"
+    "text": "フィールド上のレベル４以上のモンスターは攻撃できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5134&iid=1"
   },
-  "Spirit Reaper": {
-    "jpName": "魂を削る死霊",
-    "ruby": "たましいをけずるしりょう",
-    "attribute": "闇属性",
-    "level": "レベル 3",
-    "race": "アンデット族",
+  "Judgment Dragon": {
+    "jpName": "裁きの龍",
+    "ruby": "ジャッジメント・ドラグーン",
+    "attribute": "光属性",
+    "level": "レベル 8",
+    "race": "ドラゴン族",
     "cardTypes": [
+      "特殊召喚",
       "効果"
     ],
-    "atk": "300",
-    "def": "200",
+    "atk": "3000",
+    "def": "2600",
     "effectIcons": [],
-    "text": "①：このカードは戦闘では破壊されない。②：このカードが直接攻撃で相手に戦闘ダメージを与えた場合に発動する。相手の手札をランダムに１枚選んで捨てる。③：フィールドの表側表示のこのカードは効果の対象になった場合に破壊される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5526&iid=1"
-  },
-  "Chain Strike": {
-    "jpName": "連鎖爆撃",
-    "ruby": "チェーン・ストライク",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [
-      "速攻"
-    ],
-    "text": "チェーン２以降に発動できる。このカードの発動時に積まれているチェーンの数×４００ポイントダメージを相手ライフに与える。同一チェーン上に複数回同名カードの効果が発動している場合、このカードは発動できない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6904&iid=1"
-  },
-  "Overload Fusion": {
-    "jpName": "オーバーロード・フュージョン",
-    "ruby": "オーバーロード・フュージョン",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "①：自分のフィールド・墓地のモンスターを融合素材として除外し、機械族・闇属性の融合モンスター１体を融合召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6783&iid=1"
+    "text": "このカードは通常召喚できない。\n自分の墓地の「ライトロード」モンスターが４種類以上の場合のみ特殊召喚できる。\n①：１０００LPを払って発動できる。フィールドの他のカードを全て破壊する。\n②：自分エンドフェイズに発動する。自分のデッキの上からカードを４枚墓地へ送る。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7599&iid=1"
   },
   "Magical Stone Excavation": {
     "jpName": "魔法石の採掘",
@@ -5646,38 +6214,18 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：自分のLPが相手より少ない場合、装備モンスターの攻撃力は元々の攻撃力の倍になる。自分のLPが相手より多い場合、装備モンスターの攻撃力は元々の攻撃力の半分になる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4663&iid=1"
   },
-  "Icarus Attack": {
-    "jpName": "ゴッドバードアタック",
-    "ruby": "ゴッドバードアタック",
-    "attribute": "罠",
+  "Chain Strike": {
+    "jpName": "連鎖爆撃",
+    "ruby": "チェーン・ストライク",
+    "attribute": "魔法",
     "cardTypes": [
-      "罠"
+      "魔法"
     ],
-    "effectIcons": [],
-    "text": "①：自分フィールドの鳥獣族モンスター１体をリリースし、フィールドのカード２枚を対象として発動できる。そのカードを破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6709&iid=1"
-  },
-  "Ojama Trio": {
-    "jpName": "おジャマトリオ",
-    "ruby": "おジャマトリオ",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
+    "effectIcons": [
+      "速攻"
     ],
-    "effectIcons": [],
-    "text": "①：相手フィールドに「おジャマトークン」（獣族・光・星２・攻０／守１０００）３体を守備表示で特殊召喚する。このトークンはアドバンス召喚のためにはリリースできない。「おジャマトークン」が破壊された時にそのコントローラーは１体につき３００ダメージを受ける。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5738&iid=1"
-  },
-  "Magic Cylinder": {
-    "jpName": "魔法の筒",
-    "ruby": "マジック・シリンダー",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "①：相手モンスターの攻撃宣言時に、攻撃モンスター１体を対象として発動できる。その攻撃モンスターの攻撃を無効にし、その攻撃力分のダメージを相手に与える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5124&iid=1"
+    "text": "チェーン２以降に発動できる。このカードの発動時に積まれているチェーンの数×４００ポイントダメージを相手ライフに与える。同一チェーン上に複数回同名カードの効果が発動している場合、このカードは発動できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6904&iid=1"
   },
   "Mermail Abyssleed": {
     "jpName": "水精鱗－リードアビス",
@@ -5694,6 +6242,39 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "自分のメインフェイズ時、手札からこのカード以外の水属性モンスター３体を墓地へ捨てて発動できる。このカードを手札から特殊召喚する。この効果で特殊召喚に成功した時、自分の墓地から「アビス」と名のついた魔法・罠カード１枚を選択して手札に加える事ができる。また、このカード以外の自分フィールド上に表側攻撃表示で存在する「水精鱗」と名のついたモンスター１体をリリースする事で、相手の手札をランダムに１枚墓地へ送る。「水精鱗－リードアビス」のこの効果は１ターンに１度しか使用できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10393&iid=1"
   },
+  "Magic Cylinder": {
+    "jpName": "魔法の筒",
+    "ruby": "マジック・シリンダー",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "①：相手モンスターの攻撃宣言時に、攻撃モンスター１体を対象として発動できる。その攻撃モンスターの攻撃を無効にし、その攻撃力分のダメージを相手に与える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5124&iid=1"
+  },
+  "Ojama Trio": {
+    "jpName": "おジャマトリオ",
+    "ruby": "おジャマトリオ",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "①：相手フィールドに「おジャマトークン」（獣族・光・星２・攻０／守１０００）３体を守備表示で特殊召喚する。このトークンはアドバンス召喚のためにはリリースできない。「おジャマトークン」が破壊された時にそのコントローラーは１体につき３００ダメージを受ける。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5738&iid=1"
+  },
+  "Overload Fusion": {
+    "jpName": "オーバーロード・フュージョン",
+    "ruby": "オーバーロード・フュージョン",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：自分のフィールド・墓地のモンスターを融合素材として除外し、機械族・闇属性の融合モンスター１体を融合召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6783&iid=1"
+  },
   "Mermail Abysslinde": {
     "jpName": "水精鱗－アビスリンデ",
     "ruby": "マーメイル－アビスリンデ",
@@ -5708,36 +6289,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "フィールド上のこのカードが破壊され墓地へ送られた場合、デッキから「水精鱗－アビスリンデ」以外の「水精鱗」と名のついたモンスター１体を特殊召喚できる。「水精鱗－アビスリンデ」の効果は１ターンに１度しか使用できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10236&iid=1"
-  },
-  "Mermail Abyssturge": {
-    "jpName": "水精鱗－アビスタージ",
-    "ruby": "マーメイル－アビスタージ",
-    "attribute": "水属性",
-    "level": "レベル 4",
-    "race": "魚族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1700",
-    "def": "1100",
-    "effectIcons": [],
-    "text": "このカードが召喚・特殊召喚に成功した時、手札の水属性モンスター１体を墓地へ捨てて発動できる。自分の墓地からレベル３以下の水属性モンスター１体を選択して手札に加える。「水精鱗－アビスタージ」の効果は１ターンに１度しか使用できない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10239&iid=1"
-  },
-  "Mermail Abyssmegalo": {
-    "jpName": "水精鱗－メガロアビス",
-    "ruby": "マーメイル－メガロアビス",
-    "attribute": "水属性",
-    "level": "レベル 7",
-    "race": "海竜族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "2400",
-    "def": "1900",
-    "effectIcons": [],
-    "text": "①：手札からこのカード以外の水属性モンスター２体を墓地へ捨てて発動できる。このカードを手札から特殊召喚する。②：このカードの①の効果で特殊召喚に成功した時に発動できる。デッキから「アビス」魔法・罠カード１枚を手札に加える。③：このカード以外の自分フィールドの表側攻撃表示の水属性モンスター１体をリリースして発動できる。このターン、このカードは１度のバトルフェイズ中に２回攻撃できる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10242&iid=1"
   },
   "Mermail Abysspike": {
     "jpName": "水精鱗－アビスパイク",
@@ -5754,6 +6305,36 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカードが召喚・特殊召喚に成功した時、手札の水属性モンスター１体を墓地へ捨てて発動できる。デッキからレベル３の水属性モンスター１体を手札に加える。「水精鱗－アビスパイク」の効果は１ターンに１度しか使用できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10240&iid=1"
   },
+  "Mermail Abyssmegalo": {
+    "jpName": "水精鱗－メガロアビス",
+    "ruby": "マーメイル－メガロアビス",
+    "attribute": "水属性",
+    "level": "レベル 7",
+    "race": "海竜族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "2400",
+    "def": "1900",
+    "effectIcons": [],
+    "text": "①：手札からこのカード以外の水属性モンスター２体を墓地へ捨てて発動できる。このカードを手札から特殊召喚する。②：このカードの①の効果で特殊召喚に成功した時に発動できる。デッキから「アビス」魔法・罠カード１枚を手札に加える。③：このカード以外の自分フィールドの表側攻撃表示の水属性モンスター１体をリリースして発動できる。このターン、このカードは１度のバトルフェイズ中に２回攻撃できる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10242&iid=1"
+  },
+  "Mermail Abyssturge": {
+    "jpName": "水精鱗－アビスタージ",
+    "ruby": "マーメイル－アビスタージ",
+    "attribute": "水属性",
+    "level": "レベル 4",
+    "race": "魚族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1700",
+    "def": "1100",
+    "effectIcons": [],
+    "text": "このカードが召喚・特殊召喚に成功した時、手札の水属性モンスター１体を墓地へ捨てて発動できる。自分の墓地からレベル３以下の水属性モンスター１体を選択して手札に加える。「水精鱗－アビスタージ」の効果は１ターンに１度しか使用できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10239&iid=1"
+  },
   "Atlantean Heavy Infantry": {
     "jpName": "海皇の重装兵",
     "ruby": "かいおうのじゅうそうへい",
@@ -5768,21 +6349,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：このカードがモンスターゾーンに存在する限り、自分は通常召喚に加えて１度だけ、自分メインフェイズにレベル４以下の海竜族モンスター１体を召喚できる。②：このカードが水属性モンスターの効果を発動するために墓地へ送られた場合、相手フィールドの表側表示のカード１枚を対象として発動する。その相手の表側表示のカードを破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10221&iid=1"
-  },
-  "Atlantean Marksman": {
-    "jpName": "海皇の狙撃兵",
-    "ruby": "かいおうのそげきへい",
-    "attribute": "水属性",
-    "level": "レベル 3",
-    "race": "海竜族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1400",
-    "def": "0",
-    "effectIcons": [],
-    "text": "このカードが相手ライフに戦闘ダメージを与えた時、デッキから「海皇の狙撃兵」以外のレベル４以下の「海皇」と名のついた海竜族モンスター１体を特殊召喚できる。また、このカードが水属性モンスターの効果を発動するために墓地へ送られた時、相手フィールド上にセットされたカード１枚を選択して破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10220&iid=1"
   },
   "Atlantean Dragoons": {
     "jpName": "海皇の竜騎隊",
@@ -5799,6 +6365,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードがモンスターゾーンに存在する限り、自分のレベル３以下の海竜族モンスターは直接攻撃できる。②：このカードが水属性モンスターの効果を発動するために墓地へ送られた場合に発動する。デッキから「海皇の竜騎隊」以外の海竜族モンスター１体を手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10219&iid=1"
   },
+  "Atlantean Marksman": {
+    "jpName": "海皇の狙撃兵",
+    "ruby": "かいおうのそげきへい",
+    "attribute": "水属性",
+    "level": "レベル 3",
+    "race": "海竜族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1400",
+    "def": "0",
+    "effectIcons": [],
+    "text": "このカードが相手ライフに戦闘ダメージを与えた時、デッキから「海皇の狙撃兵」以外のレベル４以下の「海皇」と名のついた海竜族モンスター１体を特殊召喚できる。また、このカードが水属性モンスターの効果を発動するために墓地へ送られた時、相手フィールド上にセットされたカード１枚を選択して破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10220&iid=1"
+  },
   "Mermail Abyssgunde": {
     "jpName": "水精鱗－アビスグンデ",
     "ruby": "マーメイル－アビスグンデ",
@@ -5813,6 +6394,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "このカードが手札から墓地へ捨てられた場合、自分の墓地から「水精鱗－アビスグンデ」以外の「水精鱗」と名のついたモンスター１体を選択して特殊召喚できる。「水精鱗－アビスグンデ」の効果は１ターンに１度しか使用できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10237&iid=1"
+  },
+  "Salvage": {
+    "jpName": "サルベージ",
+    "ruby": "サルベージ",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：自分の墓地の攻撃力１５００以下の水属性モンスター２体を対象として発動できる。その水属性モンスターを手札に加える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5908&iid=1"
   },
   "Wind-Up Zenmaines": {
     "jpName": "発条機雷ゼンマイン",
@@ -5842,17 +6434,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "デッキから「水精鱗」と名のついたモンスター１体を特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化される。また、このカードがフィールド上に存在する限り、自分は魔法カードを発動できない。このカードがフィールド上から離れた時、そのモンスターを破壊する。このカードは発動後、次の相手のエンドフェイズ時に破壊される。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10294&iid=1"
-  },
-  "Salvage": {
-    "jpName": "サルベージ",
-    "ruby": "サルベージ",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "①：自分の墓地の攻撃力１５００以下の水属性モンスター２体を対象として発動できる。その水属性モンスターを手札に加える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5908&iid=1"
   },
   "Deep Sea Diva": {
     "jpName": "深海のディーヴァ",
@@ -5886,22 +6467,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除き、このカードの攻撃力以下の攻撃力を持つ相手フィールドのモンスター１体を対象として発動できる。そのモンスターを墓地へ送り、相手に１０００ダメージを与える。この効果を発動するターン、このカードは攻撃できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10129&iid=1"
   },
-  "Maestroke the Symphony Djinn": {
-    "jpName": "交響魔人マエストローク",
-    "ruby": "こうきょうまじんマエストローク",
-    "attribute": "闇属性",
-    "level": "ランク 4",
-    "race": "悪魔族",
-    "cardTypes": [
-      "エクシーズ",
-      "効果"
-    ],
-    "atk": "1800",
-    "def": "2300",
-    "effectIcons": [],
-    "text": "レベル４モンスター×２\n１ターンに１度、このカードのエクシーズ素材を１つ取り除き、相手フィールド上に表側攻撃表示で存在するモンスター１体を選択して発動できる。選択したモンスターを裏側守備表示にする。また、このカードがフィールド上に表側表示で存在する限り、自分フィールド上の「魔人」と名のついたエクシーズモンスターが破壊される場合、代わりにそのモンスターのエクシーズ素材を１つ取り除く事ができる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10128&iid=1"
-  },
   "Mermail Abysstrite": {
     "jpName": "水精鱗－アビストリーテ",
     "ruby": "マーメイル－アビストリーテ",
@@ -5934,6 +6499,22 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "水属性レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。EXデッキからランク３以下の水属性Xモンスター１体を特殊召喚する。この効果の発動後、ターン終了時までこのカードは攻撃できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10332&iid=1"
   },
+  "Maestroke the Symphony Djinn": {
+    "jpName": "交響魔人マエストローク",
+    "ruby": "こうきょうまじんマエストローク",
+    "attribute": "闇属性",
+    "level": "ランク 4",
+    "race": "悪魔族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "1800",
+    "def": "2300",
+    "effectIcons": [],
+    "text": "レベル４モンスター×２\n１ターンに１度、このカードのエクシーズ素材を１つ取り除き、相手フィールド上に表側攻撃表示で存在するモンスター１体を選択して発動できる。選択したモンスターを裏側守備表示にする。また、このカードがフィールド上に表側表示で存在する限り、自分フィールド上の「魔人」と名のついたエクシーズモンスターが破壊される場合、代わりにそのモンスターのエクシーズ素材を１つ取り除く事ができる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10128&iid=1"
+  },
   "Dewloren, Tiger King of the Ice Barrier": {
     "jpName": "Dewloren, Tiger King of the Ice Barrier",
     "attribute": "WATER",
@@ -5947,22 +6528,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "1 Tuner + 1 or more non-Tuner WATER monsters\nOnce per turn, you can return any number of face-up cards you control to the owner's hand. For each card returned to the owner's hand by this effect, this card gains 500 ATK until the End Phase.",
     "url": "https://ygoprodeck.com/card/dewloren-tiger-king-of-the-ice-barrier-5932"
-  },
-  "Gungnir, Dragon of the Ice Barrier": {
-    "jpName": "氷結界の龍 グングニール",
-    "ruby": "ひょうけっかいのりゅう　グングニール",
-    "attribute": "水属性",
-    "level": "レベル 7",
-    "race": "ドラゴン族",
-    "cardTypes": [
-      "シンクロ",
-      "効果"
-    ],
-    "atk": "2500",
-    "def": "1700",
-    "effectIcons": [],
-    "text": "チューナー＋チューナー以外の水属性モンスター１体以上\n①：１ターンに１度、手札を２枚まで墓地へ捨て、捨てた数だけ相手フィールドのカードを対象として発動できる。そのカードを破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8262&iid=1"
   },
   "Diamond Dire Wolf": {
     "jpName": "恐牙狼 ダイヤウルフ",
@@ -5996,6 +6561,22 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。このカードの表示形式によって以下の効果を適用する。\n●攻撃表示：このターン、このカードが相手モンスターに攻撃するダメージステップの間、このカードの攻撃力は１０００アップし、その相手モンスターの攻撃力は５００ダウンする。\n●守備表示：相手に８００ダメージを与える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10263&iid=1"
   },
+  "Gungnir, Dragon of the Ice Barrier": {
+    "jpName": "氷結界の龍 グングニール",
+    "ruby": "ひょうけっかいのりゅう　グングニール",
+    "attribute": "水属性",
+    "level": "レベル 7",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "シンクロ",
+      "効果"
+    ],
+    "atk": "2500",
+    "def": "1700",
+    "effectIcons": [],
+    "text": "チューナー＋チューナー以外の水属性モンスター１体以上\n①：１ターンに１度、手札を２枚まで墓地へ捨て、捨てた数だけ相手フィールドのカードを対象として発動できる。そのカードを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8262&iid=1"
+  },
   "Wind-Up Magician": {
     "jpName": "ゼンマイマジシャン",
     "ruby": "ゼンマイマジシャン",
@@ -6010,21 +6591,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "「ゼンマイマジシャン」以外の「ゼンマイ」と名のついたモンスターの効果が発動した場合、自分のデッキから「ゼンマイ」と名のついたレベル４以下のモンスター１体を表側守備表示で特殊召喚する事ができる。この効果はこのカードがフィールド上に表側表示で存在する限り１度しか使用できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9631&iid=1"
-  },
-  "Wind-Up Shark": {
-    "jpName": "ゼンマイシャーク",
-    "ruby": "ゼンマイシャーク",
-    "attribute": "水属性",
-    "level": "レベル 4",
-    "race": "魚族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1500",
-    "def": "1300",
-    "effectIcons": [],
-    "text": "①：自分フィールドに「ゼンマイ」モンスターが召喚・特殊召喚された時に発動できる。このカードを手札から特殊召喚する。②：１ターンに１度、以下の効果から１つを選択して発動できる。●このカードのレベルをターン終了時まで１つ上げる。●このカードのレベルをターン終了時まで１つ下げる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10019&iid=1"
   },
   "Skull Meister": {
     "jpName": "スカル・マイスター",
@@ -6056,50 +6622,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカードは闇属性モンスターとの戦闘では破壊されず、その戦闘によって発生する自分への戦闘ダメージは０になる。また、このカードがフィールド上に表側表示で存在する限り、闇属性モンスターは攻撃宣言できず、お互いに闇属性モンスターを召喚・特殊召喚できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8644&iid=1"
   },
-  "Wind-Up Warrior": {
-    "jpName": "ゼンマイウォリアー",
-    "ruby": "ゼンマイウォリアー",
-    "attribute": "地属性",
+  "Wind-Up Shark": {
+    "jpName": "ゼンマイシャーク",
+    "ruby": "ゼンマイシャーク",
+    "attribute": "水属性",
     "level": "レベル 4",
-    "race": "戦士族",
+    "race": "魚族",
     "cardTypes": [
       "効果"
     ],
-    "atk": "1200",
-    "def": "1800",
+    "atk": "1500",
+    "def": "1300",
     "effectIcons": [],
-    "text": "自分フィールド上に表側表示で存在する「ゼンマイ」と名のついたモンスター１体を選択して発動する事ができる。エンドフェイズ時まで選択したモンスター１体のレベルを１つ上げ、攻撃力を６００ポイントアップする。この効果はこのカードがフィールド上に表側表示で存在する限り１度しか使用できない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9740&iid=1"
-  },
-  "Wind-Up Rabbit": {
-    "jpName": "ゼンマイラビット",
-    "ruby": "ゼンマイラビット",
-    "attribute": "地属性",
-    "level": "レベル 3",
-    "race": "獣戦士族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1400",
-    "def": "600",
-    "effectIcons": [],
-    "text": "自分フィールド上の「ゼンマイ」と名のついたモンスター１体を選択して発動できる。選択したモンスターを次の自分のスタンバイフェイズ時までゲームから除外する。この効果は相手ターンでも発動できる。また、この効果はこのカードがフィールド上に表側表示で存在する限り１度しか使用できない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9866&iid=1"
-  },
-  "Tour Guide From the Underworld": {
-    "jpName": "魔界発現世行きデスガイド",
-    "ruby": "まかいはつげんせゆきデスガイド",
-    "attribute": "闇属性",
-    "level": "レベル 3",
-    "race": "悪魔族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1000",
-    "def": "600",
-    "effectIcons": [],
-    "text": "①：このカードが召喚した時に発動できる。手札・デッキから悪魔族・レベル３モンスター１体を特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化され、S素材にできない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9702&iid=1"
+    "text": "①：自分フィールドに「ゼンマイ」モンスターが召喚・特殊召喚された時に発動できる。このカードを手札から特殊召喚する。②：１ターンに１度、以下の効果から１つを選択して発動できる。●このカードのレベルをターン終了時まで１つ上げる。●このカードのレベルをターン終了時まで１つ下げる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10019&iid=1"
   },
   "Wind-Up Rat": {
     "jpName": "ゼンマイネズミ",
@@ -6116,6 +6652,51 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "自分のメインフェイズ時に発動できる。自分フィールド上に表側攻撃表示で存在するこのカードを表側守備表示に変更し、自分の墓地の「ゼンマイ」と名のついたモンスター１体を選択して表側守備表示で特殊召喚する。この効果はこのカードがフィールド上に表側表示で存在する限り１度しか使用できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9897&iid=1"
   },
+  "Wind-Up Rabbit": {
+    "jpName": "ゼンマイラビット",
+    "ruby": "ゼンマイラビット",
+    "attribute": "地属性",
+    "level": "レベル 3",
+    "race": "獣戦士族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1400",
+    "def": "600",
+    "effectIcons": [],
+    "text": "自分フィールド上の「ゼンマイ」と名のついたモンスター１体を選択して発動できる。選択したモンスターを次の自分のスタンバイフェイズ時までゲームから除外する。この効果は相手ターンでも発動できる。また、この効果はこのカードがフィールド上に表側表示で存在する限り１度しか使用できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9866&iid=1"
+  },
+  "Wind-Up Warrior": {
+    "jpName": "ゼンマイウォリアー",
+    "ruby": "ゼンマイウォリアー",
+    "attribute": "地属性",
+    "level": "レベル 4",
+    "race": "戦士族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1200",
+    "def": "1800",
+    "effectIcons": [],
+    "text": "自分フィールド上に表側表示で存在する「ゼンマイ」と名のついたモンスター１体を選択して発動する事ができる。エンドフェイズ時まで選択したモンスター１体のレベルを１つ上げ、攻撃力を６００ポイントアップする。この効果はこのカードがフィールド上に表側表示で存在する限り１度しか使用できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9740&iid=1"
+  },
+  "Tour Guide From the Underworld": {
+    "jpName": "魔界発現世行きデスガイド",
+    "ruby": "まかいはつげんせゆきデスガイド",
+    "attribute": "闇属性",
+    "level": "レベル 3",
+    "race": "悪魔族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1000",
+    "def": "600",
+    "effectIcons": [],
+    "text": "①：このカードが召喚した時に発動できる。手札・デッキから悪魔族・レベル３モンスター１体を特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化され、S素材にできない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9702&iid=1"
+  },
   "Wind-Up Factory": {
     "jpName": "Wind-Up Factory",
     "race": "Continuous",
@@ -6125,17 +6706,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "Once per turn, if an effect of a \"Wind-Up\" monster is activated (except during the Damage Step): You can add 1 Level 4 or lower \"Wind-Up\" monster from your Deck to your hand.",
     "url": "https://ygoprodeck.com/card/wind-up-factory-7972"
-  },
-  "Night Beam": {
-    "jpName": "ナイト・ショット",
-    "ruby": "ナイト・ショット",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "①：相手フィールドにセットされた魔法・罠カード１枚を対象として発動できる。セットされたそのカードを破壊する。このカードの発動に対して相手は対象のカードを発動できない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10078&iid=1"
   },
   "Fire Formation - Tenki": {
     "jpName": "炎舞－「天璣」",
@@ -6149,6 +6719,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "このカード名のカードは１ターンに１枚しか発動できない。\n①：このカードの発動時の効果処理として、デッキからレベル４以下の獣戦士族モンスター１体を手札に加える事ができる。\n②：このカードが魔法＆罠ゾーンに存在する限り、自分フィールドの獣戦士族モンスターの攻撃力は１００アップする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10418&iid=1"
+  },
+  "Night Beam": {
+    "jpName": "ナイト・ショット",
+    "ruby": "ナイト・ショット",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：相手フィールドにセットされた魔法・罠カード１枚を対象として発動できる。セットされたそのカードを破壊する。このカードの発動に対して相手は対象のカードを発動できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10078&iid=1"
   },
   "Brotherhood of the Fire Fist - Bear": {
     "jpName": "暗炎星－ユウシ",
@@ -6164,54 +6745,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "１ターンに１度、このカードが相手ライフに戦闘ダメージを与えた時、デッキから「炎舞」と名のついた魔法カード１枚を選んで自分フィールド上にセットできる。また、１ターンに１度、自分フィールド上に表側表示で存在する「炎舞」と名のついた魔法・罠カード１枚を墓地へ送って発動できる。フィールド上のモンスター１体を選択して破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10383&iid=1"
-  },
-  "Number 69: Heraldry Crest": {
-    "jpName": "No.69 紋章神コート・オブ・アームズ",
-    "ruby": "ナンバーズ６９　ゴッド・メダリオンコート・オブ・アームズ",
-    "attribute": "光属性",
-    "level": "ランク 4",
-    "race": "サイキック族",
-    "cardTypes": [
-      "エクシーズ",
-      "効果"
-    ],
-    "atk": "2600",
-    "def": "1400",
-    "effectIcons": [],
-    "text": "レベル４モンスター×３\nこのカード名の②の効果は１ターンに１度しか使用できない。\n①：このカードが特殊召喚した場合に発動する。このカード以外のフィールドの全てのXモンスターの効果は無効化される。\n②：フィールドの他のXモンスター１体を対象として発動できる。このカードはエンドフェイズまで、そのモンスターの元々のカード名・効果と同じカード名・効果を得る。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10323&iid=1"
-  },
-  "Number 61: Volcasaurus": {
-    "jpName": "No.61 ヴォルカザウルス",
-    "ruby": "ナンバーズ６１　ヴォルカザウルス",
-    "attribute": "炎属性",
-    "level": "ランク 5",
-    "race": "恐竜族",
-    "cardTypes": [
-      "エクシーズ",
-      "効果"
-    ],
-    "atk": "2500",
-    "def": "1000",
-    "effectIcons": [],
-    "text": "レベル５モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除き、相手フィールドの表側表示モンスター１体を対象として発動できる（この効果を発動するターン、このカードは直接攻撃できない）。その相手モンスターを破壊し、その元々の攻撃力分のダメージを相手に与える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9853&iid=1"
-  },
-  "M-X-Saber Invoker": {
-    "jpName": "M.X－セイバー インヴォーカー",
-    "ruby": "ミッシングエックス－セイバー　インヴォーカー",
-    "attribute": "地属性",
-    "level": "ランク 3",
-    "race": "戦士族",
-    "cardTypes": [
-      "エクシーズ",
-      "効果"
-    ],
-    "atk": "1600",
-    "def": "500",
-    "effectIcons": [],
-    "text": "レベル３モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。戦士族か獣戦士族の地属性・レベル４モンスター１体をデッキから守備表示で特殊召喚する。この効果で特殊召喚したモンスターはエンドフェイズに破壊される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9874&iid=1"
   },
   "Wind-Up Carrier Zenmaity": {
     "jpName": "発条空母ゼンマイティ",
@@ -6229,6 +6762,54 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル３モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。手札・デッキから「ゼンマイ」モンスター１体を特殊召喚する。②：フィールドの表側表示の「ゼンマイ」モンスターが戦闘以外で破壊され自分の墓地へ送られた時、このカードのX素材を１つ取り除き、その「ゼンマイ」モンスター１体を対象として発動できる。そのモンスターを手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9918&iid=1"
   },
+  "Number 61: Volcasaurus": {
+    "jpName": "No.61 ヴォルカザウルス",
+    "ruby": "ナンバーズ６１　ヴォルカザウルス",
+    "attribute": "炎属性",
+    "level": "ランク 5",
+    "race": "恐竜族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "2500",
+    "def": "1000",
+    "effectIcons": [],
+    "text": "レベル５モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除き、相手フィールドの表側表示モンスター１体を対象として発動できる（この効果を発動するターン、このカードは直接攻撃できない）。その相手モンスターを破壊し、その元々の攻撃力分のダメージを相手に与える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9853&iid=1"
+  },
+  "Number 69: Heraldry Crest": {
+    "jpName": "No.69 紋章神コート・オブ・アームズ",
+    "ruby": "ナンバーズ６９　ゴッド・メダリオンコート・オブ・アームズ",
+    "attribute": "光属性",
+    "level": "ランク 4",
+    "race": "サイキック族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "2600",
+    "def": "1400",
+    "effectIcons": [],
+    "text": "レベル４モンスター×３\nこのカード名の②の効果は１ターンに１度しか使用できない。\n①：このカードが特殊召喚した場合に発動する。このカード以外のフィールドの全てのXモンスターの効果は無効化される。\n②：フィールドの他のXモンスター１体を対象として発動できる。このカードはエンドフェイズまで、そのモンスターの元々のカード名・効果と同じカード名・効果を得る。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10323&iid=1"
+  },
+  "M-X-Saber Invoker": {
+    "jpName": "M.X－セイバー インヴォーカー",
+    "ruby": "ミッシングエックス－セイバー　インヴォーカー",
+    "attribute": "地属性",
+    "level": "ランク 3",
+    "race": "戦士族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "1600",
+    "def": "500",
+    "effectIcons": [],
+    "text": "レベル３モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。戦士族か獣戦士族の地属性・レベル４モンスター１体をデッキから守備表示で特殊召喚する。この効果で特殊召喚したモンスターはエンドフェイズに破壊される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9874&iid=1"
+  },
   "Number 106: Giant Hand": {
     "jpName": "No.106 巨岩掌ジャイアント・ハンド",
     "ruby": "ナンバーズ１０６ きょがんしょうジャイアント・ハンド",
@@ -6244,6 +6825,22 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "レベル４モンスター×２\n①：相手フィールドのモンスターの効果が発動した時、このカードのX素材を２つ取り除き、相手フィールドの効果モンスター１体を対象として発動できる。このモンスターが表側表示で存在する間、対象の効果モンスターの効果は無効化され、表示形式の変更もできない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10457&iid=1"
+  },
+  "Gaia Dragon, the Thunder Charger": {
+    "jpName": "迅雷の騎士ガイアドラグーン",
+    "ruby": "じんらいのきしガイアドラグーン",
+    "attribute": "風属性",
+    "level": "ランク 7",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "2600",
+    "def": "2100",
+    "effectIcons": [],
+    "text": "レベル７モンスター×２\nこのカードは自分フィールドのランク５・６のXモンスターの上に重ねてX召喚する事もできる。①：このカードが守備表示モンスターを攻撃した場合、その守備力を攻撃力が超えた分だけ戦闘ダメージを与える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10069&iid=1"
   },
   "Photon Papilloperative": {
     "jpName": "フォトン・バタフライ・アサシン",
@@ -6277,22 +6874,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル５モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除き、フィールドの裏側表示カード２枚を対象として発動できる。そのカードを破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9873&iid=1"
   },
-  "Gaia Dragon, the Thunder Charger": {
-    "jpName": "迅雷の騎士ガイアドラグーン",
-    "ruby": "じんらいのきしガイアドラグーン",
-    "attribute": "風属性",
-    "level": "ランク 7",
-    "race": "ドラゴン族",
-    "cardTypes": [
-      "エクシーズ",
-      "効果"
-    ],
-    "atk": "2600",
-    "def": "2100",
-    "effectIcons": [],
-    "text": "レベル７モンスター×２\nこのカードは自分フィールドのランク５・６のXモンスターの上に重ねてX召喚する事もできる。①：このカードが守備表示モンスターを攻撃した場合、その守備力を攻撃力が超えた分だけ戦闘ダメージを与える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10069&iid=1"
-  },
   "Soul Drain": {
     "jpName": "ソウルドレイン",
     "ruby": "ソウルドレイン",
@@ -6305,6 +6886,19 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "１０００ライフポイントを払って発動できる。このカードがフィールド上に存在する限り、ゲームから除外されているモンスターの効果及び墓地に存在するモンスターの効果は発動できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10208&iid=1"
+  },
+  "Black Garden": {
+    "jpName": "ブラック・ガーデン",
+    "ruby": "ブラック・ガーデン",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "フィールド"
+    ],
+    "text": "①：「ブラック・ガーデン」の効果以外でモンスターが表側表示で召喚・特殊召喚される度に発動する。そのモンスターの攻撃力を半分にする。その後、そのコントローラーは、相手のフィールドに「ローズ・トークン」（植物族・闇・星２・攻／守８００）１体を攻撃表示で特殊召喚する。\n②：フィールドの全ての植物族モンスターの攻撃力の合計と同じ攻撃力を持つ、自分の墓地のモンスター１体を対象として発動できる。このカード及びフィールドの植物族モンスターを全て破壊する。全て破壊した場合、さらに対象のモンスターを特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7904&iid=1"
   },
   "ZERO-MAX": {
     "jpName": "ZERO－MAX",
@@ -6327,43 +6921,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "元々の攻撃力よりも高い攻撃力を持つフィールド上のモンスターを全て破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7672&iid=1"
-  },
-  "Dimensional Fissure": {
-    "jpName": "次元の裂け目",
-    "ruby": "じげんのさけめ",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [
-      "永続"
-    ],
-    "text": "①：このカードが魔法＆罠ゾーンに存在する限り、墓地へ送られるモンスターは墓地へは行かず除外される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6707&iid=1"
-  },
-  "Infernity Break": {
-    "jpName": "インフェルニティ・ブレイク",
-    "ruby": "インフェルニティ・ブレイク",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "自分の手札が０枚の場合に発動できる。自分の墓地の「インフェルニティ」と名のついたカード１枚を選択してゲームから除外し、相手フィールド上のカード１枚を選択して破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8844&iid=1"
-  },
-  "Black Garden": {
-    "jpName": "ブラック・ガーデン",
-    "ruby": "ブラック・ガーデン",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [
-      "フィールド"
-    ],
-    "text": "①：「ブラック・ガーデン」の効果以外でモンスターが表側表示で召喚・特殊召喚される度に発動する。そのモンスターの攻撃力を半分にする。その後、そのコントローラーは、相手のフィールドに「ローズ・トークン」（植物族・闇・星２・攻／守８００）１体を攻撃表示で特殊召喚する。\n②：フィールドの全ての植物族モンスターの攻撃力の合計と同じ攻撃力を持つ、自分の墓地のモンスター１体を対象として発動できる。このカード及びフィールドの植物族モンスターを全て破壊する。全て破壊した場合、さらに対象のモンスターを特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7904&iid=1"
   },
   "Kamionwizard": {
     "jpName": "カオス・ウィザード",
@@ -6396,6 +6953,32 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除き、以下の効果から１つを選択して発動できる。●デッキからカード１枚を選んで墓地へ送る。●デッキからモンスター１体を選んでデッキの一番上に置く。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9821&iid=1"
   },
+  "Infernity Break": {
+    "jpName": "インフェルニティ・ブレイク",
+    "ruby": "インフェルニティ・ブレイク",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "自分の手札が０枚の場合に発動できる。自分の墓地の「インフェルニティ」と名のついたカード１枚を選択してゲームから除外し、相手フィールド上のカード１枚を選択して破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8844&iid=1"
+  },
+  "Fusionist": {
+    "jpName": "フュージョニスト",
+    "ruby": "フュージョニスト",
+    "attribute": "地属性",
+    "level": "レベル 3",
+    "race": "獣族",
+    "cardTypes": [
+      "融合"
+    ],
+    "atk": "900",
+    "def": "700",
+    "effectIcons": [],
+    "text": "「プチテンシ」＋「スリーピィ」",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4195&iid=1"
+  },
   "Void Ogre Dragon": {
     "jpName": "煉獄龍 オーガ・ドラグーン",
     "ruby": "れんごくりゅう　オーガ・ドラグーン",
@@ -6412,6 +6995,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "闇属性チューナー＋チューナー以外のモンスター１体以上\n自分の手札が０枚の場合、１ターンに１度、相手が魔法・罠カードを発動した時に発動できる。その発動を無効にし破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9970&iid=1"
   },
+  "Breakthrough Skill": {
+    "jpName": "ブレイクスルー・スキル",
+    "ruby": "ブレイクスルー・スキル",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "①：相手フィールドの効果モンスター１体を対象として発動できる。その相手モンスターの効果をターン終了時まで無効にする。②：自分ターンに墓地のこのカードを除外し、相手フィールドの効果モンスター１体を対象として発動できる。その相手の効果モンスターの効果をターン終了時まで無効にする。この効果はこのカードが墓地へ送られたターンには発動できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10437&iid=1"
+  },
   "Hundred Eyes Dragon": {
     "jpName": "ワンハンドレッド・アイ・ドラゴン",
     "ruby": "ワンハンドレッド・アイ・ドラゴン",
@@ -6427,21 +7021,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "闇属性チューナー＋チューナー以外の悪魔族モンスター１体以上\n①：１ターンに１度、自分の墓地からレベル６以下の闇属性の効果モンスター１体を除外して発動できる。このカードはエンドフェイズまで、そのモンスターの元々のカード名・効果と同じカード名・効果を得る。\n②：このカードが破壊され墓地へ送られた場合に発動する。デッキから「地縛神」モンスター１体を手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8604&iid=1"
-  },
-  "Fusionist": {
-    "jpName": "フュージョニスト",
-    "ruby": "フュージョニスト",
-    "attribute": "地属性",
-    "level": "レベル 3",
-    "race": "獣族",
-    "cardTypes": [
-      "融合"
-    ],
-    "atk": "900",
-    "def": "700",
-    "effectIcons": [],
-    "text": "「プチテンシ」＋「スリーピィ」",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4195&iid=1"
   },
   "Deck Lockdown": {
     "jpName": "デッキロック",
@@ -6486,16 +7065,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードが召喚に成功した時に発動できる。手札からレベル４の「セイクリッド」モンスター１体を特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9809&iid=1"
   },
-  "Breakthrough Skill": {
-    "jpName": "ブレイクスルー・スキル",
-    "ruby": "ブレイクスルー・スキル",
-    "attribute": "罠",
+  "Constellar Sombre": {
+    "jpName": "セイクリッド・ソンブレス",
+    "ruby": "セイクリッド・ソンブレス",
+    "attribute": "光属性",
+    "level": "レベル 4",
+    "race": "天使族",
     "cardTypes": [
-      "罠"
+      "効果"
     ],
+    "atk": "1550",
+    "def": "1600",
     "effectIcons": [],
-    "text": "①：相手フィールドの効果モンスター１体を対象として発動できる。その相手モンスターの効果をターン終了時まで無効にする。②：自分ターンに墓地のこのカードを除外し、相手フィールドの効果モンスター１体を対象として発動できる。その相手の効果モンスターの効果をターン終了時まで無効にする。この効果はこのカードが墓地へ送られたターンには発動できない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10437&iid=1"
+    "text": "「セイクリッド・ソンブレス」の①②③の効果はそれぞれ１ターンに１度しか使用できない。①：自分の墓地の「セイクリッド」モンスター１体を除外し、自分の墓地の「セイクリッド」モンスター１体を対象として発動できる。そのモンスターを手札に加える。②：このカードの①の効果を適用したターンのメインフェイズに発動できる。「セイクリッド」モンスター１体を召喚する。③：このカードが墓地へ送られたターン、「セイクリッド」モンスターを召喚する場合に必要なリリースを１体少なくできる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10440&iid=1"
   },
   "Constellar Pollux": {
     "jpName": "セイクリッド・ポルクス",
@@ -6528,19 +7111,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "光属性レベル５モンスター×２\n①：自分・相手ターンに１度、このカードのX素材を１つ取り除き、フィールドのカード１枚を対象として発動できる。そのカードを手札に戻す。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9824&iid=1"
   },
-  "Safe Zone": {
-    "jpName": "安全地帯",
-    "ruby": "あんぜんちたい",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [
-      "永続"
-    ],
-    "text": "フィールドの表側攻撃表示モンスター１体を対象としてこのカードを発動できる。①：このカードが魔法＆罠ゾーンに存在する限り、その表側表示モンスターは、相手の効果の対象にならず、戦闘及び相手の効果では破壊されず、相手に直接攻撃できない。このカードがフィールドから離れた時にそのモンスターは破壊される。そのモンスターがフィールドから離れた時にこのカードは破壊される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9549&iid=1"
-  },
   "Constellar Ptolemy M7": {
     "jpName": "セイクリッド・トレミスM７",
     "ruby": "セイクリッド・トレミスメシエセブン",
@@ -6556,37 +7126,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "レベル６モンスター×２\nこのカードは「セイクリッド・トレミスM７」以外の自分フィールドの「セイクリッド」Xモンスターの上に重ねてX召喚する事もできる。\nこの方法で特殊召喚したターン、このカードの①の効果は発動できない。\n①：１ターンに１度、このカードのX素材を１つ取り除き、自分か相手のフィールド・墓地のモンスター１体を対象として発動できる。そのモンスターを手札に戻す。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10004&iid=1"
-  },
-  "Constellar Sombre": {
-    "jpName": "セイクリッド・ソンブレス",
-    "ruby": "セイクリッド・ソンブレス",
-    "attribute": "光属性",
-    "level": "レベル 4",
-    "race": "天使族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1550",
-    "def": "1600",
-    "effectIcons": [],
-    "text": "「セイクリッド・ソンブレス」の①②③の効果はそれぞれ１ターンに１度しか使用できない。①：自分の墓地の「セイクリッド」モンスター１体を除外し、自分の墓地の「セイクリッド」モンスター１体を対象として発動できる。そのモンスターを手札に加える。②：このカードの①の効果を適用したターンのメインフェイズに発動できる。「セイクリッド」モンスター１体を召喚する。③：このカードが墓地へ送られたターン、「セイクリッド」モンスターを召喚する場合に必要なリリースを１体少なくできる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10440&iid=1"
-  },
-  "Heroic Champion - Excalibur": {
-    "jpName": "H－C エクスカリバー",
-    "ruby": "ヒロイック－チャンピオン　エクスカリバー",
-    "attribute": "光属性",
-    "level": "ランク 4",
-    "race": "戦士族",
-    "cardTypes": [
-      "エクシーズ",
-      "効果"
-    ],
-    "atk": "2000",
-    "def": "2000",
-    "effectIcons": [],
-    "text": "戦士族レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を２つ取り除いて発動できる。このカードの攻撃力は相手ターン終了時まで元々の攻撃力の倍になる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10171&iid=1"
   },
   "Constellar Omega": {
     "jpName": "セイクリッド・オメガ",
@@ -6604,9 +7143,22 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "光属性レベル４モンスター×２\n①：自分・相手ターンに１度、このカードのX素材を１つ取り除いて発動できる。自分フィールドの全ての「セイクリッド」モンスターは、ターン終了時まで魔法・罠カードの効果を受けない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10013&iid=1"
   },
-  "Starliege Paladynamo": {
-    "jpName": "輝光子パラディオス",
-    "ruby": "きこうしパラディオス",
+  "Safe Zone": {
+    "jpName": "安全地帯",
+    "ruby": "あんぜんちたい",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "フィールドの表側攻撃表示モンスター１体を対象としてこのカードを発動できる。①：このカードが魔法＆罠ゾーンに存在する限り、その表側表示モンスターは、相手の効果の対象にならず、戦闘及び相手の効果では破壊されず、相手に直接攻撃できない。このカードがフィールドから離れた時にそのモンスターは破壊される。そのモンスターがフィールドから離れた時にこのカードは破壊される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9549&iid=1"
+  },
+  "Heroic Champion - Excalibur": {
+    "jpName": "H－C エクスカリバー",
+    "ruby": "ヒロイック－チャンピオン　エクスカリバー",
     "attribute": "光属性",
     "level": "ランク 4",
     "race": "戦士族",
@@ -6615,10 +7167,10 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
       "効果"
     ],
     "atk": "2000",
-    "def": "1000",
+    "def": "2000",
     "effectIcons": [],
-    "text": "光属性レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を２つ取り除き、相手フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターの攻撃力を０にし、その効果を無効にする。②：フィールドのこのカードが相手によって破壊され墓地へ送られた場合に発動する。自分はデッキから１枚ドローする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10340&iid=1"
+    "text": "戦士族レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を２つ取り除いて発動できる。このカードの攻撃力は相手ターン終了時まで元々の攻撃力の倍になる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10171&iid=1"
   },
   "Constellar Praesepe": {
     "jpName": "セイクリッド・ビーハイブ",
@@ -6635,6 +7187,22 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "レベル４「セイクリッド」モンスター×２\n①：１ターンに１度、自分の「セイクリッド」モンスターが戦闘を行うダメージステップ開始時からダメージ計算前までに、このカードのX素材を１つ取り除いて発動できる。そのモンスターの攻撃力はターン終了時まで１０００アップする。この効果は相手ターンでも発動できる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10003&iid=1"
+  },
+  "Starliege Paladynamo": {
+    "jpName": "輝光子パラディオス",
+    "ruby": "きこうしパラディオス",
+    "attribute": "光属性",
+    "level": "ランク 4",
+    "race": "戦士族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "2000",
+    "def": "1000",
+    "effectIcons": [],
+    "text": "光属性レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を２つ取り除き、相手フィールドの表側表示モンスター１体を対象として発動できる。そのモンスターの攻撃力を０にし、その効果を無効にする。②：フィールドのこのカードが相手によって破壊され墓地へ送られた場合に発動する。自分はデッキから１枚ドローする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10340&iid=1"
   },
   "Photon Thrasher": {
     "jpName": "フォトン・スラッシャー",
@@ -6682,6 +7250,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：自分の墓地からモンスター１体を除外して発動できる。このカードの攻撃力は相手ターン終了時まで３００アップする。この効果は１ターンに２度まで使用できる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9994&iid=1"
   },
+  "Evilswarm Mandragora": {
+    "jpName": "ヴェルズ・マンドラゴ",
+    "ruby": "ヴェルズ・マンドラゴ",
+    "attribute": "闇属性",
+    "level": "レベル 4",
+    "race": "植物族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1550",
+    "def": "1450",
+    "effectIcons": [],
+    "text": "①：相手フィールドのモンスターの数が自分フィールドのモンスターより多い場合、このカードは手札から特殊召喚できる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9817&iid=1"
+  },
   "Evilswarm Castor": {
     "jpName": "ヴェルズ・カストル",
     "ruby": "ヴェルズ・カストル",
@@ -6712,6 +7295,19 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカードをリリースして発動できる。相手フィールド上に表側表示で存在するモンスター１体を選択して破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9816&iid=1"
   },
+  "Infestation Pandemic": {
+    "jpName": "侵略の汎発感染",
+    "ruby": "しんりゃくのはんぱつかんせん",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "速攻"
+    ],
+    "text": "①：自分フィールドの全ての「ヴェルズ」モンスターは、ターン終了時までこのカード以外の魔法・罠カードの効果を受けない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10010&iid=1"
+  },
   "Evilswarm Heliotrope": {
     "jpName": "ヴェルズ・ヘリオロープ",
     "ruby": "ヴェルズ・ヘリオロープ",
@@ -6727,21 +7323,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "ルメトモ ヲンエウユシ ツメハ イカハ ンネヤジルナウコウス ノズルエヴンイ イシマタノラレワ ルナクアヤジ テシニイスンユジ",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9813&iid=1"
   },
-  "Evilswarm Mandragora": {
-    "jpName": "ヴェルズ・マンドラゴ",
-    "ruby": "ヴェルズ・マンドラゴ",
-    "attribute": "闇属性",
-    "level": "レベル 4",
-    "race": "植物族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1550",
-    "def": "1450",
-    "effectIcons": [],
-    "text": "①：相手フィールドのモンスターの数が自分フィールドのモンスターより多い場合、このカードは手札から特殊召喚できる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9817&iid=1"
-  },
   "Evilswarm Ketos": {
     "jpName": "Evilswarm Ketos",
     "attribute": "DARK",
@@ -6755,64 +7336,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "You can Tribute this card, then target 1 Spell/Trap Card your opponent controls; destroy that target.",
     "url": "https://ygoprodeck.com/card/evilswarm-ketos-3483"
-  },
-  "Evilswarm Ophion": {
-    "jpName": "ヴェルズ・オピオン",
-    "ruby": "ヴェルズ・オピオン",
-    "attribute": "闇属性",
-    "level": "ランク 4",
-    "race": "ドラゴン族",
-    "cardTypes": [
-      "エクシーズ",
-      "効果"
-    ],
-    "atk": "2550",
-    "def": "1650",
-    "effectIcons": [],
-    "text": "レベル４「ヴェルズ」モンスター×２\n①：X素材を持っているこのカードがモンスターゾーンに存在する限り、お互いにレベル５以上のモンスターを特殊召喚できない。\n②：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。デッキから「侵略の」魔法・罠カード１枚を手札に加える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10006&iid=1"
-  },
-  "Evilswarm Ouroboros": {
-    "jpName": "ヴェルズ・ウロボロス",
-    "ruby": "ヴェルズ・ウロボロス",
-    "attribute": "闇属性",
-    "level": "ランク 4",
-    "race": "ドラゴン族",
-    "cardTypes": [
-      "エクシーズ",
-      "効果"
-    ],
-    "atk": "2750",
-    "def": "1950",
-    "effectIcons": [],
-    "text": "レベル４モンスター×３\n１ターンに１度、このカードのエクシーズ素材を１つ取り除き、以下の効果から１つを選択して発動できる。以下の効果はこのカードがフィールド上に表側表示で存在する限りそれぞれ１度しか選択できない。\n●相手フィールド上に存在するカード１枚を選択して持ち主の手札に戻す。\n●相手の手札をランダムに１枚選んで墓地へ送る。\n●相手の墓地に存在するカード１枚を選択してゲームから除外する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10007&iid=1"
-  },
-  "Infestation Infection": {
-    "jpName": "侵略の侵喰感染",
-    "ruby": "しんりゃくのしんしょくかんせん",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [
-      "永続"
-    ],
-    "text": "１ターンに１度、自分の手札または自分フィールド上に表側表示で存在する、「ヴェルズ」と名のついたモンスター１体をデッキに戻して発動できる。デッキから「ヴェルズ」と名のついたモンスター１体を手札に加える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9832&iid=1"
-  },
-  "Infestation Pandemic": {
-    "jpName": "侵略の汎発感染",
-    "ruby": "しんりゃくのはんぱつかんせん",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [
-      "速攻"
-    ],
-    "text": "①：自分フィールドの全ての「ヴェルズ」モンスターは、ターン終了時までこのカード以外の魔法・罠カードの効果を受けない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10010&iid=1"
   },
   "Evilswarm Bahamut": {
     "jpName": "ヴェルズ・バハムート",
@@ -6830,21 +7353,50 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "「ヴェルズ」と名のついたレベル４モンスター×２\n１ターンに１度、このカードのエクシーズ素材を１つ取り除き、相手フィールド上に表側表示で存在するモンスター１体を選択して発動できる。手札から「ヴェルズ」と名のついたモンスター１体を捨て、選択した相手モンスターのコントロールを得る。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9826&iid=1"
   },
-  "Evilswarm Nightmare": {
-    "jpName": "ヴェルズ・ナイトメア",
-    "ruby": "ヴェルズ・ナイトメア",
+  "Evilswarm Ouroboros": {
+    "jpName": "ヴェルズ・ウロボロス",
+    "ruby": "ヴェルズ・ウロボロス",
     "attribute": "闇属性",
     "level": "ランク 4",
-    "race": "悪魔族",
+    "race": "ドラゴン族",
     "cardTypes": [
       "エクシーズ",
       "効果"
     ],
-    "atk": "950",
+    "atk": "2750",
     "def": "1950",
     "effectIcons": [],
-    "text": "闇属性レベル４モンスター×２\n①：相手がモンスターを特殊召喚した時、このカードのX素材を１つ取り除いて発動できる。そのモンスターを裏側守備表示にする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9825&iid=1"
+    "text": "レベル４モンスター×３\n１ターンに１度、このカードのエクシーズ素材を１つ取り除き、以下の効果から１つを選択して発動できる。以下の効果はこのカードがフィールド上に表側表示で存在する限りそれぞれ１度しか選択できない。\n●相手フィールド上に存在するカード１枚を選択して持ち主の手札に戻す。\n●相手の手札をランダムに１枚選んで墓地へ送る。\n●相手の墓地に存在するカード１枚を選択してゲームから除外する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10007&iid=1"
+  },
+  "Evilswarm Ophion": {
+    "jpName": "ヴェルズ・オピオン",
+    "ruby": "ヴェルズ・オピオン",
+    "attribute": "闇属性",
+    "level": "ランク 4",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "2550",
+    "def": "1650",
+    "effectIcons": [],
+    "text": "レベル４「ヴェルズ」モンスター×２\n①：X素材を持っているこのカードがモンスターゾーンに存在する限り、お互いにレベル５以上のモンスターを特殊召喚できない。\n②：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。デッキから「侵略の」魔法・罠カード１枚を手札に加える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10006&iid=1"
+  },
+  "Infestation Infection": {
+    "jpName": "侵略の侵喰感染",
+    "ruby": "しんりゃくのしんしょくかんせん",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "１ターンに１度、自分の手札または自分フィールド上に表側表示で存在する、「ヴェルズ」と名のついたモンスター１体をデッキに戻して発動できる。デッキから「ヴェルズ」と名のついたモンスター１体を手札に加える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9832&iid=1"
   },
   "Swords of Concealing Light": {
     "jpName": "闇の護封剣",
@@ -6858,6 +7410,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "このカードは発動後、２回目の自分スタンバイフェイズに破壊される。①：このカードの発動時の効果処理として、相手フィールドに表側表示モンスターが存在する場合、そのモンスターを全て裏側守備表示にする。②：このカードが魔法＆罠ゾーンに存在する限り、相手フィールドのモンスターは表示形式を変更できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6268&iid=1"
+  },
+  "Brotherhood of the Fire Fist - Dragon": {
+    "jpName": "微炎星－リュウシシン",
+    "ruby": "びえんせい－リュウシシン",
+    "attribute": "炎属性",
+    "level": "レベル 4",
+    "race": "獣戦士族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1800",
+    "def": "400",
+    "effectIcons": [],
+    "text": "１ターンに１度、自分が「炎舞」と名のついた魔法・罠カードを発動した場合、デッキから「炎舞」と名のついた罠カード１枚を選んで自分フィールド上にセットできる。また、１ターンに１度、自分フィールド上に表側表示で存在する「炎舞」と名のついた魔法・罠カード２枚を墓地へ送って発動できる。自分の墓地から「微炎星－リュウシシン」以外の「炎星」と名のついたモンスター１体を選択して特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10384&iid=1"
   },
   "Daigusto Emeral": {
     "jpName": "ダイガスタ・エメラル",
@@ -6875,20 +7442,34 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除き、以下の効果から１つを選択して発動できる。●自分の墓地のモンスター３体を対象として発動できる。そのモンスター３体をデッキに加えてシャッフルする。その後、自分はデッキから１枚ドローする。●効果モンスター以外の自分の墓地のモンスター１体を対象として発動できる。そのモンスターを特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9822&iid=1"
   },
-  "Brotherhood of the Fire Fist - Dragon": {
-    "jpName": "微炎星－リュウシシン",
-    "ruby": "びえんせい－リュウシシン",
-    "attribute": "炎属性",
-    "level": "レベル 4",
-    "race": "獣戦士族",
+  "Evilswarm Nightmare": {
+    "jpName": "ヴェルズ・ナイトメア",
+    "ruby": "ヴェルズ・ナイトメア",
+    "attribute": "闇属性",
+    "level": "ランク 4",
+    "race": "悪魔族",
     "cardTypes": [
+      "エクシーズ",
       "効果"
     ],
-    "atk": "1800",
-    "def": "400",
+    "atk": "950",
+    "def": "1950",
     "effectIcons": [],
-    "text": "１ターンに１度、自分が「炎舞」と名のついた魔法・罠カードを発動した場合、デッキから「炎舞」と名のついた罠カード１枚を選んで自分フィールド上にセットできる。また、１ターンに１度、自分フィールド上に表側表示で存在する「炎舞」と名のついた魔法・罠カード２枚を墓地へ送って発動できる。自分の墓地から「微炎星－リュウシシン」以外の「炎星」と名のついたモンスター１体を選択して特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10384&iid=1"
+    "text": "闇属性レベル４モンスター×２\n①：相手がモンスターを特殊召喚した時、このカードのX素材を１つ取り除いて発動できる。そのモンスターを裏側守備表示にする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9825&iid=1"
+  },
+  "Fire Formation - Tenken": {
+    "jpName": "炎舞－「天権」",
+    "ruby": "えんぶ－「テンケン」",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "このカードはメインフェイズ１でのみ発動できる。このカードの発動時に、自分フィールド上の獣戦士族モンスター１体を選択する。このカードを発動したメインフェイズ１の間だけ、選択したモンスターの効果は無効になり、このカード以外のカードの効果を受けない。また、このカードがフィールド上に存在する限り、自分フィールド上の獣戦士族モンスターの攻撃力は３００ポイントアップする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10431&iid=1"
   },
   "Fire Formation - Tensu": {
     "jpName": "炎舞－「天枢」",
@@ -6902,6 +7483,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "①：このカードが魔法＆罠ゾーンに存在する限り、自分は通常召喚に加えて１度だけ、自分メインフェイズに獣戦士族モンスター１体を召喚できる。②：このカードが魔法＆罠ゾーンに存在する限り、自分フィールドの獣戦士族モンスターの攻撃力は１００アップする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10417&iid=1"
+  },
+  "Fire Formation - Tensen": {
+    "jpName": "Fire Formation - Tensen",
+    "race": "Continuous",
+    "cardTypes": [
+      "Continuous Trap"
+    ],
+    "effectIcons": [],
+    "text": "When this card is activated: Target 1 Beast-Warrior-Type monster you control; it gains 700 ATK until the end of this turn. (This ATK gain remains even if this card leaves the field.) All Beast-Warrior-Type monsters you control gain 300 ATK.",
+    "url": "https://ygoprodeck.com/card/fire-formation-tensen-3829"
   },
   "Brotherhood of the Fire Fist - Gorilla": {
     "jpName": "勇炎星－エンショウ",
@@ -6917,17 +7508,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "１ターンに１度、このカードが戦闘によって相手モンスターを破壊し墓地へ送った時、デッキから「炎舞」と名のついた魔法カード１枚を選んで自分フィールド上にセットできる。また、１ターンに１度、自分フィールド上に表側表示で存在する「炎舞」と名のついた魔法・罠カード１枚を墓地へ送って発動できる。フィールド上の魔法・罠カード１枚を選択して破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10382&iid=1"
-  },
-  "Deck Devastation Virus": {
-    "jpName": "魔のデッキ破壊ウイルス",
-    "ruby": "まのデッキはかいウイルス",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "①：自分フィールドの攻撃力２０００以上の闇属性モンスター１体をリリースして発動できる。相手フィールドのモンスター、相手の手札、相手ターンで数えて３ターンの間に相手がドローしたカードを全て確認し、その内の攻撃力１５００以下のモンスターを全て破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6284&iid=1"
   },
   "Number C39: Utopia Ray": {
     "jpName": "CNo.39 希望皇ホープレイ",
@@ -6945,28 +7525,31 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "光属性レベル４モンスター×３\nこのカードは自分フィールドの「No.39 希望皇ホープ」の上に重ねてX召喚する事もできる。①：このカードのX素材を１つ取り除いて発動できる。ターン終了時までこのカードの攻撃力を５００アップし、相手フィールドのモンスター１体を選んでその攻撃力をターン終了時まで１０００ダウンする。この効果は自分のLPが１０００以下の場合に発動と処理ができる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9914&iid=1"
   },
-  "Fire Formation - Tensen": {
-    "jpName": "Fire Formation - Tensen",
-    "race": "Continuous",
+  "Tasuke Knight": {
+    "jpName": "タスケナイト",
+    "ruby": "タスケナイト",
+    "attribute": "光属性",
+    "level": "レベル 4",
+    "race": "戦士族",
     "cardTypes": [
-      "Continuous Trap"
+      "効果"
+    ],
+    "atk": "1700",
+    "def": "100",
+    "effectIcons": [],
+    "text": "このカードが墓地に存在し、自分の手札が０枚の場合、相手モンスターの攻撃宣言時に発動できる。このカードを墓地から特殊召喚し、バトルフェイズを終了する。「タスケナイト」の効果はデュエル中に１度しか使用できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10027&iid=1"
+  },
+  "A Hero Lives": {
+    "jpName": "ヒーローアライブ",
+    "ruby": "ヒーローアライブ",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
     ],
     "effectIcons": [],
-    "text": "When this card is activated: Target 1 Beast-Warrior-Type monster you control; it gains 700 ATK until the end of this turn. (This ATK gain remains even if this card leaves the field.) All Beast-Warrior-Type monsters you control gain 300 ATK.",
-    "url": "https://ygoprodeck.com/card/fire-formation-tensen-3829"
-  },
-  "Fire Formation - Tenken": {
-    "jpName": "炎舞－「天権」",
-    "ruby": "えんぶ－「テンケン」",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [
-      "永続"
-    ],
-    "text": "このカードはメインフェイズ１でのみ発動できる。このカードの発動時に、自分フィールド上の獣戦士族モンスター１体を選択する。このカードを発動したメインフェイズ１の間だけ、選択したモンスターの効果は無効になり、このカード以外のカードの効果を受けない。また、このカードがフィールド上に存在する限り、自分フィールド上の獣戦士族モンスターの攻撃力は３００ポイントアップする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10431&iid=1"
+    "text": "①：自分フィールドに表側表示モンスターが存在しない場合、LPを半分払って発動できる。デッキからレベル４以下の「E・HERO」モンスター１体を特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7187&iid=1"
   },
   "Brotherhood of the Fire Fist - Tiger King": {
     "jpName": "魁炎星王－ソウコ",
@@ -6983,6 +7566,33 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "獣戦士族レベル４モンスター×２\n①：このカードがX召喚した時に発動できる。デッキから「炎舞」魔法・罠カード１枚を自分フィールドにセットする。\n②：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。獣戦士族以外のフィールドの全ての効果モンスターの効果は相手ターン終了時まで無効化される。\n③：このカードがフィールドから墓地へ送られた時、自分フィールドの表側表示の「炎舞」魔法・罠カード３枚を墓地へ送って発動できる。レベル４以下で同じ攻撃力の獣戦士族モンスター２体をデッキから守備表示で特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10407&iid=1"
+  },
+  "Gear Gigant X": {
+    "jpName": "ギアギガント X",
+    "ruby": "ギアギガント　クロス",
+    "attribute": "地属性",
+    "level": "ランク 4",
+    "race": "機械族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "2300",
+    "def": "1500",
+    "effectIcons": [],
+    "text": "機械族レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。自分のデッキ・墓地からレベル４以下の機械族モンスター１体を選んで手札に加える。②：表側表示のこのカードがフィールドから離れた時、自分の墓地のレベル３以下の「ギアギア」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10176&iid=1"
+  },
+  "Double Summon": {
+    "jpName": "二重召喚",
+    "ruby": "デュアルサモン",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：このターン、自分は通常召喚を２回まで行う事ができる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7219&iid=1"
   },
   "Blade Armor Ninja": {
     "jpName": "機甲忍者ブレード・ハート",
@@ -7015,86 +7625,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードが召喚に成功した時に発動できる。手札からレベル４モンスター１体を特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9979&iid=1"
   },
-  "A Hero Lives": {
-    "jpName": "ヒーローアライブ",
-    "ruby": "ヒーローアライブ",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "①：自分フィールドに表側表示モンスターが存在しない場合、LPを半分払って発動できる。デッキからレベル４以下の「E・HERO」モンスター１体を特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7187&iid=1"
-  },
-  "Tasuke Knight": {
-    "jpName": "タスケナイト",
-    "ruby": "タスケナイト",
-    "attribute": "光属性",
-    "level": "レベル 4",
-    "race": "戦士族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1700",
-    "def": "100",
-    "effectIcons": [],
-    "text": "このカードが墓地に存在し、自分の手札が０枚の場合、相手モンスターの攻撃宣言時に発動できる。このカードを墓地から特殊召喚し、バトルフェイズを終了する。「タスケナイト」の効果はデュエル中に１度しか使用できない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10027&iid=1"
-  },
-  "Gear Gigant X": {
-    "jpName": "ギアギガント X",
-    "ruby": "ギアギガント　クロス",
+  "Justice of Prophecy": {
+    "jpName": "魔導教士 システィ",
+    "ruby": "まどうきょうし　システィ",
     "attribute": "地属性",
-    "level": "ランク 4",
-    "race": "機械族",
-    "cardTypes": [
-      "エクシーズ",
-      "効果"
-    ],
-    "atk": "2300",
-    "def": "1500",
-    "effectIcons": [],
-    "text": "機械族レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。自分のデッキ・墓地からレベル４以下の機械族モンスター１体を選んで手札に加える。②：表側表示のこのカードがフィールドから離れた時、自分の墓地のレベル３以下の「ギアギア」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10176&iid=1"
-  },
-  "Genex Ally Duradark": {
-    "jpName": "A・ジェネクス・ドゥルダーク",
-    "ruby": "アーリー・ジェネクス・ドゥルダーク",
-    "attribute": "闇属性",
-    "level": "レベル 4",
-    "race": "機械族",
+    "level": "レベル 3",
+    "race": "魔法使い族",
     "cardTypes": [
       "効果"
     ],
-    "atk": "1800",
-    "def": "200",
+    "atk": "1600",
+    "def": "800",
     "effectIcons": [],
-    "text": "①：１ターンに１度、属性がこのカードと同じとなる相手フィールドの攻撃表示モンスター１体を対象として発動できる（この効果を発動するターン、このカードは攻撃できない）。属性がこのカードと同じとなる、その相手の攻撃表示モンスターを破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8546&iid=1"
-  },
-  "Macro Cosmos": {
-    "jpName": "マクロコスモス",
-    "ruby": "マクロコスモス",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [
-      "永続"
-    ],
-    "text": "①：このカードの発動時の効果処理として、手札・デッキから「原始太陽ヘリオス」１体を特殊召喚できる。\n②：このカードが魔法＆罠ゾーンに存在する限り、墓地へ送られるカードは墓地へは行かず除外される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6682&iid=1"
-  },
-  "Double Summon": {
-    "jpName": "二重召喚",
-    "ruby": "デュアルサモン",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "①：このターン、自分は通常召喚を２回まで行う事ができる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7219&iid=1"
+    "text": "自分が「魔導書」と名のついた魔法カードを発動した自分のターンのエンドフェイズ時、フィールド上のこのカードをゲームから除外して発動できる。デッキから光属性または闇属性の魔法使い族・レベル５以上のモンスター１体と、「魔導書」と名のついた魔法カード１枚を手札に加える。「魔導教士 システィ」の効果は１ターンに１度しか使用できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10245&iid=1"
   },
   "Spellbook Magician of Prophecy": {
     "jpName": "魔導書士 バテル",
@@ -7111,36 +7655,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードが召喚・リバースした場合に発動する。デッキから「魔導書」魔法カード１枚を手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10145&iid=1"
   },
-  "Ascending Spiritualist Jogen": {
-    "jpName": "昇霊術師 ジョウゲン",
-    "ruby": "しょうれいじゅつし　ジョウゲン",
-    "attribute": "光属性",
-    "level": "レベル 3",
-    "race": "魔法使い族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "200",
-    "def": "1300",
-    "effectIcons": [],
-    "text": "手札をランダムに１枚墓地へ捨てて発動できる。フィールド上の特殊召喚されたモンスターを全て破壊する。また、このカードがフィールド上に表側表示で存在する限り、お互いにモンスターを特殊召喚できない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5247&iid=1"
-  },
-  "Justice of Prophecy": {
-    "jpName": "魔導教士 システィ",
-    "ruby": "まどうきょうし　システィ",
-    "attribute": "地属性",
-    "level": "レベル 3",
-    "race": "魔法使い族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1600",
-    "def": "800",
-    "effectIcons": [],
-    "text": "自分が「魔導書」と名のついた魔法カードを発動した自分のターンのエンドフェイズ時、フィールド上のこのカードをゲームから除外して発動できる。デッキから光属性または闇属性の魔法使い族・レベル５以上のモンスター１体と、「魔導書」と名のついた魔法カード１枚を手札に加える。「魔導教士 システィ」の効果は１ターンに１度しか使用できない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10245&iid=1"
-  },
   "High Priestess of Prophecy": {
     "jpName": "魔導法士 ジュノン",
     "ruby": "まどうほうし　ジュノン",
@@ -7156,27 +7670,33 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：手札の「魔導書」魔法カード３枚を相手に見せて発動できる。このカードを手札から特殊召喚する。②：１ターンに１度、自分の手札・墓地から「魔導書」魔法カード１枚を除外し、フィールドのカード１枚を対象として発動できる。そのカードを破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10150&iid=1"
   },
-  "Spellbook of Eternity": {
-    "jpName": "アルマの魔導書",
-    "ruby": "アルマのまどうしょ",
-    "attribute": "魔法",
+  "Macro Cosmos": {
+    "jpName": "マクロコスモス",
+    "ruby": "マクロコスモス",
+    "attribute": "罠",
     "cardTypes": [
-      "魔法"
+      "罠"
     ],
-    "effectIcons": [],
-    "text": "「アルマの魔導書」以外のゲームから除外されている自分の「魔導書」と名のついた魔法カード１枚を選択して手札に加える。「アルマの魔導書」は１ターンに１枚しか発動できない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10280&iid=1"
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "①：このカードの発動時の効果処理として、手札・デッキから「原始太陽ヘリオス」１体を特殊召喚できる。\n②：このカードが魔法＆罠ゾーンに存在する限り、墓地へ送られるカードは墓地へは行かず除外される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6682&iid=1"
   },
-  "Spellbook of Secrets": {
-    "jpName": "グリモの魔導書",
-    "ruby": "グリモのまどうしょ",
-    "attribute": "魔法",
+  "Ascending Spiritualist Jogen": {
+    "jpName": "昇霊術師 ジョウゲン",
+    "ruby": "しょうれいじゅつし　ジョウゲン",
+    "attribute": "光属性",
+    "level": "レベル 3",
+    "race": "魔法使い族",
     "cardTypes": [
-      "魔法"
+      "効果"
     ],
+    "atk": "200",
+    "def": "1300",
     "effectIcons": [],
-    "text": "このカード名のカードは１ターンに１枚しか発動できない。\n①：デッキから「グリモの魔導書」以外の「魔導書」カード１枚を手札に加える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10187&iid=1"
+    "text": "手札をランダムに１枚墓地へ捨てて発動できる。フィールド上の特殊召喚されたモンスターを全て破壊する。また、このカードがフィールド上に表側表示で存在する限り、お互いにモンスターを特殊召喚できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5247&iid=1"
   },
   "Spellbook of Power": {
     "jpName": "ヒュグロの魔導書",
@@ -7200,18 +7720,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドに魔法使い族モンスターが存在する場合、このカード以外の手札の「魔導書」カード１枚を相手に見せ、「セフェルの魔導書」以外の自分の墓地の「魔導書」通常魔法カード１枚を対象として発動できる。このカードの効果は、その通常魔法カード発動時の効果と同じになる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10421&iid=1"
   },
-  "The Grand Spellbook Tower": {
-    "jpName": "魔導書院ラメイソン",
-    "ruby": "まどうしょいんラメイソン",
+  "Spellbook of Secrets": {
+    "jpName": "グリモの魔導書",
+    "ruby": "グリモのまどうしょ",
     "attribute": "魔法",
     "cardTypes": [
       "魔法"
     ],
-    "effectIcons": [
-      "フィールド"
-    ],
-    "text": "①：自分フィールドまたは自分の墓地に魔法使い族モンスターが存在する場合、自分スタンバイフェイズに発動できる。自分の墓地から「魔導書院ラメイソン」以外の「魔導書」魔法カード１枚を選んでデッキの一番下に戻し、自分はデッキから１枚ドローする。②：このカードが相手によって破壊され墓地へ送られた時に発動できる。自分の墓地の「魔導書」魔法カードの数以下のレベルを持つ魔法使い族モンスター１体を手札・デッキから特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10282&iid=1"
+    "effectIcons": [],
+    "text": "このカード名のカードは１ターンに１枚しか発動できない。\n①：デッキから「グリモの魔導書」以外の「魔導書」カード１枚を手札に加える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10187&iid=1"
   },
   "Spellbook of Fate": {
     "jpName": "ゲーテの魔導書",
@@ -7252,36 +7770,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "自分の墓地の魔法使い族モンスター１体をゲームから除外し、このカード以外の手札の「魔導書」と名のついた魔法カード１枚を相手に見せて発動できる。自分の墓地の魔法使い族モンスター１体を選択して表側攻撃表示で特殊召喚し、このカードを装備する。また、装備モンスターのレベルは、このカードを発動するために除外した魔法使い族モンスターのレベル分だけ上がる。「ネクロの魔導書」は１ターンに１枚しか発動できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10189&iid=1"
   },
-  "Inzektor Dragonfly": {
-    "jpName": "甲虫装機 ダンセル",
-    "ruby": "インゼクター　ダンセル",
-    "attribute": "闇属性",
-    "level": "レベル 3",
-    "race": "昆虫族",
+  "Spellbook of Eternity": {
+    "jpName": "アルマの魔導書",
+    "ruby": "アルマのまどうしょ",
+    "attribute": "魔法",
     "cardTypes": [
-      "効果"
+      "魔法"
     ],
-    "atk": "1000",
-    "def": "1800",
     "effectIcons": [],
-    "text": "①：１ターンに１度、自分メインフェイズに発動できる。自分の手札・墓地から「甲虫装機」モンスター１体を選び、装備カード扱いとしてこのカードに装備する。②：このカードが自分フィールドに存在し、このカードに装備されたカードが自分の墓地へ送られた場合に発動できる。デッキから「甲虫装機 ダンセル」以外の「甲虫装機」モンスター１体を特殊召喚する。③：このカードを装備カード扱いとして装備しているモンスターのレベルは３つ上がる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9894&iid=1"
-  },
-  "Arcanite Magician": {
-    "jpName": "アーカナイト・マジシャン",
-    "ruby": "アーカナイト・マジシャン",
-    "attribute": "光属性",
-    "level": "レベル 7",
-    "race": "魔法使い族",
-    "cardTypes": [
-      "シンクロ",
-      "効果"
-    ],
-    "atk": "400",
-    "def": "1800",
-    "effectIcons": [],
-    "text": "チューナー＋チューナー以外の魔法使い族モンスター１体以上\n①：このカードがS召喚した場合に発動する。このカードに魔力カウンターを２つ置く。\n②：このカードの攻撃力は、このカードの魔力カウンターの数×１０００アップする。\n③：自分フィールドの魔力カウンターを１つ取り除き、相手フィールドのカード１枚を対象として発動できる。その相手のカードを破壊する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8038&iid=1"
+    "text": "「アルマの魔導書」以外のゲームから除外されている自分の「魔導書」と名のついた魔法カード１枚を選択して手札に加える。「アルマの魔導書」は１ターンに１枚しか発動できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10280&iid=1"
   },
   "Inzektor Hornet": {
     "jpName": "甲虫装機 ホーネット",
@@ -7297,6 +7795,34 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：１ターンに１度、自分メインフェイズに発動できる。自分の手札・墓地から「甲虫装機」モンスター１体を選び、装備カード扱いとしてこのカードに装備する。②：このカードを装備カード扱いとして装備しているモンスターのレベルは３つ上がり、攻撃力・守備力はこのカードのそれぞれの数値分アップする。③：モンスターに装備されているこのカードを墓地へ送り、フィールドのカード１枚を対象として発動できる。そのカードを破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9891&iid=1"
+  },
+  "Inzektor Dragonfly": {
+    "jpName": "甲虫装機 ダンセル",
+    "ruby": "インゼクター　ダンセル",
+    "attribute": "闇属性",
+    "level": "レベル 3",
+    "race": "昆虫族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1000",
+    "def": "1800",
+    "effectIcons": [],
+    "text": "①：１ターンに１度、自分メインフェイズに発動できる。自分の手札・墓地から「甲虫装機」モンスター１体を選び、装備カード扱いとしてこのカードに装備する。②：このカードが自分フィールドに存在し、このカードに装備されたカードが自分の墓地へ送られた場合に発動できる。デッキから「甲虫装機 ダンセル」以外の「甲虫装機」モンスター１体を特殊召喚する。③：このカードを装備カード扱いとして装備しているモンスターのレベルは３つ上がる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9894&iid=1"
+  },
+  "The Grand Spellbook Tower": {
+    "jpName": "魔導書院ラメイソン",
+    "ruby": "まどうしょいんラメイソン",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "フィールド"
+    ],
+    "text": "①：自分フィールドまたは自分の墓地に魔法使い族モンスターが存在する場合、自分スタンバイフェイズに発動できる。自分の墓地から「魔導書院ラメイソン」以外の「魔導書」魔法カード１枚を選んでデッキの一番下に戻し、自分はデッキから１枚ドローする。②：このカードが相手によって破壊され墓地へ送られた時に発動できる。自分の墓地の「魔導書」魔法カードの数以下のレベルを持つ魔法使い族モンスター１体を手札・デッキから特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10282&iid=1"
   },
   "Crimson Blader": {
     "jpName": "クリムゾン・ブレーダー",
@@ -7314,21 +7840,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "チューナー＋チューナー以外のモンスター１体以上\n①：このカードが戦闘で相手モンスターを破壊し墓地へ送った場合に発動する。次の相手ターン、相手はレベル５以上のモンスターを召喚・特殊召喚できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9801&iid=1"
   },
-  "Inzektor Gulf": {
-    "jpName": "甲虫装機 グルフ",
-    "ruby": "インゼクター　グルフ",
-    "attribute": "闇属性",
-    "level": "レベル 2",
-    "race": "昆虫族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "500",
-    "def": "100",
-    "effectIcons": [],
-    "text": "１ターンに１度、自分の手札・墓地から「甲虫装機」と名のついたモンスター１体を装備カード扱いとしてこのカードに装備できる。このカードが装備カード扱いとして装備されている場合、装備モンスターのレベルは２つ上がり、攻撃力・守備力はこのカードのそれぞれの数値分アップする。また、装備カード扱いとして装備されているこのカードを墓地へ送る事で、自分フィールド上のモンスター１体を選択し、レベルを２つまで上げる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10052&iid=1"
-  },
   "Inzektor Giga-Mantis": {
     "jpName": "甲虫装機 ギガマンティス",
     "ruby": "インゼクター　ギガマンティス",
@@ -7343,21 +7854,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "このカード名の③の効果は１ターンに１度しか使用できない。①：自分フィールドの「甲虫装機」モンスター１体を対象として発動できる。このカードを手札から装備カード扱いとしてその自分の「甲虫装機」モンスターに装備する。②：このカードを装備カード扱いとして装備しているモンスターの元々の攻撃力は２４００になる。③：モンスターに装備されているこのカードが墓地へ送られた場合、「甲虫装機 ギガマンティス」以外の自分の墓地の「甲虫装機」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9895&iid=1"
-  },
-  "Inzektor Centipede": {
-    "jpName": "甲虫装機 センチピード",
-    "ruby": "インゼクター　センチピード",
-    "attribute": "闇属性",
-    "level": "レベル 3",
-    "race": "昆虫族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1600",
-    "def": "1200",
-    "effectIcons": [],
-    "text": "①：１ターンに１度、自分メインフェイズに発動できる。自分の手札・墓地から「甲虫装機」モンスター１体を選び、装備カード扱いとしてこのカードに装備する。②：このカードが自分フィールドに存在し、このカードに装備されたカードが自分の墓地へ送られた場合に発動できる。デッキから「甲虫装機」カード１枚を手札に加える。③：このカードを装備カード扱いとして装備しているモンスターのレベルは３つ上がる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9893&iid=1"
   },
   "Inzektor Hopper": {
     "jpName": "甲虫装機 ホッパー",
@@ -7374,6 +7870,36 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "１ターンに１度、自分の手札・墓地から「甲虫装機」と名のついたモンスター１体を装備カード扱いとしてこのカードに装備できる。このカードが装備カード扱いとして装備されている場合、装備モンスターのレベルは４つ上がる。また、装備カード扱いとして装備されているこのカードを墓地へ送る事で、このターン装備モンスターは相手プレイヤーに直接攻撃できる。この効果を発動するターン、装備モンスター以外のモンスターは攻撃できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10017&iid=1"
   },
+  "Inzektor Centipede": {
+    "jpName": "甲虫装機 センチピード",
+    "ruby": "インゼクター　センチピード",
+    "attribute": "闇属性",
+    "level": "レベル 3",
+    "race": "昆虫族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1600",
+    "def": "1200",
+    "effectIcons": [],
+    "text": "①：１ターンに１度、自分メインフェイズに発動できる。自分の手札・墓地から「甲虫装機」モンスター１体を選び、装備カード扱いとしてこのカードに装備する。②：このカードが自分フィールドに存在し、このカードに装備されたカードが自分の墓地へ送られた場合に発動できる。デッキから「甲虫装機」カード１枚を手札に加える。③：このカードを装備カード扱いとして装備しているモンスターのレベルは３つ上がる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9893&iid=1"
+  },
+  "Inzektor Gulf": {
+    "jpName": "甲虫装機 グルフ",
+    "ruby": "インゼクター　グルフ",
+    "attribute": "闇属性",
+    "level": "レベル 2",
+    "race": "昆虫族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "500",
+    "def": "100",
+    "effectIcons": [],
+    "text": "１ターンに１度、自分の手札・墓地から「甲虫装機」と名のついたモンスター１体を装備カード扱いとしてこのカードに装備できる。このカードが装備カード扱いとして装備されている場合、装備モンスターのレベルは２つ上がり、攻撃力・守備力はこのカードのそれぞれの数値分アップする。また、装備カード扱いとして装備されているこのカードを墓地へ送る事で、自分フィールド上のモンスター１体を選択し、レベルを２つまで上げる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10052&iid=1"
+  },
   "Inzektor Sword - Zektkaliber": {
     "jpName": "甲虫装機の魔剣 ゼクトキャリバー",
     "ruby": "インゼクターのまけん　ゼクトキャリバー",
@@ -7386,6 +7912,21 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "「甲虫装機」と名のついたモンスターにのみ装備可能。装備モンスターの攻撃力・守備力は８００ポイントアップする。フィールド上に表側表示で存在するこのカードが墓地へ送られた時、自分の墓地の「甲虫装機」と名のついたモンスター１体を選択して手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9928&iid=1"
+  },
+  "Inzektor Giga-Weevil": {
+    "jpName": "甲虫装機 ギガウィービル",
+    "ruby": "インゼクター　ギガウィービル",
+    "attribute": "闇属性",
+    "level": "レベル 6",
+    "race": "昆虫族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "0",
+    "def": "2600",
+    "effectIcons": [],
+    "text": "このカードは手札から装備カード扱いとして自分フィールド上の「甲虫装機」と名のついたモンスターに装備できる。このカードが装備カード扱いとして装備されている場合、装備モンスターの元々の守備力は２６００になる。また、モンスターに装備されているこのカードが墓地へ送られた場合、自分の墓地から「甲虫装機」と名のついたモンスター１体を選択して特殊召喚できる。「甲虫装機 ギガウィービル」のこの効果は１ターンに１度しか使用できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9896&iid=1"
   },
   "Hatching": {
     "jpName": "孵化",
@@ -7410,21 +7951,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     ],
     "text": "自分フィールド上に存在するこのカード以外のカード１枚を墓地へ送る事で、このターンのバトルフェイズを終了する。この効果はバトルフェイズ時にのみ発動する事ができる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8582&iid=1"
-  },
-  "Inzektor Giga-Weevil": {
-    "jpName": "甲虫装機 ギガウィービル",
-    "ruby": "インゼクター　ギガウィービル",
-    "attribute": "闇属性",
-    "level": "レベル 6",
-    "race": "昆虫族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "0",
-    "def": "2600",
-    "effectIcons": [],
-    "text": "このカードは手札から装備カード扱いとして自分フィールド上の「甲虫装機」と名のついたモンスターに装備できる。このカードが装備カード扱いとして装備されている場合、装備モンスターの元々の守備力は２６００になる。また、モンスターに装備されているこのカードが墓地へ送られた場合、自分の墓地から「甲虫装機」と名のついたモンスター１体を選択して特殊召喚できる。「甲虫装機 ギガウィービル」のこの効果は１ターンに１度しか使用できない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9896&iid=1"
   },
   "Fairy Wind": {
     "jpName": "妖精の風",
@@ -7452,22 +7978,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：相手ターンの直接攻撃宣言時に、このカードを手札から捨てて発動できる。その攻撃を無効にする。その後、バトルフェイズを終了する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9078&iid=1"
   },
-  "Inzektor Exa-Beetle": {
-    "jpName": "甲虫装機 エクサビートル",
-    "ruby": "インゼクター　エクサビートル",
-    "attribute": "闇属性",
-    "level": "ランク 6",
-    "race": "昆虫族",
-    "cardTypes": [
-      "エクシーズ",
-      "効果"
-    ],
-    "atk": "1000",
-    "def": "1000",
-    "effectIcons": [],
-    "text": "レベル６モンスター×２\nこのカードがエクシーズ召喚に成功した時、自分または相手の墓地のモンスター１体を選択し、装備カード扱いとしてこのカードに装備できる。このカードの攻撃力・守備力は、この効果で装備したモンスターのそれぞれの半分の数値分アップする。また、１ターンに１度、このカードのエクシーズ素材を１つ取り除く事で、自分及び相手フィールド上に表側表示で存在するカードを１枚ずつ選択して墓地へ送る。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9920&iid=1"
-  },
   "Tiras, Keeper of Genesis": {
     "jpName": "始祖の守護者ティラス",
     "ruby": "しそのしゅごしゃティラス",
@@ -7484,6 +7994,22 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル５モンスター×２\nこのカードの効果はこのカードがX素材を持っている場合のみ適用される。\n①：フィールドのこのカードは効果では破壊されない。\n②：このカードが戦闘を行ったバトルフェイズ終了時、相手フィールドのカード１枚を対象として発動する。その相手のカードを破壊する。\n③：自分エンドフェイズに発動する。このカードのX素材を１つ取り除く。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9661&iid=1"
   },
+  "Inzektor Exa-Beetle": {
+    "jpName": "甲虫装機 エクサビートル",
+    "ruby": "インゼクター　エクサビートル",
+    "attribute": "闇属性",
+    "level": "ランク 6",
+    "race": "昆虫族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "1000",
+    "def": "1000",
+    "effectIcons": [],
+    "text": "レベル６モンスター×２\nこのカードがエクシーズ召喚に成功した時、自分または相手の墓地のモンスター１体を選択し、装備カード扱いとしてこのカードに装備できる。このカードの攻撃力・守備力は、この効果で装備したモンスターのそれぞれの半分の数値分アップする。また、１ターンに１度、このカードのエクシーズ素材を１つ取り除く事で、自分及び相手フィールド上に表側表示で存在するカードを１枚ずつ選択して墓地へ送る。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9920&iid=1"
+  },
   "Number 22: Zombiestein": {
     "jpName": "No.22 不乱健",
     "ruby": "ナンバーズ２２ フランケン",
@@ -7499,19 +8025,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "闇属性レベル８モンスター×２\nこのカードはX召喚でしか特殊召喚できない。①：１ターンに１度、このカードがフィールドに攻撃表示で存在する場合、このカードのX素材を１つ取り除き、手札を１枚墓地へ送り、相手フィールドの表側表示のカード１枚を対象として発動できる。このカードを守備表示にし、対象のカードの効果をターン終了時まで無効にする。この効果は相手ターンでも発動できる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10331&iid=1"
-  },
-  "Barrier Tunnel to Dark World": {
-    "jpName": "暗黒界に続く結界通路",
-    "ruby": "あんこくかいにつづくけっかいつうろ",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [
-      "速攻"
-    ],
-    "text": "このカードを発動するターン、自分はこのカードの効果以外ではモンスターを召喚・反転召喚・特殊召喚できない。①：自分の墓地の「暗黒界」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6515&iid=1"
   },
   "Drum Demon Ten-Ten-Tempo": {
     "jpName": "太鼓魔人テンテンテンポ",
@@ -7544,6 +8057,19 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：１ターンに１度、自分メインフェイズに発動できる。手札から悪魔族モンスター１体を捨て、このカードの攻撃力をターン終了時まで５００アップする。②：自分フィールドのこのカードが破壊され墓地へ送られた時、除外されている自分の闇属性モンスター１体を対象として発動できる。そのモンスターを手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9909&iid=1"
   },
+  "Barrier Tunnel to Dark World": {
+    "jpName": "暗黒界に続く結界通路",
+    "ruby": "あんこくかいにつづくけっかいつうろ",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "速攻"
+    ],
+    "text": "このカードを発動するターン、自分はこのカードの効果以外ではモンスターを召喚・反転召喚・特殊召喚できない。①：自分の墓地の「暗黒界」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6515&iid=1"
+  },
   "Malefic Stardust Dragon": {
     "jpName": "Sin スターダスト・ドラゴン",
     "ruby": "シン スターダスト・ドラゴン",
@@ -7575,6 +8101,17 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：このカードが召喚した時に発動できる。手札・デッキから悪魔族・レベル３モンスター１体を特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化され、S素材にできない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9702&iid=1"
   },
+  "Gap to the Different Dimension": {
+    "jpName": "異次元への隙間",
+    "ruby": "いじげんへのすきま",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "属性を１つ宣言し、お互いの墓地に存在する宣言した属性のモンスターを合計２体選択して発動する。選択したモンスターをゲームから除外する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8853&iid=1"
+  },
   "Hieratic Sacred Dragon - Ennead": {
     "jpName": "聖刻神龍－エネアード",
     "ruby": "せいこくしんりゅう－エネアード",
@@ -7591,17 +8128,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル８モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。自分の手札・フィールドのモンスターを任意の数だけリリースし、その数だけフィールドのカードを選んで破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10071&iid=1"
   },
-  "Gap to the Different Dimension": {
-    "jpName": "異次元への隙間",
-    "ruby": "いじげんへのすきま",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "属性を１つ宣言し、お互いの墓地に存在する宣言した属性のモンスターを合計２体選択して発動する。選択したモンスターをゲームから除外する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8853&iid=1"
-  },
   "Adreus, Keeper of Armageddon": {
     "jpName": "Adreus, Keeper of Armageddon",
     "attribute": "DARK",
@@ -7615,20 +8141,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "2 Level 5 monsters\nOnce per turn: You can detach 1 Xyz Material from this card to target 1 face-up card your opponent controls; destroy it.",
     "url": "https://ygoprodeck.com/card/adreus-keeper-of-armageddon-7830"
-  },
-  "Grandsoil the Elemental Lord": {
-    "jpName": "Grandsoil the Elemental Lord",
-    "attribute": "EARTH",
-    "level": "レベル 8",
-    "race": "Beast-Warrior",
-    "cardTypes": [
-      "Effect Monster"
-    ],
-    "atk": "2800",
-    "def": "2200",
-    "effectIcons": [],
-    "text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by having exactly 5 EARTH monsters in your GY. When this card is Special Summoned: You can target 1 monster in either player's GY; Special Summon that target. You can only use this effect of \"Grandsoil the Elemental Lord\" once per turn. If this face-up card leaves the field, skip the Battle Phase of your next turn.",
-    "url": "https://ygoprodeck.com/card/grandsoil-the-elemental-lord-5209"
   },
   "Wind-Up Hunter": {
     "jpName": "Wind-Up Hunter",
@@ -7658,6 +8170,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "2 Level 3 monsters\nOnce per turn, during either player's turn: You can detach 1 Xyz Material from this card, then target 1 face-up Xyz Monster your opponent controls; detach 1 Xyz Material from that monster, and if you do, all \"Djinn\" Xyz Monsters you currently control gain 500 ATK.",
     "url": "https://ygoprodeck.com/card/temtempo-the-percussion-djinn-4475"
   },
+  "Grandsoil the Elemental Lord": {
+    "jpName": "Grandsoil the Elemental Lord",
+    "attribute": "EARTH",
+    "level": "レベル 8",
+    "race": "Beast-Warrior",
+    "cardTypes": [
+      "Effect Monster"
+    ],
+    "atk": "2800",
+    "def": "2200",
+    "effectIcons": [],
+    "text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by having exactly 5 EARTH monsters in your GY. When this card is Special Summoned: You can target 1 monster in either player's GY; Special Summon that target. You can only use this effect of \"Grandsoil the Elemental Lord\" once per turn. If this face-up card leaves the field, skip the Battle Phase of your next turn.",
+    "url": "https://ygoprodeck.com/card/grandsoil-the-elemental-lord-5209"
+  },
   "Serene Psychic Witch": {
     "jpName": "Serene Psychic Witch",
     "attribute": "EARTH",
@@ -7671,34 +8197,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "When this card on the field is destroyed and sent to the Graveyard: You can banish 1 Psychic-Type monster with 2000 or less ATK from your Deck. During the next Standby Phase, if this card stays in the Graveyard: Special Summon the monster banished by this card's effect.",
     "url": "https://ygoprodeck.com/card/serene-psychic-witch-8173"
-  },
-  "Psychic Commander": {
-    "jpName": "Psychic Commander",
-    "attribute": "EARTH",
-    "level": "レベル 3",
-    "race": "Psychic",
-    "cardTypes": [
-      "Tuner Effect Monster"
-    ],
-    "atk": "1400",
-    "def": "800",
-    "effectIcons": [],
-    "text": "When a Psychic-Type monster you control battles, during the Damage Step you can pay Life Points in multiples of 100 (max. 500) to have the monster it's battling lose that much ATK and DEF, until the End Phase.",
-    "url": "https://ygoprodeck.com/card/psychic-commander-1845"
-  },
-  "Silent Psychic Wizard": {
-    "jpName": "Silent Psychic Wizard",
-    "attribute": "EARTH",
-    "level": "レベル 4",
-    "race": "Psychic",
-    "cardTypes": [
-      "Effect Monster"
-    ],
-    "atk": "1900",
-    "def": "0",
-    "effectIcons": [],
-    "text": "When this card is Normal Summoned: You can target 1 Psychic-Type monster in your Graveyard; banish that target. If this card is sent from the field to the Graveyard: Special Summon that monster banished by this effect.",
-    "url": "https://ygoprodeck.com/card/silent-psychic-wizard-5314"
   },
   "Giant Rat": {
     "jpName": "Giant Rat",
@@ -7714,6 +8212,34 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "When this card is destroyed by battle and sent to the Graveyard: You can Special Summon 1 EARTH monster with 1500 or less ATK from your Deck, in Attack Position.",
     "url": "https://ygoprodeck.com/card/giant-rat-8072"
   },
+  "Silent Psychic Wizard": {
+    "jpName": "Silent Psychic Wizard",
+    "attribute": "EARTH",
+    "level": "レベル 4",
+    "race": "Psychic",
+    "cardTypes": [
+      "Effect Monster"
+    ],
+    "atk": "1900",
+    "def": "0",
+    "effectIcons": [],
+    "text": "When this card is Normal Summoned: You can target 1 Psychic-Type monster in your Graveyard; banish that target. If this card is sent from the field to the Graveyard: Special Summon that monster banished by this effect.",
+    "url": "https://ygoprodeck.com/card/silent-psychic-wizard-5314"
+  },
+  "Psychic Commander": {
+    "jpName": "Psychic Commander",
+    "attribute": "EARTH",
+    "level": "レベル 3",
+    "race": "Psychic",
+    "cardTypes": [
+      "Tuner Effect Monster"
+    ],
+    "atk": "1400",
+    "def": "800",
+    "effectIcons": [],
+    "text": "When a Psychic-Type monster you control battles, during the Damage Step you can pay Life Points in multiples of 100 (max. 500) to have the monster it's battling lose that much ATK and DEF, until the End Phase.",
+    "url": "https://ygoprodeck.com/card/psychic-commander-1845"
+  },
   "Miracle Synchro Fusion": {
     "jpName": "ミラクルシンクロフュージョン",
     "ruby": "ミラクルシンクロフュージョン",
@@ -7724,16 +8250,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：自分のフィールド・墓地から、融合モンスターカードによって決められた融合素材モンスターを除外し、Sモンスターを融合素材とするその融合モンスター１体をEXデッキから融合召喚する。②：セットされたこのカードが相手の効果で破壊され墓地へ送られた場合に発動する。自分はデッキから１枚ドローする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8988&iid=1"
-  },
-  "Creature Swap": {
-    "jpName": "Creature Swap",
-    "race": "Normal",
-    "cardTypes": [
-      "Normal Spell"
-    ],
-    "effectIcons": [],
-    "text": "Each player chooses 1 monster they control and switches control of those monsters with each other. Those monsters cannot change their battle positions for the rest of this turn.",
-    "url": "https://ygoprodeck.com/card/creature-swap-2631"
   },
   "Esper Girl": {
     "jpName": "Esper Girl",
@@ -7749,6 +8265,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "When this removed from play card is Special Summoned, remove from play the top card of your Deck, face-down. When this card is sent from the field to the Graveyard, add that removed card to your hand.",
     "url": "https://ygoprodeck.com/card/esper-girl-8229"
   },
+  "Psychic Overload": {
+    "jpName": "Psychic Overload",
+    "race": "Normal",
+    "cardTypes": [
+      "Normal Trap"
+    ],
+    "effectIcons": [],
+    "text": "Target 3 Psychic-Type monsters in your Graveyard; shuffle all 3 into the Deck, then draw 2 cards.",
+    "url": "https://ygoprodeck.com/card/psychic-overload-6944"
+  },
   "Psychic Jumper": {
     "jpName": "Psychic Jumper",
     "attribute": "EARTH",
@@ -7763,29 +8289,19 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "Once per turn: You can pay 1000 LP, then target 1 face-up monster your opponent controls and 1 Psychic-Type monster you control, except \"Psychic Jumper\"; switch control of both those targets, and if you do, their battle positions cannot be changed this turn.",
     "url": "https://ygoprodeck.com/card/psychic-jumper-4467"
   },
-  "Psychic Nightmare": {
-    "jpName": "Psychic Nightmare",
-    "attribute": "WIND",
-    "level": "レベル 6",
-    "race": "Psychic",
+  "Soul of Silvermountain": {
+    "jpName": "Soul of Silvermountain",
+    "attribute": "EARTH",
+    "level": "レベル 3",
+    "race": "Rock",
     "cardTypes": [
-      "Synchro Effect Monster"
+      "Xyz Effect Monster"
     ],
-    "atk": "2400",
-    "def": "1800",
+    "atk": "1800",
+    "def": "2200",
     "effectIcons": [],
-    "text": "1 Tuner + 1 or more non-Tuner Psychic-Type monsters\nOnce per turn, during your Main Phase, you can pick 1 random card in your opponent's hand and call what type of card it is (Monster, Spell or Trap). If you call it right, this card gains 1000 ATK until your opponent's End Phase.",
-    "url": "https://ygoprodeck.com/card/psychic-nightmare-651"
-  },
-  "Psychic Overload": {
-    "jpName": "Psychic Overload",
-    "race": "Normal",
-    "cardTypes": [
-      "Normal Trap"
-    ],
-    "effectIcons": [],
-    "text": "Target 3 Psychic-Type monsters in your Graveyard; shuffle all 3 into the Deck, then draw 2 cards.",
-    "url": "https://ygoprodeck.com/card/psychic-overload-6944"
+    "text": "2 Level 3 EARTH monsters\r\nOnce per turn: You can detach 1 Xyz Material from this card to target 1 Set card in your opponent's Spell & Trap Card Zone; it cannot be activated while this card is face-up on the field. If this card destroys an opponent's monster by battle while it has Xyz Material: You can target 1 EARTH monster in your Graveyard; Special Summon that target in face-up Defense Position.",
+    "url": "https://ygoprodeck.com/card/soul-of-silvermountain-7662"
   },
   "Psychic Lifetrancer": {
     "jpName": "Psychic Lifetrancer",
@@ -7801,6 +8317,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "1 Tuner + 1 or more non-Tuner monsters\nOnce per turn, you can remove from play 1 Psychic-Type monster from your Graveyard to gain 1200 Life Points.",
     "url": "https://ygoprodeck.com/card/psychic-lifetrancer-3867"
   },
+  "Psychic Nightmare": {
+    "jpName": "Psychic Nightmare",
+    "attribute": "WIND",
+    "level": "レベル 6",
+    "race": "Psychic",
+    "cardTypes": [
+      "Synchro Effect Monster"
+    ],
+    "atk": "2400",
+    "def": "1800",
+    "effectIcons": [],
+    "text": "1 Tuner + 1 or more non-Tuner Psychic-Type monsters\nOnce per turn, during your Main Phase, you can pick 1 random card in your opponent's hand and call what type of card it is (Monster, Spell or Trap). If you call it right, this card gains 1000 ATK until your opponent's End Phase.",
+    "url": "https://ygoprodeck.com/card/psychic-nightmare-651"
+  },
   "Ultimate Axon Kicker": {
     "jpName": "Ultimate Axon Kicker",
     "attribute": "LIGHT",
@@ -7814,6 +8344,31 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "1 Psychic-Type Synchro Monster + 1 Psychic-Type monster\r\nThis monster can only be Special Summoned by Fusion Summon (from the Extra Deck). This card cannot be destroyed by card effects. During battle between this attacking card and a Defense Position monster whose DEF is lower than the ATK of this card, inflict the difference as Battle Damage to your opponent. When this card destroys an opponent's monster by battle and sends it to the Graveyard, you gain Life Points equal to the destroyed monster's ATK.",
     "url": "https://ygoprodeck.com/card/ultimate-axon-kicker-3404"
+  },
+  "Geargiaccelerator": {
+    "jpName": "Geargiaccelerator",
+    "attribute": "EARTH",
+    "level": "レベル 4",
+    "race": "Machine",
+    "cardTypes": [
+      "Effect Monster"
+    ],
+    "atk": "1400",
+    "def": "800",
+    "effectIcons": [],
+    "text": "If you control a \"Geargia\" monster, you can Special Summon this card (from your hand) in Defense Position. When this card is sent from the field to the Graveyard: You can target 1 \"Geargia\" monster in your Graveyard, except \"Geargiaccelerator\"; add that target to your hand.",
+    "url": "https://ygoprodeck.com/card/geargiaccelerator-4013"
+  },
+  "Crevice into the Different Dimension": {
+    "jpName": "異次元への隙間",
+    "ruby": "いじげんへのすきま",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "属性を１つ宣言し、お互いの墓地に存在する宣言した属性のモンスターを合計２体選択して発動する。選択したモンスターをゲームから除外する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8853&iid=1"
   },
   "Geargiarmor": {
     "jpName": "ギアギアーマー",
@@ -7830,31 +8385,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカードは１ターンに１度だけ裏側守備表示にする事ができる。このカードがリバースした時、デッキから「ギアギアーマー」以外の「ギアギア」と名のついたモンスター１体を手札に加える事ができる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10160&iid=1"
   },
-  "Crevice into the Different Dimension": {
-    "jpName": "異次元への隙間",
-    "ruby": "いじげんへのすきま",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "属性を１つ宣言し、お互いの墓地に存在する宣言した属性のモンスターを合計２体選択して発動する。選択したモンスターをゲームから除外する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8853&iid=1"
-  },
-  "Soul of Silvermountain": {
-    "jpName": "Soul of Silvermountain",
-    "attribute": "EARTH",
-    "level": "レベル 3",
-    "race": "Rock",
-    "cardTypes": [
-      "Xyz Effect Monster"
-    ],
-    "atk": "1800",
-    "def": "2200",
-    "effectIcons": [],
-    "text": "2 Level 3 EARTH monsters\r\nOnce per turn: You can detach 1 Xyz Material from this card to target 1 Set card in your opponent's Spell & Trap Card Zone; it cannot be activated while this card is face-up on the field. If this card destroys an opponent's monster by battle while it has Xyz Material: You can target 1 EARTH monster in your Graveyard; Special Summon that target in face-up Defense Position.",
-    "url": "https://ygoprodeck.com/card/soul-of-silvermountain-7662"
-  },
   "Needle Ceiling": {
     "jpName": "Needle Ceiling",
     "race": "Normal",
@@ -7865,19 +8395,15 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "When there are 4 or more monsters on the field: Destroy all face-up monsters.",
     "url": "https://ygoprodeck.com/card/needle-ceiling-3253"
   },
-  "Geargiaccelerator": {
-    "jpName": "Geargiaccelerator",
-    "attribute": "EARTH",
-    "level": "レベル 4",
-    "race": "Machine",
+  "Threatening Roar": {
+    "jpName": "Threatening Roar",
+    "race": "Normal",
     "cardTypes": [
-      "Effect Monster"
+      "Normal Trap"
     ],
-    "atk": "1400",
-    "def": "800",
     "effectIcons": [],
-    "text": "If you control a \"Geargia\" monster, you can Special Summon this card (from your hand) in Defense Position. When this card is sent from the field to the Graveyard: You can target 1 \"Geargia\" monster in your Graveyard, except \"Geargiaccelerator\"; add that target to your hand.",
-    "url": "https://ygoprodeck.com/card/geargiaccelerator-4013"
+    "text": "Your opponent cannot declare an attack this turn.",
+    "url": "https://ygoprodeck.com/card/threatening-roar-3073"
   },
   "Geargiarsenal": {
     "jpName": "ギアギアーセナル",
@@ -7908,40 +8434,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "When this card on the field is destroyed and sent to the GY: You can add 1 Union monster from your Deck to your hand. Once per turn, you can either: Target 1 Machine monster you control; equip this card to that target, OR: Unequip this card and Special Summon it. If the equipped monster would be destroyed by battle or card effect, destroy this card instead.",
     "url": "https://ygoprodeck.com/card/machina-peacekeeper-6581"
   },
-  "Machina Cannon": {
-    "jpName": "Machina Cannon",
-    "attribute": "EARTH",
-    "level": "レベル 8",
-    "race": "Machine",
-    "cardTypes": [
-      "Effect Monster"
-    ],
-    "atk": "0",
-    "def": "2200",
-    "effectIcons": [],
-    "text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by sending 1 or more other Machine monsters from your hand to the GY. Gains 800 ATK for each monster sent to the GY for this Special Summon.",
-    "url": "https://ygoprodeck.com/card/machina-cannon-3334"
-  },
-  "Threatening Roar": {
-    "jpName": "Threatening Roar",
-    "race": "Normal",
-    "cardTypes": [
-      "Normal Trap"
-    ],
-    "effectIcons": [],
-    "text": "Your opponent cannot declare an attack this turn.",
-    "url": "https://ygoprodeck.com/card/threatening-roar-3073"
-  },
-  "Reckless Greed": {
-    "jpName": "Reckless Greed",
-    "race": "Normal",
-    "cardTypes": [
-      "Normal Trap"
-    ],
-    "effectIcons": [],
-    "text": "Draw 2 cards and skip your next 2 Draw Phases.",
-    "url": "https://ygoprodeck.com/card/reckless-greed-3180"
-  },
   "Trance Archfiend": {
     "jpName": "Trance Archfiend",
     "attribute": "DARK",
@@ -7955,6 +8447,42 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "Once per turn: You can discard 1 Fiend-Type monster, and if you do, this card gains 500 ATK until the end of this turn. When this card you control is destroyed and sent to your Graveyard: You can target 1 of your banished DARK monsters; add that target to your hand.",
     "url": "https://ygoprodeck.com/card/trance-archfiend-7845"
+  },
+  "Reckless Greed": {
+    "jpName": "Reckless Greed",
+    "race": "Normal",
+    "cardTypes": [
+      "Normal Trap"
+    ],
+    "effectIcons": [],
+    "text": "Draw 2 cards and skip your next 2 Draw Phases.",
+    "url": "https://ygoprodeck.com/card/reckless-greed-3180"
+  },
+  "Elemental HERO the Shining": {
+    "jpName": "E・HERO The シャイニング",
+    "ruby": "エレメンタルヒーロー　ザ　シャイニング",
+    "attribute": "光属性",
+    "level": "レベル 8",
+    "race": "戦士族",
+    "cardTypes": [
+      "融合",
+      "効果"
+    ],
+    "atk": "2600",
+    "def": "2100",
+    "effectIcons": [],
+    "text": "「E・HERO」と名のついたモンスター＋光属性モンスター\nこのカードは融合召喚でしか特殊召喚できない。このカードの攻撃力は、ゲームから除外されている自分の「E・HERO」と名のついたモンスターの数×３００ポイントアップする。このカードがフィールド上から墓地へ送られた時、ゲームから除外されている自分の「E・HERO」と名のついたモンスターを２体まで選択し、手札に加える事ができる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8545&iid=1"
+  },
+  "Dark Smog": {
+    "jpName": "Dark Smog",
+    "race": "Continuous",
+    "cardTypes": [
+      "Continuous Trap"
+    ],
+    "effectIcons": [],
+    "text": "Once per turn: You can target 1 monster in your opponent's Graveyard; discard 1 Fiend-Type monster, and if you do, banish that target.",
+    "url": "https://ygoprodeck.com/card/dark-smog-3576"
   },
   "The Gates of Dark World": {
     "jpName": "The Gates of Dark World",
@@ -7980,22 +8508,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "2 Level 8 monsters\nOnce per turn: You can detach 1 Xyz Material from this card; Tribute any number of monsters from your hand and/or your side of the field (minimum 1), then destroy an equal number of cards on the field.",
     "url": "https://ygoprodeck.com/card/hieratic-sun-dragon-overlord-of-heliopolis-5428"
   },
-  "Elemental HERO the Shining": {
-    "jpName": "E・HERO The シャイニング",
-    "ruby": "エレメンタルヒーロー　ザ　シャイニング",
-    "attribute": "光属性",
-    "level": "レベル 8",
-    "race": "戦士族",
-    "cardTypes": [
-      "融合",
-      "効果"
-    ],
-    "atk": "2600",
-    "def": "2100",
-    "effectIcons": [],
-    "text": "「E・HERO」と名のついたモンスター＋光属性モンスター\nこのカードは融合召喚でしか特殊召喚できない。このカードの攻撃力は、ゲームから除外されている自分の「E・HERO」と名のついたモンスターの数×３００ポイントアップする。このカードがフィールド上から墓地へ送られた時、ゲームから除外されている自分の「E・HERO」と名のついたモンスターを２体まで選択し、手札に加える事ができる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8545&iid=1"
-  },
   "Muzurhythm the String Djinn": {
     "jpName": "Muzurhythm the String Djinn",
     "attribute": "WIND",
@@ -8009,46 +8521,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "2 Level 3 monsters\nWhen a \"Djinn\" Xyz Monster you control is attacking an opponent's monster, during the Damage Step: You can detach 1 Xyz Material from this card; the attacking monster's ATK is doubled until the End Phase. You can only use this effect of \"Muzurhythm the String Djinn\" once per turn.",
     "url": "https://ygoprodeck.com/card/muzurhythm-the-string-djinn-2278"
-  },
-  "Dark Smog": {
-    "jpName": "Dark Smog",
-    "race": "Continuous",
-    "cardTypes": [
-      "Continuous Trap"
-    ],
-    "effectIcons": [],
-    "text": "Once per turn: You can target 1 monster in your opponent's Graveyard; discard 1 Fiend-Type monster, and if you do, banish that target.",
-    "url": "https://ygoprodeck.com/card/dark-smog-3576"
-  },
-  "Crusader of Endymion": {
-    "jpName": "クルセイダー・オブ・エンディミオン",
-    "ruby": "クルセイダー・オブ・エンディミオン",
-    "attribute": "光属性",
-    "level": "レベル 4",
-    "race": "魔法使い族",
-    "cardTypes": [
-      "デュアル",
-      "効果"
-    ],
-    "atk": "1900",
-    "def": "1200",
-    "effectIcons": [],
-    "text": "①：このカードはフィールド・墓地に存在する限り、通常モンスターとして扱う。②：フィールドの通常モンスター扱いのこのカードを通常召喚としてもう１度召喚できる。その場合このカードは効果モンスター扱いとなり以下の効果を得る。\n●１ターンに１度、フィールドの魔力カウンターを置く事ができるカード１枚を対象として発動できる。そのカードに魔力カウンターを１つ置き、このカードの攻撃力はターン終了時まで６００アップする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8465&iid=1"
-  },
-  "Karakuri Watchdog mdl 313 \"Saizan\"": {
-    "jpName": "Karakuri Watchdog mdl 313 \"Saizan\"",
-    "attribute": "EARTH",
-    "level": "レベル 4",
-    "race": "Machine",
-    "cardTypes": [
-      "Tuner Effect Monster"
-    ],
-    "atk": "600",
-    "def": "1800",
-    "effectIcons": [],
-    "text": "This card must attack if able. When this face-up card is selected as an attack target, change its battle position. When you take Battle Damage from a battle involving this card, all face-up \"Karakuri\" monsters you control gain 800 ATK and DEF until the End Phase. While this card is in face-up Attack Position, it cannot be destroyed by battle.",
-    "url": "https://ygoprodeck.com/card/karakuri-watchdog-mdl-313-saizan-5912"
   },
   "Fabled Raven": {
     "jpName": "Fabled Raven",
@@ -8073,6 +8545,121 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "Tribute 1 DARK monster with 2500 or more ATK, and declare 1 type of card (Spell or Trap); look at your opponent's hand, all Spells/Traps they control, and all cards they draw until the end of their 3rd turn after this card's activation, and destroy all cards of that declared type.",
     "url": "https://ygoprodeck.com/card/eradicator-epidemic-virus-4680"
+  },
+  "Crusader of Endymion": {
+    "jpName": "クルセイダー・オブ・エンディミオン",
+    "ruby": "クルセイダー・オブ・エンディミオン",
+    "attribute": "光属性",
+    "level": "レベル 4",
+    "race": "魔法使い族",
+    "cardTypes": [
+      "デュアル",
+      "効果"
+    ],
+    "atk": "1900",
+    "def": "1200",
+    "effectIcons": [],
+    "text": "①：このカードはフィールド・墓地に存在する限り、通常モンスターとして扱う。②：フィールドの通常モンスター扱いのこのカードを通常召喚としてもう１度召喚できる。その場合このカードは効果モンスター扱いとなり以下の効果を得る。\n●１ターンに１度、フィールドの魔力カウンターを置く事ができるカード１枚を対象として発動できる。そのカードに魔力カウンターを１つ置き、このカードの攻撃力はターン終了時まで６００アップする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8465&iid=1"
+  },
+  "Karakuri Ninja mdl 919 \"Kuick\"": {
+    "jpName": "Karakuri Ninja mdl 919 \"Kuick\"",
+    "attribute": "EARTH",
+    "level": "レベル 4",
+    "race": "Machine",
+    "cardTypes": [
+      "Effect Monster"
+    ],
+    "atk": "1700",
+    "def": "1500",
+    "effectIcons": [],
+    "text": "This card must attack if able. When this face-up card is selected as an attack target, change its battle position. When this card destroys an opponent's monster by battle and sends it to the Graveyard, select 1 Level 4 or lower \"Karakuri\" monster in your Graveyard, and Special Summon it in face-up Defense Position.",
+    "url": "https://ygoprodeck.com/card/karakuri-ninja-mdl-919-kuick-550"
+  },
+  "Karakuri Watchdog mdl 313 \"Saizan\"": {
+    "jpName": "Karakuri Watchdog mdl 313 \"Saizan\"",
+    "attribute": "EARTH",
+    "level": "レベル 4",
+    "race": "Machine",
+    "cardTypes": [
+      "Tuner Effect Monster"
+    ],
+    "atk": "600",
+    "def": "1800",
+    "effectIcons": [],
+    "text": "This card must attack if able. When this face-up card is selected as an attack target, change its battle position. When you take Battle Damage from a battle involving this card, all face-up \"Karakuri\" monsters you control gain 800 ATK and DEF until the End Phase. While this card is in face-up Attack Position, it cannot be destroyed by battle.",
+    "url": "https://ygoprodeck.com/card/karakuri-watchdog-mdl-313-saizan-5912"
+  },
+  "Cyber Saurus": {
+    "jpName": "Cyber Saurus",
+    "attribute": "EARTH",
+    "level": "レベル 5",
+    "race": "Machine",
+    "cardTypes": [
+      "Fusion Monster"
+    ],
+    "atk": "1800",
+    "def": "1400",
+    "effectIcons": [],
+    "text": "\"Blast Juggler\" + \"Two-Headed King Rex\"",
+    "url": "https://ygoprodeck.com/card/cyber-saurus-7442"
+  },
+  "Number 15: Gimmick Puppet - Giant Killer": {
+    "jpName": "No.15 ギミック・パペット－ジャイアントキラー",
+    "ruby": "ナンバーズ１５　ギミック・パペット－ジャイアントキラー",
+    "attribute": "闇属性",
+    "level": "ランク 8",
+    "race": "機械族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "1500",
+    "def": "2500",
+    "effectIcons": [],
+    "text": "レベル８モンスター×２\n①：１ターンに２度まで、自分メインフェイズ１に、このカードのX素材を１つ取り除き、相手フィールドの特殊召喚されたモンスター１体を対象として発動できる。そのモンスターを破壊する。破壊したモンスターがXモンスターだった場合、さらにそのモンスターの元々の攻撃力分のダメージを相手に与える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10130&iid=1"
+  },
+  "Dark Bribe": {
+    "jpName": "魔宮の賄賂",
+    "ruby": "まきゅうのわいろ",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [
+      "カウンター"
+    ],
+    "text": "①：相手が魔法・罠カードを発動した時に発動できる。その発動を無効にし破壊する。相手は１枚ドローする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7349&iid=1"
+  },
+  "Geartown": {
+    "jpName": "歯車街",
+    "ruby": "ギア・タウン",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [
+      "フィールド"
+    ],
+    "text": "①：このカードがフィールドゾーンに存在する限り、お互いのプレイヤーは「アンティーク・ギア」モンスターを召喚する場合に必要なリリースを１体少なくできる。\n②：このカードが破壊され墓地へ送られた時に発動できる。自分の手札・デッキ・墓地から「アンティーク・ギア」モンスター１体を特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7683&iid=1"
+  },
+  "Ancient Gear Gadjiltron Dragon": {
+    "jpName": "古代の機械巨竜",
+    "ruby": "アンティーク・ギアガジェルドラゴン",
+    "attribute": "地属性",
+    "level": "レベル 8",
+    "race": "機械族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "3000",
+    "def": "2000",
+    "effectIcons": [],
+    "text": "①：このカードの召喚のためにリリースしたモンスターによって以下の効果を得る。●グリーン・ガジェット：このカードが守備表示モンスターを攻撃した場合、その守備力を攻撃力が超えた分だけ戦闘ダメージを与える。●レッド・ガジェット：このカードが相手に戦闘ダメージを与えた場合に発動する。相手に４００ダメージを与える。●イエロー・ガジェット：このカードが戦闘で相手モンスターを破壊した場合に発動する。相手に６００ダメージを与える。②：このカードが攻撃する場合、相手はダメージステップ終了時まで魔法・罠カードを発動できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6932&iid=1"
   },
   "Offering": {
     "jpName": "血の代償",
@@ -8103,64 +8690,34 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル４モンスター×２\nこのカードのエクシーズ素材を１つ取り除く事で、レベル５以上のモンスターの特殊召喚を無効にし破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9612&iid=1"
   },
-  "Cyber Saurus": {
-    "jpName": "Cyber Saurus",
-    "attribute": "EARTH",
-    "level": "レベル 5",
-    "race": "Machine",
-    "cardTypes": [
-      "Fusion Monster"
-    ],
-    "atk": "1800",
-    "def": "1400",
-    "effectIcons": [],
-    "text": "\"Blast Juggler\" + \"Two-Headed King Rex\"",
-    "url": "https://ygoprodeck.com/card/cyber-saurus-7442"
-  },
-  "Karakuri Ninja mdl 919 \"Kuick\"": {
-    "jpName": "Karakuri Ninja mdl 919 \"Kuick\"",
-    "attribute": "EARTH",
-    "level": "レベル 4",
-    "race": "Machine",
-    "cardTypes": [
-      "Effect Monster"
-    ],
-    "atk": "1700",
-    "def": "1500",
-    "effectIcons": [],
-    "text": "This card must attack if able. When this face-up card is selected as an attack target, change its battle position. When this card destroys an opponent's monster by battle and sends it to the Graveyard, select 1 Level 4 or lower \"Karakuri\" monster in your Graveyard, and Special Summon it in face-up Defense Position.",
-    "url": "https://ygoprodeck.com/card/karakuri-ninja-mdl-919-kuick-550"
-  },
-  "Daigusto Emerald": {
-    "jpName": "ダイガスタ・エメラル",
-    "ruby": "ダイガスタ・エメラル",
-    "attribute": "風属性",
+  "Gagaga Gunman": {
+    "jpName": "ガガガガンマン",
+    "ruby": "ガガガガンマン",
+    "attribute": "地属性",
     "level": "ランク 4",
-    "race": "岩石族",
+    "race": "戦士族",
     "cardTypes": [
       "エクシーズ",
       "効果"
     ],
-    "atk": "1800",
-    "def": "800",
+    "atk": "1500",
+    "def": "2400",
     "effectIcons": [],
-    "text": "レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除き、以下の効果から１つを選択して発動できる。●自分の墓地のモンスター３体を対象として発動できる。そのモンスター３体をデッキに加えてシャッフルする。その後、自分はデッキから１枚ドローする。●効果モンスター以外の自分の墓地のモンスター１体を対象として発動できる。そのモンスターを特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9822&iid=1"
+    "text": "レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。このカードの表示形式によって以下の効果を適用する。\n●攻撃表示：このターン、このカードが相手モンスターに攻撃するダメージステップの間、このカードの攻撃力は１０００アップし、その相手モンスターの攻撃力は５００ダウンする。\n●守備表示：相手に８００ダメージを与える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10263&iid=1"
   },
-  "Dragon Ice": {
-    "jpName": "ドラゴン・アイス",
-    "ruby": "ドラゴン・アイス",
-    "attribute": "水属性",
-    "level": "レベル 5",
-    "race": "ドラゴン族",
+  "Prohibition": {
+    "jpName": "禁止令",
+    "ruby": "きんしれい",
+    "attribute": "魔法",
     "cardTypes": [
-      "効果"
+      "魔法"
     ],
-    "atk": "1800",
-    "def": "2200",
-    "effectIcons": [],
-    "text": "相手がモンスターの特殊召喚に成功した時、自分の手札を１枚捨てる事で、このカードを手札または墓地から特殊召喚する。「ドラゴン・アイス」はフィールド上に１枚しか表側表示で存在できない。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7484&iid=1"
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "カード名を１つ宣言してこのカードを発動できる。①：このカードが魔法＆罠ゾーンに存在する限り、宣言されたカード名を元々のカード名とするお互いのカードに以下を適用する（この効果の適用前からフィールドに存在するカードには適用されない）。\n●フィールドに出す事ができない。\n●カードの発動及び効果の発動と適用ができない。\n●通常召喚・反転召喚・特殊召喚できない。\n●攻撃及び表示形式の変更ができない。\n●素材を必要とする特殊召喚のための素材にできない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4968&iid=1"
   },
   "Number 50: Black Corn Ship": {
     "jpName": "No.50 ブラック・コーン号",
@@ -8178,49 +8735,36 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除き、このカードの攻撃力以下の攻撃力を持つ相手フィールドのモンスター１体を対象として発動できる。そのモンスターを墓地へ送り、相手に１０００ダメージを与える。この効果を発動するターン、このカードは攻撃できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10129&iid=1"
   },
-  "Gagaga Gunman": {
-    "jpName": "ガガガガンマン",
-    "ruby": "ガガガガンマン",
-    "attribute": "地属性",
+  "Dragon Ice": {
+    "jpName": "ドラゴン・アイス",
+    "ruby": "ドラゴン・アイス",
+    "attribute": "水属性",
+    "level": "レベル 5",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1800",
+    "def": "2200",
+    "effectIcons": [],
+    "text": "相手がモンスターの特殊召喚に成功した時、自分の手札を１枚捨てる事で、このカードを手札または墓地から特殊召喚する。「ドラゴン・アイス」はフィールド上に１枚しか表側表示で存在できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7484&iid=1"
+  },
+  "Daigusto Emerald": {
+    "jpName": "ダイガスタ・エメラル",
+    "ruby": "ダイガスタ・エメラル",
+    "attribute": "風属性",
     "level": "ランク 4",
-    "race": "戦士族",
+    "race": "岩石族",
     "cardTypes": [
       "エクシーズ",
       "効果"
     ],
-    "atk": "1500",
-    "def": "2400",
+    "atk": "1800",
+    "def": "800",
     "effectIcons": [],
-    "text": "レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。このカードの表示形式によって以下の効果を適用する。\n●攻撃表示：このターン、このカードが相手モンスターに攻撃するダメージステップの間、このカードの攻撃力は１０００アップし、その相手モンスターの攻撃力は５００ダウンする。\n●守備表示：相手に８００ダメージを与える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10263&iid=1"
-  },
-  "Inzektor Dancer": {
-    "jpName": "甲虫装機 ダンセル",
-    "ruby": "インゼクター　ダンセル",
-    "attribute": "闇属性",
-    "level": "レベル 3",
-    "race": "昆虫族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1000",
-    "def": "1800",
-    "effectIcons": [],
-    "text": "①：１ターンに１度、自分メインフェイズに発動できる。自分の手札・墓地から「甲虫装機」モンスター１体を選び、装備カード扱いとしてこのカードに装備する。②：このカードが自分フィールドに存在し、このカードに装備されたカードが自分の墓地へ送られた場合に発動できる。デッキから「甲虫装機 ダンセル」以外の「甲虫装機」モンスター１体を特殊召喚する。③：このカードを装備カード扱いとして装備しているモンスターのレベルは３つ上がる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9894&iid=1"
-  },
-  "Abyss-Sphere": {
-    "jpName": "アビスフィアー",
-    "ruby": "アビスフィアー",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [
-      "永続"
-    ],
-    "text": "デッキから「水精鱗」と名のついたモンスター１体を特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化される。また、このカードがフィールド上に存在する限り、自分は魔法カードを発動できない。このカードがフィールド上から離れた時、そのモンスターを破壊する。このカードは発動後、次の相手のエンドフェイズ時に破壊される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10294&iid=1"
+    "text": "レベル４モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除き、以下の効果から１つを選択して発動できる。●自分の墓地のモンスター３体を対象として発動できる。そのモンスター３体をデッキに加えてシャッフルする。その後、自分はデッキから１枚ドローする。●効果モンスター以外の自分の墓地のモンスター１体を対象として発動できる。そのモンスターを特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9822&iid=1"
   },
   "Moulinglacia the Elemental Lord": {
     "jpName": "氷霊神ムーラングレイス",
@@ -8238,6 +8782,34 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "このカードは通常召喚できない。\n自分の墓地の水属性モンスターが５体の場合のみ特殊召喚できる。\nこのカード名の①の効果は１ターンに１度しか使用できない。\n①：このカードが特殊召喚した場合に発動する。相手の手札をランダムに２枚捨てる。\n②：表側表示のこのカードがフィールドから離れる時に適用する。次の自分ターンのバトルフェイズをスキップする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10257&iid=1"
   },
+  "Abyss-Sphere": {
+    "jpName": "アビスフィアー",
+    "ruby": "アビスフィアー",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [
+      "永続"
+    ],
+    "text": "デッキから「水精鱗」と名のついたモンスター１体を特殊召喚する。この効果で特殊召喚したモンスターの効果は無効化される。また、このカードがフィールド上に存在する限り、自分は魔法カードを発動できない。このカードがフィールド上から離れた時、そのモンスターを破壊する。このカードは発動後、次の相手のエンドフェイズ時に破壊される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10294&iid=1"
+  },
+  "Inzektor Gigamantis": {
+    "jpName": "甲虫装機 ギガマンティス",
+    "ruby": "インゼクター　ギガマンティス",
+    "attribute": "闇属性",
+    "level": "レベル 6",
+    "race": "昆虫族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "2400",
+    "def": "0",
+    "effectIcons": [],
+    "text": "このカード名の③の効果は１ターンに１度しか使用できない。①：自分フィールドの「甲虫装機」モンスター１体を対象として発動できる。このカードを手札から装備カード扱いとしてその自分の「甲虫装機」モンスターに装備する。②：このカードを装備カード扱いとして装備しているモンスターの元々の攻撃力は２４００になる。③：モンスターに装備されているこのカードが墓地へ送られた場合、「甲虫装機 ギガマンティス」以外の自分の墓地の「甲虫装機」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9895&iid=1"
+  },
   "Thunder Break": {
     "jpName": "サンダー・ブレイク",
     "ruby": "サンダー・ブレイク",
@@ -8249,20 +8821,50 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：手札を１枚捨て、フィールドのカード１枚を対象として発動できる。そのカードを破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5544&iid=1"
   },
-  "Darklord - Snow, Sorceress of the Dark World": {
-    "jpName": "暗黒界の術師 スノウ",
-    "ruby": "あんこくかいのじゅつし　スノウ",
+  "Inzektor Dancer": {
+    "jpName": "甲虫装機 ダンセル",
+    "ruby": "インゼクター　ダンセル",
+    "attribute": "闇属性",
+    "level": "レベル 3",
+    "race": "昆虫族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1000",
+    "def": "1800",
+    "effectIcons": [],
+    "text": "①：１ターンに１度、自分メインフェイズに発動できる。自分の手札・墓地から「甲虫装機」モンスター１体を選び、装備カード扱いとしてこのカードに装備する。②：このカードが自分フィールドに存在し、このカードに装備されたカードが自分の墓地へ送られた場合に発動できる。デッキから「甲虫装機 ダンセル」以外の「甲虫装機」モンスター１体を特殊召喚する。③：このカードを装備カード扱いとして装備しているモンスターのレベルは３つ上がる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9894&iid=1"
+  },
+  "Darklord - Brron, Mad Wolf of the Dark World": {
+    "jpName": "暗黒界の狩人 ブラウ",
+    "ruby": "あんこくかいのかりうど　ブラウ",
+    "attribute": "闇属性",
+    "level": "レベル 3",
+    "race": "悪魔族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1400",
+    "def": "800",
+    "effectIcons": [],
+    "text": "①：このカードが効果で手札から墓地へ捨てられた場合に発動する。自分はデッキから１枚ドローする。相手の効果で捨てられた場合、この効果でドローする枚数は２枚になる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6502&iid=1"
+  },
+  "Darklord - Bebe, Scout of the Dark World": {
+    "jpName": "暗黒界の尖兵 ベージ",
+    "ruby": "あんこくかいのせんぺい　ベージ",
     "attribute": "闇属性",
     "level": "レベル 4",
     "race": "悪魔族",
     "cardTypes": [
       "効果"
     ],
-    "atk": "1700",
-    "def": "0",
+    "atk": "1600",
+    "def": "1300",
     "effectIcons": [],
-    "text": "①：このカードが効果で手札から墓地へ捨てられた場合に発動する。デッキから「暗黒界」カード１枚を手札に加える。相手の効果で捨てられた場合、発動時に相手の墓地のモンスター１体を対象にできる。その場合、さらに以下の効果を適用する。\n●対象のモンスターを自分フィールドに守備表示で特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9713&iid=1"
+    "text": "①：このカードが効果で手札から墓地へ捨てられた場合に発動する。このカードを特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6501&iid=1"
   },
   "Inzektor Exa-Stagager": {
     "jpName": "甲虫装機 エクサスタッグ",
@@ -8280,61 +8882,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "昆虫族レベル５モンスター×２\n１ターンに１度、このカードのエクシーズ素材を１つ取り除く事で、相手のフィールド上・墓地のモンスター１体を選択して装備カード扱いとしてこのカードに装備する。このカードの攻撃力・守備力は、この効果で装備したモンスターのそれぞれの半分の数値分アップする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10073&iid=1"
   },
-  "Inzektor Gigamantis": {
-    "jpName": "甲虫装機 ギガマンティス",
-    "ruby": "インゼクター　ギガマンティス",
-    "attribute": "闇属性",
-    "level": "レベル 6",
-    "race": "昆虫族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "2400",
-    "def": "0",
-    "effectIcons": [],
-    "text": "このカード名の③の効果は１ターンに１度しか使用できない。①：自分フィールドの「甲虫装機」モンスター１体を対象として発動できる。このカードを手札から装備カード扱いとしてその自分の「甲虫装機」モンスターに装備する。②：このカードを装備カード扱いとして装備しているモンスターの元々の攻撃力は２４００になる。③：モンスターに装備されているこのカードが墓地へ送られた場合、「甲虫装機 ギガマンティス」以外の自分の墓地の「甲虫装機」モンスター１体を対象として発動できる。そのモンスターを特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9895&iid=1"
-  },
-  "Darklord - Bebe, Scout of the Dark World": {
-    "jpName": "暗黒界の尖兵 ベージ",
-    "ruby": "あんこくかいのせんぺい　ベージ",
+  "Darklord - Snow, Sorceress of the Dark World": {
+    "jpName": "暗黒界の術師 スノウ",
+    "ruby": "あんこくかいのじゅつし　スノウ",
     "attribute": "闇属性",
     "level": "レベル 4",
     "race": "悪魔族",
     "cardTypes": [
       "効果"
     ],
-    "atk": "1600",
-    "def": "1300",
+    "atk": "1700",
+    "def": "0",
     "effectIcons": [],
-    "text": "①：このカードが効果で手札から墓地へ捨てられた場合に発動する。このカードを特殊召喚する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6501&iid=1"
-  },
-  "Darklord - Brron, Mad Wolf of the Dark World": {
-    "jpName": "暗黒界の狩人 ブラウ",
-    "ruby": "あんこくかいのかりうど　ブラウ",
-    "attribute": "闇属性",
-    "level": "レベル 3",
-    "race": "悪魔族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1400",
-    "def": "800",
-    "effectIcons": [],
-    "text": "①：このカードが効果で手札から墓地へ捨てられた場合に発動する。自分はデッキから１枚ドローする。相手の効果で捨てられた場合、この効果でドローする枚数は２枚になる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6502&iid=1"
-  },
-  "Dark Transaction": {
-    "jpName": "闇の取引",
-    "ruby": "やみのとりひき",
-    "attribute": "罠",
-    "cardTypes": [
-      "罠"
-    ],
-    "effectIcons": [],
-    "text": "相手の通常魔法発動時に１０００ライフポイントを払って発動する事ができる。その時相手が発動した通常魔法の効果は、「相手はランダムに手札を１枚捨てる」となる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6517&iid=1"
+    "text": "①：このカードが効果で手札から墓地へ捨てられた場合に発動する。デッキから「暗黒界」カード１枚を手札に加える。相手の効果で捨てられた場合、発動時に相手の墓地のモンスター１体を対象にできる。その場合、さらに以下の効果を適用する。\n●対象のモンスターを自分フィールドに守備表示で特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9713&iid=1"
   },
   "Trans-Dimensional Dragon": {
     "jpName": "トランス・デーモン",
@@ -8364,36 +8925,16 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：フィールドの悪魔族モンスターの攻撃力・守備力は３００アップする。②：１ターンに１度、自分の墓地から悪魔族モンスター１体を除外して発動できる。手札から悪魔族モンスター１体を選んで捨てる。その後、自分はデッキから１枚ドローする。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9715&iid=1"
   },
-  "The Six Samurai - Irou": {
-    "jpName": "六武衆－イロウ",
-    "ruby": "ろくぶしゅう－イロウ",
-    "attribute": "闇属性",
-    "level": "レベル 4",
-    "race": "戦士族",
+  "Dark Transaction": {
+    "jpName": "闇の取引",
+    "ruby": "やみのとりひき",
+    "attribute": "罠",
     "cardTypes": [
-      "効果"
+      "罠"
     ],
-    "atk": "1700",
-    "def": "1200",
     "effectIcons": [],
-    "text": "自分フィールド上に「六武衆－イロウ」以外の「六武衆」と名のついたモンスターが存在し、このカードが裏側守備表示のモンスターを攻撃した場合、ダメージ計算を行わず裏側守備表示のままそのモンスターを破壊する。また、フィールド上に表側表示で存在するこのカードが破壊される場合、代わりにこのカード以外の自分フィールド上に表側表示で存在する「六武衆」と名のついたモンスター１体を破壊できる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6968&iid=1"
-  },
-  "M.X. Saber Invoker": {
-    "jpName": "M.X－セイバー インヴォーカー",
-    "ruby": "ミッシングエックス－セイバー　インヴォーカー",
-    "attribute": "地属性",
-    "level": "ランク 3",
-    "race": "戦士族",
-    "cardTypes": [
-      "エクシーズ",
-      "効果"
-    ],
-    "atk": "1600",
-    "def": "500",
-    "effectIcons": [],
-    "text": "レベル３モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。戦士族か獣戦士族の地属性・レベル４モンスター１体をデッキから守備表示で特殊召喚する。この効果で特殊召喚したモンスターはエンドフェイズに破壊される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9874&iid=1"
+    "text": "相手の通常魔法発動時に１０００ライフポイントを払って発動する事ができる。その時相手が発動した通常魔法の効果は、「相手はランダムに手札を１枚捨てる」となる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6517&iid=1"
   },
   "Hieratic Sacred Dragon - Nephthys": {
     "jpName": "聖刻神龍－エネアード",
@@ -8411,6 +8952,52 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル８モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。自分の手札・フィールドのモンスターを任意の数だけリリースし、その数だけフィールドのカードを選んで破壊する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10071&iid=1"
   },
+  "M.X. Saber Invoker": {
+    "jpName": "M.X－セイバー インヴォーカー",
+    "ruby": "ミッシングエックス－セイバー　インヴォーカー",
+    "attribute": "地属性",
+    "level": "ランク 3",
+    "race": "戦士族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "1600",
+    "def": "500",
+    "effectIcons": [],
+    "text": "レベル３モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。戦士族か獣戦士族の地属性・レベル４モンスター１体をデッキから守備表示で特殊召喚する。この効果で特殊召喚したモンスターはエンドフェイズに破壊される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9874&iid=1"
+  },
+  "The Six Samurai - Zanji": {
+    "jpName": "六武衆－ザンジ",
+    "ruby": "ろくぶしゅう－ザンジ",
+    "attribute": "光属性",
+    "level": "レベル 4",
+    "race": "戦士族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1800",
+    "def": "1300",
+    "effectIcons": [],
+    "text": "自分フィールド上に「六武衆－ザンジ」以外の「六武衆」と名のついたモンスターが存在する場合、このカードが攻撃したモンスターをダメージステップ終了時に破壊する。また、フィールド上に表側表示で存在するこのカードが破壊される場合、代わりにこのカード以外の自分フィールド上に表側表示で存在する「六武衆」と名のついたモンスター１体を破壊できる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6964&iid=1"
+  },
+  "The Six Samurai - Irou": {
+    "jpName": "六武衆－イロウ",
+    "ruby": "ろくぶしゅう－イロウ",
+    "attribute": "闇属性",
+    "level": "レベル 4",
+    "race": "戦士族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1700",
+    "def": "1200",
+    "effectIcons": [],
+    "text": "自分フィールド上に「六武衆－イロウ」以外の「六武衆」と名のついたモンスターが存在し、このカードが裏側守備表示のモンスターを攻撃した場合、ダメージ計算を行わず裏側守備表示のままそのモンスターを破壊する。また、フィールド上に表側表示で存在するこのカードが破壊される場合、代わりにこのカード以外の自分フィールド上に表側表示で存在する「六武衆」と名のついたモンスター１体を破壊できる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6968&iid=1"
+  },
   "Cardcar D": {
     "jpName": "カードカー・D",
     "ruby": "カードカー・ディー",
@@ -8425,19 +9012,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "このカードは特殊召喚できない。\nこのカードの効果を発動するターン、自分はモンスターを特殊召喚できない。\n①：このカードを召喚した自分メインフェイズ１にこのカードをリリースして発動できる。自分は２枚ドローする。その後、このターンのエンドフェイズになる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10029&iid=1"
-  },
-  "Asceticism of the Six Samurai": {
-    "jpName": "六武衆の荒行",
-    "ruby": "ろくぶしゅうのあらぎょう",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [
-      "速攻"
-    ],
-    "text": "①：自分フィールドの「六武衆」モンスター１体を対象として発動できる。そのモンスターとはカード名が異なり、攻撃力が同じ「六武衆」モンスター１体をデッキから特殊召喚する。対象のモンスターはこのターンのエンドフェイズに破壊される。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9341&iid=1"
   },
   "Shadow of the Six Samurai - Shien": {
     "jpName": "六武衆の影－紫炎",
@@ -8455,21 +9029,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル４「六武衆」モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除き、自分フィールドの攻撃力２０００未満の「六武衆」モンスター１体を対象として発動できる。そのモンスターの元々の攻撃力はターン終了時まで２０００になる。この効果は相手ターンでも発動できる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10217&iid=1"
   },
-  "The Six Samurai - Zanji": {
-    "jpName": "六武衆－ザンジ",
-    "ruby": "ろくぶしゅう－ザンジ",
-    "attribute": "光属性",
-    "level": "レベル 4",
-    "race": "戦士族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1800",
-    "def": "1300",
-    "effectIcons": [],
-    "text": "自分フィールド上に「六武衆－ザンジ」以外の「六武衆」と名のついたモンスターが存在する場合、このカードが攻撃したモンスターをダメージステップ終了時に破壊する。また、フィールド上に表側表示で存在するこのカードが破壊される場合、代わりにこのカード以外の自分フィールド上に表側表示で存在する「六武衆」と名のついたモンスター１体を破壊できる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6964&iid=1"
-  },
   "The Six Samurai - Kamon": {
     "jpName": "六武衆－カモン",
     "ruby": "ろくぶしゅう－カモン",
@@ -8485,31 +9044,33 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "自分フィールド上に「六武衆－カモン」以外の「六武衆」と名のついたモンスターが存在する場合、１ターンに１度、フィールド上に表側表示で存在する魔法・罠カード１枚を選択して破壊できる。この効果を発動するターン、このカードは攻撃宣言できない。また、フィールド上に表側表示で存在するこのカードが破壊される場合、代わりにこのカード以外の自分フィールド上に表側表示で存在する「六武衆」と名のついたモンスター１体を破壊できる。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6967&iid=1"
   },
-  "Gemini Imps": {
-    "jpName": "ヂェミナイ・デビル",
-    "ruby": "ヂェミナイ・デビル",
-    "attribute": "闇属性",
-    "level": "レベル 4",
-    "race": "悪魔族",
-    "cardTypes": [
-      "効果"
-    ],
-    "atk": "1000",
-    "def": "1000",
-    "effectIcons": [],
-    "text": "自分の手札を捨てる効果を含むカードを相手が発動した時、このカードを手札から墓地に送る事でその発動と効果を無効にし、そのカードを破壊した後自分のデッキからカードを１枚ドローする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6004&iid=1"
-  },
-  "System Down": {
-    "jpName": "システム・ダウン",
-    "ruby": "システム・ダウン",
+  "Asceticism of the Six Samurai": {
+    "jpName": "六武衆の荒行",
+    "ruby": "ろくぶしゅうのあらぎょう",
     "attribute": "魔法",
     "cardTypes": [
       "魔法"
     ],
+    "effectIcons": [
+      "速攻"
+    ],
+    "text": "①：自分フィールドの「六武衆」モンスター１体を対象として発動できる。そのモンスターとはカード名が異なり、攻撃力が同じ「六武衆」モンスター１体をデッキから特殊召喚する。対象のモンスターはこのターンのエンドフェイズに破壊される。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9341&iid=1"
+  },
+  "Geargiano Mk-II": {
+    "jpName": "ギアギアーノ Mk－Ⅱ",
+    "ruby": "ギアギアーノ　Ｍｋ－Ⅱ",
+    "attribute": "地属性",
+    "level": "レベル 3",
+    "race": "機械族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1000",
+    "def": "500",
     "effectIcons": [],
-    "text": "１０００ライフポイントを払う。相手フィールド上と相手の墓地の機械族モンスターを全てゲームから除外する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6434&iid=1"
+    "text": "このカードが召喚・反転召喚に成功した時、自分の手札・墓地から「ギアギア」と名のついたモンスター１体を選んで表側守備表示で特殊召喚できる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10157&iid=1"
   },
   "Genex Ally Birdman": {
     "jpName": "A・ジェネクス・バードマン",
@@ -8527,68 +9088,20 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "①：自分フィールドの表側表示モンスター１体を手札に戻して発動できる。このカードを手札から特殊召喚する。この効果を発動するために風属性モンスターを手札に戻した場合、このカードの攻撃力は５００アップする。この効果で特殊召喚したこのカードは、フィールドから離れた場合に除外される。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8709&iid=1"
   },
-  "Geargiano Mk-II": {
-    "jpName": "ギアギアーノ Mk－Ⅱ",
-    "ruby": "ギアギアーノ　Ｍｋ－Ⅱ",
-    "attribute": "地属性",
-    "level": "レベル 3",
-    "race": "機械族",
+  "Gemini Imps": {
+    "jpName": "ヂェミナイ・デビル",
+    "ruby": "ヂェミナイ・デビル",
+    "attribute": "闇属性",
+    "level": "レベル 4",
+    "race": "悪魔族",
     "cardTypes": [
       "効果"
     ],
     "atk": "1000",
-    "def": "500",
-    "effectIcons": [],
-    "text": "このカードが召喚・反転召喚に成功した時、自分の手札・墓地から「ギアギア」と名のついたモンスター１体を選んで表側守備表示で特殊召喚できる。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10157&iid=1"
-  },
-  "Genex Ally Triarm": {
-    "jpName": "A・ジェネクス・トライアーム",
-    "ruby": "アーリー・ジェネクス・トライアーム",
-    "attribute": "闇属性",
-    "level": "レベル 6",
-    "race": "機械族",
-    "cardTypes": [
-      "シンクロ",
-      "効果"
-    ],
-    "atk": "2400",
-    "def": "1600",
-    "effectIcons": [],
-    "text": "「ジェネクス・コントローラー」＋チューナー以外のモンスター１体以上\n①：１ターンに１度、手札を１枚捨て、このカードのS素材としたチューナー以外のモンスターの属性によって以下の効果から１つを選択して発動できる。\n●風：相手の手札をランダムに１枚墓地へ送る。\n●水：フィールドの魔法・罠カード１枚を対象として発動できる。そのカードを破壊する。\n●闇：フィールドの光属性モンスター１体を対象として発動できる。その光属性モンスターを破壊し、自分は１枚ドローする。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8574&iid=1"
-  },
-  "Chaos Sorcerer": {
-    "jpName": "カオス・ソーサラー",
-    "ruby": "カオス・ソーサラー",
-    "attribute": "闇属性",
-    "level": "レベル 6",
-    "race": "魔法使い族",
-    "cardTypes": [
-      "特殊召喚",
-      "効果"
-    ],
-    "atk": "2300",
-    "def": "2000",
-    "effectIcons": [],
-    "text": "このカードは通常召喚できない。\n自分の墓地から光・闇属性モンスターを１体ずつ除外した場合に特殊召喚できる。\n①：１ターンに１度、フィールドの表側表示モンスター１体を対象として発動できる（この効果を発動するターン、このカードは攻撃できない）。その表側表示モンスターを除外する。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5833&iid=1"
-  },
-  "Evigishki Gustkraken": {
-    "jpName": "イビリチュア・ガストクラーケ",
-    "ruby": "イビリチュア・ガストクラーケ",
-    "attribute": "水属性",
-    "level": "レベル 6",
-    "race": "水族",
-    "cardTypes": [
-      "儀式",
-      "効果"
-    ],
-    "atk": "2400",
     "def": "1000",
     "effectIcons": [],
-    "text": "「リチュア」儀式魔法カードにより降臨。①：このカードが儀式召喚に成功した場合に発動する。相手の手札をランダムに２枚まで選んで確認し、その内の１枚を選んでデッキに戻す。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9597&iid=1"
+    "text": "自分の手札を捨てる効果を含むカードを相手が発動した時、このカードを手札から墓地に送る事でその発動と効果を無効にし、そのカードを破壊した後自分のデッキからカードを１枚ドローする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6004&iid=1"
   },
   "Abyss Dweller": {
     "jpName": "深淵に潜む者",
@@ -8606,6 +9119,140 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "text": "レベル４モンスター×２\n①：このカードが水属性モンスターをX素材としている場合、自分フィールドの水属性モンスターの攻撃力は５００アップする。\n②：自分・相手ターンに１度、このカードのX素材を１つ取り除いて発動できる。このターン、相手は墓地のカードの効果を発動できない。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10354&iid=1"
   },
+  "System Down": {
+    "jpName": "システム・ダウン",
+    "ruby": "システム・ダウン",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "１０００ライフポイントを払う。相手フィールド上と相手の墓地の機械族モンスターを全てゲームから除外する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6434&iid=1"
+  },
+  "Dark Highlander": {
+    "jpName": "天刑王 ブラック・ハイランダー",
+    "ruby": "てんけいおう　ブラック・ハイランダー",
+    "attribute": "闇属性",
+    "level": "レベル 7",
+    "race": "悪魔族",
+    "cardTypes": [
+      "シンクロ",
+      "効果"
+    ],
+    "atk": "2800",
+    "def": "2300",
+    "effectIcons": [],
+    "text": "悪魔族チューナー＋チューナー以外の悪魔族モンスター１体以上\nこのカードがフィールド上に表側表示で存在する限り、お互いにシンクロ召喚をする事ができない。１ターンに１度、装備カードを装備した相手モンスター１体を選択して発動する事ができる。選択したモンスターに装備された装備カードを全て破壊し、破壊した数×４００ポイントダメージを相手ライフに与える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9040&iid=1"
+  },
+  "Celestial Wolf Lord, Blue Sirius": {
+    "jpName": "天狼王 ブルー・セイリオス",
+    "ruby": "てんろうおう　ブルー・セイリオス",
+    "attribute": "闇属性",
+    "level": "レベル 6",
+    "race": "獣戦士族",
+    "cardTypes": [
+      "シンクロ",
+      "効果"
+    ],
+    "atk": "2400",
+    "def": "1500",
+    "effectIcons": [],
+    "text": "チューナー＋チューナー以外のモンスター１体以上\nフィールド上のこのカードが破壊され墓地へ送られた時、相手フィールド上に表側表示で存在するモンスター１体を選択して発動する。選択したモンスターの攻撃力は２４００ポイントダウンする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9718&iid=1"
+  },
+  "Genex Ally Triarm": {
+    "jpName": "A・ジェネクス・トライアーム",
+    "ruby": "アーリー・ジェネクス・トライアーム",
+    "attribute": "闇属性",
+    "level": "レベル 6",
+    "race": "機械族",
+    "cardTypes": [
+      "シンクロ",
+      "効果"
+    ],
+    "atk": "2400",
+    "def": "1600",
+    "effectIcons": [],
+    "text": "「ジェネクス・コントローラー」＋チューナー以外のモンスター１体以上\n①：１ターンに１度、手札を１枚捨て、このカードのS素材としたチューナー以外のモンスターの属性によって以下の効果から１つを選択して発動できる。\n●風：相手の手札をランダムに１枚墓地へ送る。\n●水：フィールドの魔法・罠カード１枚を対象として発動できる。そのカードを破壊する。\n●闇：フィールドの光属性モンスター１体を対象として発動できる。その光属性モンスターを破壊し、自分は１枚ドローする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8574&iid=1"
+  },
+  "Wattaildragon": {
+    "jpName": "エレキテルドラゴン",
+    "ruby": "エレキテルドラゴン",
+    "attribute": "光属性",
+    "level": "レベル 6",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "通常"
+    ],
+    "atk": "2500",
+    "def": "1000",
+    "effectIcons": [],
+    "text": "常に電気を纏い空中を浮遊するドラゴン。古代より存在し、その生態には未だ謎が多いものの、古のルールにより捕獲は禁止されている。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10024&iid=1"
+  },
+  "Hieratic Dragon of Su": {
+    "jpName": "聖刻龍－シユウドラゴン",
+    "ruby": "せいこくりゅう－シユウドラゴン",
+    "attribute": "光属性",
+    "level": "レベル 6",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "2200",
+    "def": "1000",
+    "effectIcons": [],
+    "text": "①：このカードは自分フィールドの「聖刻」モンスター１体をリリースして手札から特殊召喚できる。②：１ターンに１度、このカード以外の自分の手札・フィールドの「聖刻」モンスター１体をリリースし、相手フィールドの魔法・罠カード１枚を対象として発動できる。その相手のカードを破壊する。③：このカードがリリースされた場合に発動する。自分の手札・デッキ・墓地からドラゴン族の通常モンスター１体を選び、攻撃力・守備力を０にして特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10046&iid=1"
+  },
+  "Hieratic Dragon of Eset": {
+    "jpName": "聖刻龍－アセトドラゴン",
+    "ruby": "せいこくりゅう－アセトドラゴン",
+    "attribute": "光属性",
+    "level": "レベル 5",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1900",
+    "def": "1200",
+    "effectIcons": [],
+    "text": "このカードはリリースなしで召喚できる。この方法で召喚したこのカードの元々の攻撃力は１０００になる。１ターンに１度、フィールド上のドラゴン族の通常モンスター１体を選択して発動できる。フィールド上の全ての「聖刻」と名のついたモンスターのレベルはエンドフェイズ時まで選択したモンスターと同じレベルになる。また、このカードがリリースされた時、自分の手札・デッキ・墓地からドラゴン族の通常モンスター１体を選び、攻撃力・守備力を０にして特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10043&iid=1"
+  },
+  "Koa'ki Meiru Drago": {
+    "jpName": "コアキメイル・ドラゴ",
+    "ruby": "コアキメイル・ドラゴ",
+    "attribute": "風属性",
+    "level": "レベル 4",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1900",
+    "def": "1600",
+    "effectIcons": [],
+    "text": "このカードのコントローラーは自分エンドフェイズ毎に、手札から「コアキメイルの鋼核」１枚を墓地へ送るか、手札のドラゴン族モンスター１体を相手に見せる。または、どちらも行わずにこのカードを破壊する。①：このカードがモンスターゾーンに存在する限り、お互いに光・闇属性モンスターを特殊召喚できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8176&iid=1"
+  },
+  "Hieratic Dragon of Nebthet": {
+    "jpName": "聖刻龍－ネフテドラゴン",
+    "ruby": "せいこくりゅう－ネフテドラゴン",
+    "attribute": "光属性",
+    "level": "レベル 5",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "2000",
+    "def": "1600",
+    "effectIcons": [],
+    "text": "このカードは自分フィールド上の「聖刻」と名のついたモンスター１体をリリースして手札から特殊召喚できる。１ターンに１度、このカード以外の自分の手札・フィールド上の「聖刻」と名のついたモンスター１体をリリースする事で、相手フィールド上のモンスター１体を選択して破壊する。また、このカードがリリースされた時、自分の手札・デッキ・墓地からドラゴン族の通常モンスター１体を選び、攻撃力・守備力を０にして特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10044&iid=1"
+  },
   "Hieratic Seal of Convocation": {
     "jpName": "召集の聖刻印",
     "ruby": "しょうしゅうのせいこくいん",
@@ -8616,17 +9263,6 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "①：デッキから「聖刻」モンスター１体を手札に加える。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10079&iid=1"
-  },
-  "Primal Seed": {
-    "jpName": "原初の種",
-    "ruby": "げんしょのたね",
-    "attribute": "魔法",
-    "cardTypes": [
-      "魔法"
-    ],
-    "effectIcons": [],
-    "text": "「カオス・ソルジャー －開闢の使者－」または「混沌帝龍 －終焉の使者－」がフィールド上に存在する場合に発動する事ができる。ゲームから除外された自分のカード２枚を自分の手札に加える。",
-    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5846&iid=1"
   },
   "Red-Eyes Darkness Metal Dragon": {
     "jpName": "レッドアイズ・ダークネスメタルドラゴン",
@@ -8642,5 +9278,266 @@ export const CARD_DETAILS: Record<string, CardDetail> = {
     "effectIcons": [],
     "text": "このカード名の、①の方法による特殊召喚は１ターンに１度しかできず、②の効果は１ターンに１度しか使用できない。\n①：このカードは自分フィールドの表側表示のドラゴン族モンスター１体を除外し、手札から特殊召喚できる。\n②：自分メインフェイズに発動できる。自分の手札・墓地から「レッドアイズ・ダークネスメタルドラゴン」以外のドラゴン族モンスター１体を特殊召喚する。",
     "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7557&iid=1"
+  },
+  "Lightpulsar Dragon": {
+    "jpName": "ライトパルサー・ドラゴン",
+    "ruby": "ライトパルサー・ドラゴン",
+    "attribute": "光属性",
+    "level": "レベル 6",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "2500",
+    "def": "1500",
+    "effectIcons": [],
+    "text": "このカードは自分の墓地の光属性と闇属性のモンスターを１体ずつゲームから除外し、手札から特殊召喚できる。また、手札の光属性と闇属性のモンスターを１体ずつ墓地へ送り、このカードを自分の墓地から特殊召喚できる。このカードがフィールド上から墓地へ送られた時、自分の墓地のドラゴン族・闇属性・レベル５以上のモンスター１体を選択して特殊召喚できる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9955&iid=1"
+  },
+  "Hieratic Dragon of Tefnuit": {
+    "jpName": "聖刻龍－トフェニドラゴン",
+    "ruby": "せいこくりゅう－トフェニドラゴン",
+    "attribute": "光属性",
+    "level": "レベル 6",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "2100",
+    "def": "1400",
+    "effectIcons": [],
+    "text": "①：相手フィールドにのみモンスターが存在する場合、このカードは手札から特殊召喚できる。この方法で特殊召喚したターン、このカードは攻撃できない。②：このカードがリリースされた場合に発動する。自分の手札・デッキ・墓地からドラゴン族の通常モンスター１体を選び、攻撃力・守備力を０にして特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10045&iid=1"
+  },
+  "Number 25: Force Focus": {
+    "jpName": "No.25 重装光学撮影機フォーカス・フォース",
+    "ruby": "ナンバーズ２５ フルメタル・フォトグライドフォーカス・フォース",
+    "attribute": "光属性",
+    "level": "ランク 6",
+    "race": "機械族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "2800",
+    "def": "2400",
+    "effectIcons": [],
+    "text": "レベル６モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除き、相手フィールドのレベル５以上の効果モンスター１体を対象として発動できる。その相手モンスターの効果をターン終了時まで無効にする。この効果は相手ターンでも発動できる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10068&iid=1"
+  },
+  "Photon Strike Bounzer": {
+    "jpName": "フォトン・ストリーク・バウンサー",
+    "ruby": "フォトン・ストリーク・バウンサー",
+    "attribute": "光属性",
+    "level": "ランク 6",
+    "race": "戦士族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "2700",
+    "def": "2000",
+    "effectIcons": [],
+    "text": "レベル６モンスター×２\n相手フィールド上で効果モンスターの効果が発動した時、このカードのエクシーズ素材を１つ取り除いて発動できる。その効果を無効にし、相手ライフに１０００ポイントダメージを与える。この効果は１ターンに１度しか使用できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10066&iid=1"
+  },
+  "Hieratic Dragon King of Atum": {
+    "jpName": "聖刻龍王－アトゥムス",
+    "ruby": "せいこくりゅうおう－アトゥムス",
+    "attribute": "光属性",
+    "level": "ランク 6",
+    "race": "ドラゴン族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "2400",
+    "def": "2100",
+    "effectIcons": [],
+    "text": "ドラゴン族レベル６モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。デッキからドラゴン族モンスター１体を選び、攻撃力・守備力を０にして特殊召喚する。この効果を発動するターン、このカードは攻撃できない。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10070&iid=1"
+  },
+  "Superdreadnought Rail Cannon Gustav Max": {
+    "jpName": "超弩級砲塔列車グスタフ・マックス",
+    "ruby": "ちょうどきゅうほうとうれっしゃグスタフ・マックス",
+    "attribute": "地属性",
+    "level": "ランク 10",
+    "race": "機械族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "3000",
+    "def": "3000",
+    "effectIcons": [],
+    "text": "レベル１０モンスター×２\n①：１ターンに１度、このカードのX素材を１つ取り除いて発動できる。相手に２０００ダメージを与える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9963&iid=1"
+  },
+  "Garoth, Lightsworn Warrior": {
+    "jpName": "ライトロード・ウォリアー ガロス",
+    "ruby": "ライトロード・ウォリアー　ガロス",
+    "attribute": "光属性",
+    "level": "レベル 4",
+    "race": "戦士族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1850",
+    "def": "1300",
+    "effectIcons": [],
+    "text": "「ライトロード・ウォリアー ガロス」以外の自分フィールド上の「ライトロード」と名のついたモンスターの効果によって自分のデッキからカードが墓地へ送られた場合、自分のデッキの上からカードを２枚墓地へ送る。その後、この効果で墓地へ送られた「ライトロード」と名のついたモンスターの数だけデッキからカードをドローする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7593&iid=1"
+  },
+  "White Elephant's Gift": {
+    "jpName": "馬の骨の対価",
+    "ruby": "うまのほねのたいか",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：効果モンスター以外の自分フィールドの表側表示モンスター１体を墓地へ送って発動できる。自分はデッキから２枚ドローする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9138&iid=1"
+  },
+  "Mermail Abyssgaios": {
+    "jpName": "水精鱗－ガイオアビス",
+    "ruby": "マーメイル－ガイオアビス",
+    "attribute": "水属性",
+    "level": "ランク 7",
+    "race": "水族",
+    "cardTypes": [
+      "エクシーズ",
+      "効果"
+    ],
+    "atk": "2800",
+    "def": "1600",
+    "effectIcons": [],
+    "text": "水属性レベル７モンスター×２\nエクシーズ素材を持っているこのカードがフィールド上に表側表示で存在する限り、レベル５以上のモンスターは攻撃できない。また、１ターンに１度、このカードのエクシーズ素材を１つ取り除いて発動できる。このカードの攻撃力よりも低い攻撃力を持つ相手フィールド上のモンスターの効果をターン終了時まで無効にする。この効果は相手ターンでも発動できる。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10268&iid=1"
+  },
+  "Atlantean Attack Squad": {
+    "jpName": "海皇の突撃兵",
+    "ruby": "かいおうのとつげきへい",
+    "attribute": "水属性",
+    "level": "レベル 3",
+    "race": "海竜族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1400",
+    "def": "0",
+    "effectIcons": [],
+    "text": "自分フィールド上にこのカード以外の魚族・海竜族・水族モンスターが存在する場合、このカードの攻撃力は８００ポイントアップする。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10166&iid=1"
+  },
+  "Ehren, Lightsworn Monk": {
+    "jpName": "ライトロード・モンク エイリン",
+    "ruby": "ライトロード・モンク　エイリン",
+    "attribute": "光属性",
+    "level": "レベル 4",
+    "race": "戦士族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1600",
+    "def": "1000",
+    "effectIcons": [],
+    "text": "①：このカードが守備表示モンスターを攻撃したダメージ計算前に発動する。そのモンスターを持ち主のデッキに戻す。②：自分エンドフェイズに発動する。自分のデッキの上からカードを３枚墓地へ送る。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7797&iid=1"
+  },
+  "Wulf, Lightsworn Beast": {
+    "jpName": "ライトロード・ビースト ウォルフ",
+    "ruby": "ライトロード・ビースト　ウォルフ",
+    "attribute": "光属性",
+    "level": "レベル 4",
+    "race": "獣戦士族",
+    "cardTypes": [
+      "特殊召喚",
+      "効果"
+    ],
+    "atk": "2100",
+    "def": "300",
+    "effectIcons": [],
+    "text": "このカードは通常召喚できず、カードの効果でのみ特殊召喚できる。\n①：このカードがデッキから墓地へ送られた場合に発動する。このカードを特殊召喚する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7596&iid=1"
+  },
+  "Solar Recharge": {
+    "jpName": "ソーラー・エクスチェンジ",
+    "ruby": "ソーラー・エクスチェンジ",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "①：手札から「ライトロード」モンスター１体を捨てて発動できる。自分は２枚ドローする。その後、自分のデッキの上からカードを２枚墓地へ送る。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7625&iid=1"
+  },
+  "Jain, Lightsworn Paladin": {
+    "jpName": "ライトロード・パラディン ジェイン",
+    "ruby": "ライトロード・パラディン　ジェイン",
+    "attribute": "光属性",
+    "level": "レベル 4",
+    "race": "戦士族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1800",
+    "def": "1200",
+    "effectIcons": [],
+    "text": "①：このカードが相手モンスターに攻撃するダメージステップの間、このカードの攻撃力は３００アップする。②：自分エンドフェイズに発動する。自分のデッキの上からカードを２枚墓地へ送る。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=7591&iid=1"
+  },
+  "Primal Seed": {
+    "jpName": "原初の種",
+    "ruby": "げんしょのたね",
+    "attribute": "魔法",
+    "cardTypes": [
+      "魔法"
+    ],
+    "effectIcons": [],
+    "text": "「カオス・ソルジャー －開闢の使者－」または「混沌帝龍 －終焉の使者－」がフィールド上に存在する場合に発動する事ができる。ゲームから除外された自分のカード２枚を自分の手札に加える。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5846&iid=1"
+  },
+  "Evigishki Gustkraken": {
+    "jpName": "イビリチュア・ガストクラーケ",
+    "ruby": "イビリチュア・ガストクラーケ",
+    "attribute": "水属性",
+    "level": "レベル 6",
+    "race": "水族",
+    "cardTypes": [
+      "儀式",
+      "効果"
+    ],
+    "atk": "2400",
+    "def": "1000",
+    "effectIcons": [],
+    "text": "「リチュア」儀式魔法カードにより降臨。①：このカードが儀式召喚に成功した場合に発動する。相手の手札をランダムに２枚まで選んで確認し、その内の１枚を選んでデッキに戻す。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9597&iid=1"
+  },
+  "Treacherous Trap Hole": {
+    "jpName": "狡猾な落とし穴",
+    "ruby": "こうかつなおとしあな",
+    "attribute": "罠",
+    "cardTypes": [
+      "罠"
+    ],
+    "effectIcons": [],
+    "text": "①：自分の墓地に罠カードが存在しない場合、フィールドのモンスター２体を対象として発動できる。そのモンスターを破壊する。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8086&iid=1"
+  },
+  "Proto-Cyber Dragon": {
+    "jpName": "プロト・サイバー・ドラゴン",
+    "ruby": "プロト・サイバー・ドラゴン",
+    "attribute": "光属性",
+    "level": "レベル 3",
+    "race": "機械族",
+    "cardTypes": [
+      "効果"
+    ],
+    "atk": "1100",
+    "def": "600",
+    "effectIcons": [],
+    "text": "このカードのカード名は、フィールド上に表側表示で存在する限り「サイバー・ドラゴン」として扱う。",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6588&iid=1"
   }
 };

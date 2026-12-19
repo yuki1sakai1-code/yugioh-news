@@ -1,5 +1,6 @@
 import { DeckCardEntry, RetroFormatData } from "@/types/content";
 import { FORMAT_1209_EXTRA_DECKS } from "@/data/format1209-extra";
+import { FORMAT_1209_MORE_DECKS } from "@/data/format1209-more";
 
 const c = (jp: string, en: string, count: number, ch?: string): DeckCardEntry => ({
   name: { jp, en, ch: ch || jp },
@@ -5246,6 +5247,7 @@ export const FORMAT_1209: RetroFormatData = {
       },
     },
     ...FORMAT_1209_EXTRA_DECKS,
+    ...FORMAT_1209_MORE_DECKS,
   ],
   essays: [
     {
