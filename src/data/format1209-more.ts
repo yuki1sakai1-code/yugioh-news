@@ -10,6 +10,8 @@ const PLACEMENT_1ST = { jp: "🏆 優勝", en: "🏆 1st Place", ch: "🏆 冠�
 const PLACEMENT_2ND = { jp: "🥈 準優勝", en: "🥈 2nd Place", ch: "🥈 亚军", kr: "🥈 준우승", es: "🥈 2.º Lugar" };
 const PLACEMENT_TOP4 = { jp: "🥉 ベスト4", en: "🥉 Top 4", ch: "🥉 四强", kr: "🥉 4강", es: "🥉 Top 4" };
 const PLACEMENT_TOP8 = { jp: "ベスト8", en: "Top 8", ch: "8强", kr: "8강", es: "Top 8" };
+const PLACEMENT_TOP16 = { jp: "TOP16入賞", en: "Top 16", ch: "16强", kr: "16강", es: "Top 16" };
+const PLACEMENT_TOP32 = { jp: "TOP32入賞", en: "Top 32", ch: "32强", kr: "32강", es: "Top 32" };
 
 export const FORMAT_1209_MORE_DECKS: RetroDeck[] = [
   {
@@ -245,9 +247,9 @@ export const FORMAT_1209_MORE_DECKS: RetroDeck[] = [
     },
     name: { jp: "海皇水精鱗（山陽選手権ベスト8）", en: "Atlantean Mermail (Sanyo Championship Top 8)", ch: "海皇水精鳞 (Sanyo Championship 8强)", kr: "해황수정린 (Sanyo Championship 8강)", es: "Atlantean Mermail (Sanyo Championship Top 8)" },
     tagline: { jp: "《水精鱗－メガロアビス》と海皇モンスターで水属性を連続展開するデッキ", en: "A WATER swarm built on Mermail - Abyssmegalo and Atlantean monsters", ch: "以海皇水精鳞-巨鲨深渊与海皇怪兽连续展开的水属性卡组", kr: "해황수정린-메갈로 어비스와 해황 몬스터로 물 속성을 연속 전개하는 덱", es: "Un enjambre WATER con Abyssmegalo y los Atlantean" },
-    overview: { jp: "山陽選手権でベスト8（キノ（Kino））。山陽選手権ベスト8のキノによる海皇水精鱗。《海皇の狙撃兵》《水精鱗－メガロアビス》《深海のディーヴァ》を3枚ずつ採用し、《アビスフィア》3枚で罠を担当。エクストラは多彩で、状況に合わせたエクシーズ・シンクロを搭載しています。", en: "Top 8 at Sanyo Championship (キノ（Kino）). Kino's Top 8 Atlantean Mermail list at the Sanyo Championship. 3 each of Sniper, Abyssmegalo and Deep Sea Diva with 3 Abyss-Sphere, and a flexible Extra Deck of Xyz and Synchro monsters.", ch: "Sanyo Championship8强（キノ（Kino））。山阳选手权八强キノ的海皇水精鳞。海皇狙击兵、巨鲨深渊、深海的歌姬各3张，配合3张深渊球；额外卡组配有多种超量与同调。", kr: "Sanyo Championship 8강 (キノ（Kino）). 산요 선수권 8강 키노의 해황수정린. 저격병·메갈로 어비스·심해의 디바 각 3장에 어비스피어 3장. 엑스트라는 다채로운 엑시즈·싱크로.", es: "Top 8 en Sanyo Championship (キノ（Kino）). Lista Top 8 de Kino: 3 Sniper, Abyssmegalo y Deep Sea Diva con 3 Abyss-Sphere y un Extra Deck flexible." },
+    overview: { jp: "山陽選手権でベスト8（キノ（Kino））。山陽選手権ベスト8のキノによる海皇水精鱗。《海皇の狙撃兵》《水精鱗－メガロアビス》《深海のディーヴァ》を3枚ずつ採用し、《アビスフィアー》3枚で罠を担当。エクストラは多彩で、状況に合わせたエクシーズ・シンクロを搭載しています。", en: "Top 8 at Sanyo Championship (キノ（Kino）). Kino's Top 8 Atlantean Mermail list at the Sanyo Championship. 3 each of Sniper, Abyssmegalo and Deep Sea Diva with 3 Abyss-Sphere, and a flexible Extra Deck of Xyz and Synchro monsters.", ch: "Sanyo Championship8强（キノ（Kino））。山阳选手权八强キノ的海皇水精鳞。海皇狙击兵、巨鲨深渊、深海的歌姬各3张，配合3张深渊球；额外卡组配有多种超量与同调。", kr: "Sanyo Championship 8강 (キノ（Kino）). 산요 선수권 8강 키노의 해황수정린. 저격병·메갈로 어비스·심해의 디바 각 3장에 어비스피어 3장. 엑스트라는 다채로운 엑시즈·싱크로.", es: "Top 8 en Sanyo Championship (キノ（Kino）). Lista Top 8 de Kino: 3 Sniper, Abyssmegalo y Deep Sea Diva con 3 Abyss-Sphere y un Extra Deck flexible." },
     strengths: {
-        jp: ["手札を捨てるコストを展開力に変換できる", "《アビスフィア》で墓地から攻め込める"],
+        jp: ["手札を捨てるコストを展開力に変換できる", "《アビスフィアー》で墓地から攻め込める"],
         en: ["Converts discard costs into swarm power", "Abyss-Sphere adds a graveyard-powered offense"],
         ch: ["将弃牌代价转化为展开力", "深渊球提供墓地进攻"],
         kr: ["패 코스트를 전개력으로 변환", "어비스피어로 묘지에서 공격"],
@@ -270,7 +272,7 @@ export const FORMAT_1209_MORE_DECKS: RetroDeck[] = [
       {
         opponent: { jp: "聖刻", en: "Hieratic", ch: "圣刻", kr: "성각", es: "Hieratic" },
         rating: "Even",
-        note: { jp: "聖刻の展開に対して《アビスフィア》で墓地から対抗。", en: "Abyss-Sphere answers Hieratic from the graveyard.", ch: "用深渊球从墓地对抗圣刻。", kr: "어비스피어로 성각에 묘지에서 대응.", es: "Abyss-Sphere responde a Hieratic." },
+        note: { jp: "聖刻の展開に対して《アビスフィアー》で墓地から対抗。", en: "Abyss-Sphere answers Hieratic from the graveyard.", ch: "用深渊球从墓地对抗圣刻。", kr: "어비스피어로 성각에 묘지에서 대응.", es: "Abyss-Sphere responde a Hieratic." },
       },
       {
         opponent: { jp: "墓守", en: "Gravekeeper's", ch: "守墓", kr: "묘지기", es: "Gravekeeper's" },
@@ -355,10 +357,10 @@ export const FORMAT_1209_MORE_DECKS: RetroDeck[] = [
       sideCount: 15,
     },
     name: { jp: "ライトロード（山陽選手権ベスト8）", en: "Lightsworn (Sanyo Championship Top 8)", ch: "光道 (Sanyo Championship 8强)", kr: "라이트로드 (Sanyo Championship 8강)", es: "Lightsworn (Sanyo Championship Top 8)" },
-    tagline: { jp: "《ライトロード・ハンター ライコウ》《ジャッジメント・ドラゴン》でデッキを削りながら展開するライトロード", en: "Lightsworn that mills the deck while deploying Raikou and Judgment Dragon", ch: "一边削卡组一边展开雷虎与审判龙的光道", kr: "라이트로드 헌터 라이코우·저지먼트 드래곤으로 덱을 깎으며 전개", es: "Lightsworn que hace mill mientras despliega a Raikou y Judgment Dragon" },
-    overview: { jp: "山陽選手権でベスト8（イレント（Ilent））。山陽選手権ベスト8のイレントによるライトロード。《増殖するG》3枚、《ネクロ・ガードナー》3枚、《ジャッジメント・ドラゴン》3枚を採用。罠は《落とし穴》1枚のみで、魔法を中心に構築した攻撃的なデッキです。", en: "Top 8 at Sanyo Championship (イレント（Ilent）). Ilent's Top 8 Lightsworn list at the Sanyo Championship. 3 Increasing G, 3 Necro Gardna and 3 Judgment Dragon, with a single trap, building an aggressive, spell-heavy deck.", ch: "Sanyo Championship8强（イレント（Ilent））。山阳选手权八强イレント的光道。增殖的G与亡灵守卫者各3张，加入审判龙3张；陷阱仅1张，以魔法为主的进攻型卡组。", kr: "Sanyo Championship 8강 (イレント（Ilent）). 산요 선수권 8강 이렌트의 라이트로드. 증식하는 G·네크로 가드너·저지먼트 드래곤 각 3장. 함정은 1장뿐인 공격적 마법 중심 덱.", es: "Top 8 en Sanyo Championship (イレント（Ilent）). Lista Top 8 de Ilent: 3 Increasing G, 3 Necro Gardna y 3 Judgment Dragon con una sola trampa, agresiva y centrada en magias." },
+    tagline: { jp: "《ライトロード・ハンター ライコウ》《裁きの龍》でデッキを削りながら展開するライトロード", en: "Lightsworn that mills the deck while deploying Raikou and Judgment Dragon", ch: "一边削卡组一边展开雷虎与审判龙的光道", kr: "라이트로드 헌터 라이코우·저지먼트 드래곤으로 덱을 깎으며 전개", es: "Lightsworn que hace mill mientras despliega a Raikou y Judgment Dragon" },
+    overview: { jp: "山陽選手権でベスト8（イレント（Ilent））。山陽選手権ベスト8のイレントによるライトロード。《増殖するG》3枚、《ネクロ・ガードナー》3枚、《裁きの龍》3枚を採用。罠は《落とし穴》1枚のみで、魔法を中心に構築した攻撃的なデッキです。", en: "Top 8 at Sanyo Championship (イレント（Ilent）). Ilent's Top 8 Lightsworn list at the Sanyo Championship. 3 Increasing G, 3 Necro Gardna and 3 Judgment Dragon, with a single trap, building an aggressive, spell-heavy deck.", ch: "Sanyo Championship8强（イレント（Ilent））。山阳选手权八强イレント的光道。增殖的G与亡灵守卫者各3张，加入审判龙3张；陷阱仅1张，以魔法为主的进攻型卡组。", kr: "Sanyo Championship 8강 (イレント（Ilent）). 산요 선수권 8강 이렌트의 라이트로드. 증식하는 G·네크로 가드너·저지먼트 드래곤 각 3장. 함정은 1장뿐인 공격적 마법 중심 덱.", es: "Top 8 en Sanyo Championship (イレント（Ilent）). Lista Top 8 de Ilent: 3 Increasing G, 3 Necro Gardna y 3 Judgment Dragon con una sola trampa, agresiva y centrada en magias." },
     strengths: {
-        jp: ["毎ターン墓地が肥え、《ジャッジメント・ドラゴン》で盤面を一掃", "《ネクロ・ガードナー》《増殖するG》で手札誘発にも強い"],
+        jp: ["毎ターン墓地が肥え、《裁きの龍》で盤面を一掃", "《ネクロ・ガードナー》《増殖するG》で手札誘発にも強い"],
         en: ["Fills the graveyard each turn and Judgment Dragon wipes the board", "Necro Gardna and Increasing G cover defense"],
         ch: ["每回合堆墓，审判龙可清场", "亡灵守卫者与增殖的G兼顾防御"],
         kr: ["매 턴 묘지가 쌓여 저지먼트 드래곤으로 필드 일소", "네크로 가드너·증식하는 G로 방어력이 높음"],
@@ -374,7 +376,7 @@ export const FORMAT_1209_MORE_DECKS: RetroDeck[] = [
     keyCombos: [
       {
         title: { jp: "ライトロードの墓地肥やし→ジャッジメント", en: "Lightsworn mill into Judgment Dragon", ch: "光道堆墓接审判龙", kr: "라이트로드 묘지 비료에서 저지먼트로", es: "Mill Lightsworn hacia Judgment Dragon" },
-        steps: { jp: "ライコウやライラなどの効果でデッキを墓地へ送り、ライトロード4種を揃えたら《ジャッジメント・ドラゴン》を特殊召喚して相手の場を破壊します。", en: "Mill with Raikou and Leila effects until four different Lightsworn are in the graveyard, then Special Summon Judgment Dragon to destroy the board.", ch: "用雷虎与莱拉等效果堆墓，凑齐4种光道后特殊召唤审判龙破坏场面。", kr: "라이코우·라이라 등의 효과로 덱을 묘지로 보내 라이트로드 4종이 모이면 저지먼트 드래곤을 특소.", es: "Mill con Raikou y Leila hasta 4 Lightsworn distintos y trae a Judgment Dragon." },
+        steps: { jp: "ライコウやライラなどの効果でデッキを墓地へ送り、ライトロード4種を揃えたら《裁きの龍》を特殊召喚して相手の場を破壊します。", en: "Mill with Raikou and Leila effects until four different Lightsworn are in the graveyard, then Special Summon Judgment Dragon to destroy the board.", ch: "用雷虎与莱拉等效果堆墓，凑齐4种光道后特殊召唤审判龙破坏场面。", kr: "라이코우·라이라 등의 효과로 덱을 묘지로 보내 라이트로드 4종이 모이면 저지먼트 드래곤을 특소.", es: "Mill con Raikou y Leila hasta 4 Lightsworn distintos y trae a Judgment Dragon." },
       },
     ],
     matchups: [
@@ -386,7 +388,7 @@ export const FORMAT_1209_MORE_DECKS: RetroDeck[] = [
       {
         opponent: { jp: "海皇水精鱗", en: "Mermail / Atlantean", ch: "海皇水精鳞", kr: "해황수정린", es: "Mermail / Atlantean" },
         rating: "Favored",
-        note: { jp: "ジャッジメント・ドラゴンで盤面を一掃しやすい。", en: "Judgment Dragon easily wipes their board.", ch: "审判龙易清场。", kr: "저지먼트 드래곤으로 필드 정리 용이.", es: "Judgment Dragon barre su campo." },
+        note: { jp: "裁きの龍で盤面を一掃しやすい。", en: "Judgment Dragon easily wipes their board.", ch: "审判龙易清场。", kr: "저지먼트 드래곤으로 필드 정리 용이.", es: "Judgment Dragon barre su campo." },
       },
     ],
     deckList: {
@@ -577,7 +579,7 @@ export const FORMAT_1209_MORE_DECKS: RetroDeck[] = [
     },
     name: { jp: "カオスドラゴン（第8回ミルキーチャンピオンシップベスト4）", en: "Chaos Dragon (8th Milky Championship Top 4)", ch: "混沌龙 (8th Milky Championship 四强)", kr: "카오스 드래곤 (8th Milky Championship 4강)", es: "Chaos Dragon (8th Milky Championship Top 4)" },
     tagline: { jp: "《ライトパルサー・ドラゴン》《レッドアイズ・ダークネスメタルドラゴン》を主軸に、墓地を回すカオスドラゴン", en: "A Chaos Dragon build revolving around Lightpulsar Dragon and Red-Eyes Darkness Metal Dragon", ch: "以光脉冲龙与真红眼暗钢龙为核心运转墓地的混沌龙", kr: "라이트펄서 드래곤·레드아이즈 다크니스 메탈 드래곤을 중심으로 묘지를 회전", es: "Chaos Dragon con Lightpulsar y Red-Eyes Darkness Metal Dragon" },
-    overview: { jp: "第8回ミルキーチャンピオンシップでベスト4（でぃん（Din））。ミルキーチャンピオンシップ3位のでぃんのカオスドラゴン。罠を採用せず、《増殖するG》3枚、《ライトパルサー・ドラゴン》3枚、《黄金の邪神像》3枚を投入した魔法・モンスター特化構成です。", en: "Top 4 at 8th Milky Championship (でぃん（Din）). Din's 3rd place Chaos Dragon list at the Milky Championship. It runs no traps at all, focusing on 3 Increasing G, 3 Lightpulsar Dragon and 3 Gold Sarcophagus in a monster/spell-only build.", ch: "8th Milky Championship四强（でぃん（Din））。米尔奇选手权季军でぃん的混沌龙。完全不投入陷阱，增殖的G、光脉冲龙、黄金之邪神像各3张的魔法与怪兽专精构筑。", kr: "8th Milky Championship 4강 (でぃん（Din）). 밀키 챔피언십 3위 딘의 카오스 드래곤. 함정을 전혀 쓰지 않고 증식하는 G·라이트펄서·황금의 사신상 각 3장을 투입한 마법·몬스터 특화.", es: "Top 4 en 8th Milky Championship (でぃん（Din）). Lista de Din, 3.º en Milky: sin trampas, con 3 Increasing G, 3 Lightpulsar Dragon y 3 Gold Sarcophagus." },
+    overview: { jp: "第8回ミルキーチャンピオンシップでベスト4（でぃん（Din））。ミルキーチャンピオンシップ3位のでぃんのカオスドラゴン。罠を採用せず、《増殖するG》3枚、《ライトパルサー・ドラゴン》3枚、《封印の黄金櫃》3枚を投入した魔法・モンスター特化構成です。", en: "Top 4 at 8th Milky Championship (でぃん（Din）). Din's 3rd place Chaos Dragon list at the Milky Championship. It runs no traps at all, focusing on 3 Increasing G, 3 Lightpulsar Dragon and 3 Gold Sarcophagus in a monster/spell-only build.", ch: "8th Milky Championship四强（でぃん（Din））。米尔奇选手权季军でぃん的混沌龙。完全不投入陷阱，增殖的G、光脉冲龙、黄金之邪神像各3张的魔法与怪兽专精构筑。", kr: "8th Milky Championship 4강 (でぃん（Din）). 밀키 챔피언십 3위 딘의 카오스 드래곤. 함정을 전혀 쓰지 않고 증식하는 G·라이트펄서·황금의 사신상 각 3장을 투입한 마법·몬스터 특화.", es: "Top 4 en 8th Milky Championship (でぃん（Din）). Lista de Din, 3.º en Milky: sin trampas, con 3 Increasing G, 3 Lightpulsar Dragon y 3 Gold Sarcophagus." },
     strengths: {
         jp: ["墓地を肥やしながら高火力を出せる", "《ブラック・ホール》《大嵐》と除外で盤面を整えやすい"],
         en: ["Strong damage while filling the graveyard", "Dark Hole, Heavy Storm and banish effects keep the board manageable"],
@@ -594,8 +596,8 @@ export const FORMAT_1209_MORE_DECKS: RetroDeck[] = [
       },
     keyCombos: [
       {
-        title: { jp: "《黄金の邪神像》から墓地を整える", en: "Gold Sarcophagus into graveyard setup", ch: "黄金邪神像准备墓地", kr: "황금의 사신상으로 묘지 정비", es: "De Gold Sarcophagus a graveyard setup" },
-        steps: { jp: "《黄金の邪神像》で2ターン後のサーチを仕込み、手札コストやドローで光と闇を墓地に送り、カオス軸の主力を呼び出します。", en: "Set up Gold Sarcophagus for a delayed search, then send LIGHT and DARK monsters to the graveyard via costs and draws to bring out Chaos Dragons.", ch: "用黄金之邪神像预埋延迟检索，通过手牌代价与抽卡将光暗怪兽送入墓地，召唤混沌龙。", kr: "황금의 사신상으로 2턴 뒤 서치를 준비하고, 패 코스트·드로우로 빛/어둠을 묘지로 보내 카오스 주력 소환.", es: "Gold Sarcophagus prepara la búsqueda; coste de mano y robos envían LUZ/OSCURIDAD al cementerio para Chaos." },
+        title: { jp: "《封印の黄金櫃》から墓地を整える", en: "Gold Sarcophagus into graveyard setup", ch: "黄金邪神像准备墓地", kr: "황금의 사신상으로 묘지 정비", es: "De Gold Sarcophagus a graveyard setup" },
+        steps: { jp: "《封印の黄金櫃》で2ターン後のサーチを仕込み、手札コストやドローで光と闇を墓地に送り、カオス軸の主力を呼び出します。", en: "Set up Gold Sarcophagus for a delayed search, then send LIGHT and DARK monsters to the graveyard via costs and draws to bring out Chaos Dragons.", ch: "用黄金之邪神像预埋延迟检索，通过手牌代价与抽卡将光暗怪兽送入墓地，召唤混沌龙。", kr: "황금의 사신상으로 2턴 뒤 서치를 준비하고, 패 코스트·드로우로 빛/어둠을 묘지로 보내 카오스 주력 소환.", es: "Gold Sarcophagus prepara la búsqueda; coste de mano y robos envían LUZ/OSCURIDAD al cementerio para Chaos." },
       },
     ],
     matchups: [
