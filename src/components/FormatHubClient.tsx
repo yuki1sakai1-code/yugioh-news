@@ -18,6 +18,8 @@ import {
 } from "lucide-react";
 import { ARCHETYPES, OTHER_ARCHETYPE, archetypeOf } from "@/lib/deck-archetype";
 import { UI_STRINGS } from "@/lib/i18n";
+import { COUNTRY_NAMES, countryOf } from "@/lib/deck-country";
+import { FlagIcon } from "@/components/FlagIcon";
 import { buildCardShopUrl } from "@/lib/monetize";
 import { MonetizeBox } from "@/components/MonetizeBox";
 import { CARD_IMAGES } from "@/data/card-images";
@@ -588,6 +590,14 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                       : "text-slate-700 dark:text-slate-200 hover:text-indigo-600 dark:hover:text-indigo-300"
                   }`}
                 >
+                  {(() => {
+                    const cc = countryOf(deck);
+                    return cc ? (
+                      <span title={COUNTRY_NAMES[cc][locale]} className="inline-flex">
+                        <FlagIcon code={cc} label={COUNTRY_NAMES[cc][locale]} />
+                      </span>
+                    ) : null;
+                  })()}
                   <span
                     className={`rounded px-1.5 py-0.5 text-[10px] font-extrabold ${
                       active
