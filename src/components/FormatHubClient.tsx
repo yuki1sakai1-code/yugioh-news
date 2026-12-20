@@ -690,7 +690,9 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                               }
                             />
                           </div>
-                          <div className="mt-4 grid gap-3">
+                          <div className="mt-4">
+                          <DeckAccordion title={t.textDecklistTitle} icon={<Layers className="h-4 w-4 text-indigo-500" />}>
+                          <div className="grid gap-3">
                             <CardListSection
                               title={t.monsters}
                               cards={deck.deckList.monsters}
@@ -721,6 +723,8 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                               locale={locale}
                               badgeClass="bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-200"
                             />
+                          </div>
+                          </DeckAccordion>
                           </div>
                         </div>
                       </div>
@@ -888,7 +892,8 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                 </div>
               </div>
 
-              {/* Decklist Grid */}
+              {/* Decklist Grid (text) — collapsed by default */}
+              <DeckAccordion title={t.textDecklistTitle} icon={<Layers className="h-4 w-4 text-indigo-500" />}>
               <div className="grid gap-4 md:grid-cols-2">
                 <CardListSection
                   title={t.monsters}
@@ -921,6 +926,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                   badgeClass="bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-200"
                 />
               </div>
+              </DeckAccordion>
 
               {/* Overview (below the decklist) */}
               <DeckAccordion
