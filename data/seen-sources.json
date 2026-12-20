@@ -5,9 +5,13 @@
     "https://yu-gi-oh.jp/",
     "https://www.youtube.com/",
     "http://yugioh-starlight.com/",
-    "https://yugioh-kiseki.com/"
+    "https://yugioh-kiseki.com/",
+    "https://www.yugioh-card.com/japan/products/paso/",
+    "https://www.inside-games.jp/article/2026/12/19/192996.html",
+    "https://www.yugioh-card.com/japan/products/27pp/",
+    "https://www.yugioh-card.com/japan/"
   ],
-  "lastRunAt": "2026-12-20T00:16:52.135Z",
+  "lastRunAt": "2026-12-20T07:20:13.778Z",
   "failCounts": {
     "https://yugioh-starlight.com/archives/60172708.html": 1,
     "https://yugioh-starlight.com/archives/60171371.html": 1,
@@ -50,6 +54,9 @@
     "https://yugioh-starlight.com/archives/60173030.html": 2,
     "https://yugioh-starlight.com/archives/60174664.html": 1,
     "https://yugioh-starlight.com/archives/60174658.html": 1,
-    "https://yugioh-starlight.com/archives/60174666.html": 1
+    "https://yugioh-starlight.com/archives/60174666.html": 1,
+    "https://yugioh-starlight.com/archives/60177481.html": 1,
+    "https://yugioh-starlight.com/archives/60174595.html": 1,
+    "https://yugioh-starlight.com/archives/60174594.html": 1
   }
 }
