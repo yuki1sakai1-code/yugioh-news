@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode, useRef } from "react";
 import {
   AlertTriangle,
   BookOpen,
@@ -293,7 +293,21 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
     .map((k) => comparePool.find((e) => e.key === k))
     .filter((e): e is NonNullable<typeof e> => Boolean(e));
 
+  // Scroll to the comparison panel right after the user picks a second deck
+  const scrollToCompareRef = useRef(false);
+  useEffect(() => {
+    if (scrollToCompareRef.current && compareKeys.length === 2) {
+      scrollToCompareRef.current = false;
+      document
+        .getElementById("deck-compare")
+        ?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }, [compareKeys]);
+
   const toggleCompare = (key: string) => {
+    if (!compareKeys.includes(key) && compareKeys.length >= 1) {
+      scrollToCompareRef.current = true;
+    }
     updateCompare(
       compareKeys.includes(key)
         ? compareKeys.filter((k) => k !== key)
@@ -649,7 +663,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
 
         {/* Inline Deck Comparison */}
         {compareEntries.length > 0 && (
-          <div className="mt-6 overflow-hidden rounded-2xl border border-emerald-300/70 dark:border-emerald-500/30 bg-white dark:bg-slate-900 shadow-sm">
+          <div id="deck-compare" className="mt-6 scroll-mt-24 overflow-hidden rounded-2xl border border-emerald-300/70 dark:border-emerald-500/30 bg-white dark:bg-slate-900 shadow-sm">
             <div className="flex flex-wrap items-center justify-between gap-3 border-b border-emerald-200/60 dark:border-emerald-500/20 bg-emerald-50/60 dark:bg-emerald-500/5 px-5 py-3.5">
               <div className="flex items-center gap-2 text-sm font-extrabold text-slate-900 dark:text-white">
                 <Scale className="h-4 w-4 text-emerald-500" />
