@@ -21,12 +21,16 @@ const DISCLOSURE: Record<Locale, string> = {
 
 export function MonetizeBox({ locale }: { locale: Locale }) {
   const manual = MANUAL_AFFILIATES.filter((a) => a.locales.includes(locale));
-  const shops = [...manual, ...buildShopBanners(locale)];
+  const shops = [
+    ...manual.map((m) => ({ ...m, monetized: true })),
+    ...buildShopBanners(locale),
+  ];
+  const hasAffiliate = shops.some((x) => x.monetized);
 
   return (
     <section className="frame p-5 sm:p-7" aria-label="Sponsored">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="eyebrow">Shop &amp; Sealed · PR</div>
+        <div className="eyebrow">Shop &amp; Sealed{hasAffiliate ? " · PR" : ""}</div>
       </div>
       <h2 className="font-display mt-2 text-lg font-extrabold text-ink sm:text-xl">{HEADING[locale]}</h2>
 
@@ -36,12 +40,12 @@ export function MonetizeBox({ locale }: { locale: Locale }) {
             key={shop.title}
             href={shop.url}
             target="_blank"
-            rel="noopener noreferrer sponsored nofollow"
+            rel={shop.monetized ? "noopener noreferrer sponsored nofollow" : "noopener noreferrer"}
             className="group flex flex-col justify-between border border-cyan/30 bg-[var(--bg)]/40 p-4 transition-colors hover:border-gold"
           >
             <div>
               <span className="inline-block border border-gold/50 bg-gold/10 px-2 py-0.5 font-mono text-[10px] font-bold tracking-wider text-gold">
-                {shop.badge}
+                {shop.monetized ? shop.badge : shop.badge.replace(/^PR \/ /, "")}
               </span>
               <div className="mt-2.5 text-sm font-extrabold leading-snug text-ink group-hover:text-gold">
                 {shop.title}
@@ -56,7 +60,9 @@ export function MonetizeBox({ locale }: { locale: Locale }) {
         ))}
       </div>
 
-      <p className="mt-4 text-[11px] leading-relaxed text-muted">{DISCLOSURE[locale]}</p>
+      {hasAffiliate && (
+        <p className="mt-4 text-[11px] leading-relaxed text-muted">{DISCLOSURE[locale]}</p>
+      )}
     </section>
   );
 }
