@@ -204,6 +204,7 @@ export const UI_STRINGS: Record<
     cardGalleryTitle: string;
     textDecklistTitle: string;
     deckAnalysisTitle: string;
+    archetypeAll: string;
     compareAdd: string;
     compareRemove: string;
     compareTitle: string;
@@ -285,6 +286,7 @@ export const UI_STRINGS: Record<
     cardGalleryTitle: "カード一覧ビュー",
     textDecklistTitle: "テキストで見るデッキリスト",
     deckAnalysisTitle: "デッキ解説（概要・強み・弱み・展開・対面）",
+    archetypeAll: "すべて",
     compareAdd: "比較に追加",
     compareRemove: "比較から外す",
     compareTitle: "デッキ比較",
@@ -370,6 +372,7 @@ export const UI_STRINGS: Record<
     cardGalleryTitle: "Card Gallery View",
     textDecklistTitle: "Text Decklist",
     deckAnalysisTitle: "Deck Guide (Overview, Strengths, Weaknesses, Combos, Matchups)",
+    archetypeAll: "All",
     compareAdd: "Add to Compare",
     compareRemove: "Remove from Compare",
     compareTitle: "Deck Comparison",
@@ -455,6 +458,7 @@ export const UI_STRINGS: Record<
     cardGalleryTitle: "卡片一览视图",
     textDecklistTitle: "文字版卡组表",
     deckAnalysisTitle: "卡组解说（概要·优势·弱点·展开·对局）",
+    archetypeAll: "全部",
     compareAdd: "加入对比",
     compareRemove: "从对比中移除",
     compareTitle: "卡组对比",
@@ -540,6 +544,7 @@ export const UI_STRINGS: Record<
     cardGalleryTitle: "카드 갤러리 뷰",
     textDecklistTitle: "텍스트 덱 리스트",
     deckAnalysisTitle: "덱 해설 (개요·강점·약점·전개·상성)",
+    archetypeAll: "전체",
     compareAdd: "비교에 추가",
     compareRemove: "비교에서 제거",
     compareTitle: "덱 비교",
@@ -625,6 +630,7 @@ export const UI_STRINGS: Record<
     cardGalleryTitle: "Vista de Galería de Cartas",
     textDecklistTitle: "Lista de mazo en texto",
     deckAnalysisTitle: "Guía del mazo (resumen, fortalezas, debilidades, jugadas, matchups)",
+    archetypeAll: "Todos",
     compareAdd: "Añadir a comparar",
     compareRemove: "Quitar de comparar",
     compareTitle: "Comparar Mazos",

@@ -16,6 +16,7 @@ import {
   User,
   X,
 } from "lucide-react";
+import { ARCHETYPES, OTHER_ARCHETYPE, archetypeOf } from "@/lib/deck-archetype";
 import { UI_STRINGS } from "@/lib/i18n";
 import { buildCardShopUrl } from "@/lib/monetize";
 import { MonetizeBox } from "@/components/MonetizeBox";
@@ -243,6 +244,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
   const [region, setRegion] = useState<"ocg" | "tcg">("ocg");
   const [banlistOpen, setBanlistOpen] = useState(false);
   const [deckListOpen, setDeckListOpen] = useState(false);
+  const [archetypeFilter, setArchetypeFilter] = useState<string>("all");
   const [selectedSlug, setSelectedSlug] = useState<string | null>(null);
   const [compareKeys, setCompareKeys] = useState<string[]>([]);
 
@@ -306,14 +308,27 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
   const switchRegion = (next: "ocg" | "tcg") => {
     setRegion(next);
     setSelectedSlug(null);
+    setArchetypeFilter("all");
   };
 
   const activeDeck = selectedSlug
     ? regionDecks.find((d) => d.slug === selectedSlug) || null
     : null;
 
-  // null selection = show every deck in the region; a slug shows only that deck
-  const detailDecks = activeDeck ? [activeDeck] : regionDecks;
+  // Archetype filter chips (only archetypes present in this region)
+  const archetypeCounts = new Map<string, number>();
+  regionDecks.forEach((d) => {
+    const id = archetypeOf(d).id;
+    archetypeCounts.set(id, (archetypeCounts.get(id) || 0) + 1);
+  });
+  const archetypeOptions = [...ARCHETYPES, OTHER_ARCHETYPE].filter((a) => archetypeCounts.has(a.id));
+  const filteredDecks =
+    archetypeFilter === "all"
+      ? regionDecks
+      : regionDecks.filter((d) => archetypeOf(d).id === archetypeFilter);
+
+  // null selection = show every (filtered) deck in the region; a slug shows only that deck
+  const detailDecks = activeDeck ? [activeDeck] : filteredDecks;
 
   const compareDecks = compareEntries.map((e) => e.deck);
 
@@ -507,28 +522,47 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
           </div>
         )}
 
+        <div className="overflow-hidden rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900">
         <button
           type="button"
           onClick={() => setDeckListOpen((v) => !v)}
-          className="mb-2 flex w-full cursor-pointer items-center justify-between gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-2.5 text-sm font-extrabold text-slate-800 dark:text-slate-100 md:hidden"
+          className="flex w-full cursor-pointer items-center justify-between gap-2 px-4 py-3 text-left text-sm font-extrabold text-slate-800 dark:text-slate-100"
           aria-expanded={deckListOpen}
         >
-          <span>
+          <span className="flex items-center gap-2">
+            <Layers className="h-4 w-4 text-indigo-500" />
             {t.deckListToggle}{" "}
             <span className="font-mono text-xs font-bold text-slate-400">
-              ({regionDecks.length})
+              ({filteredDecks.length}/{regionDecks.length})
             </span>
           </span>
           <ChevronDown
             className={`h-4 w-4 text-slate-400 transition-transform ${deckListOpen ? "rotate-180" : ""}`}
           />
         </button>
-        <div
-          className={`${
-            deckListOpen ? "flex" : "hidden"
-          } flex-wrap gap-2.5 md:flex`}
-        >
-          {regionDecks.map((deck) => {
+        {deckListOpen && (
+        <div className="border-t border-slate-100 dark:border-slate-800 px-4 py-4">
+        <div className="mb-3 flex flex-wrap gap-1.5">
+          {[{ id: "all", label: t.archetypeAll, n: regionDecks.length }, ...archetypeOptions.map((a) => ({ id: a.id, label: a.label[locale], n: archetypeCounts.get(a.id) || 0 }))].map((opt) => (
+            <button
+              key={opt.id}
+              type="button"
+              onClick={() => {
+                setArchetypeFilter(opt.id);
+                setSelectedSlug(null);
+              }}
+              className={`cursor-pointer rounded-full border px-3 py-1 text-xs font-bold transition-colors ${
+                archetypeFilter === opt.id
+                  ? "border-indigo-600 bg-indigo-600 text-white"
+                  : "border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-indigo-400"
+              }`}
+            >
+              {opt.label} <span className="opacity-70">{opt.n}</span>
+            </button>
+          ))}
+        </div>
+        <div className="flex flex-wrap gap-2.5">
+          {filteredDecks.map((deck) => {
             const active = deck.slug === selectedSlug;
             const ckey = `${format.id}:${deck.slug}`;
             const inCompare = compareKeys.includes(ckey);
@@ -591,6 +625,9 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
               </div>
             );
           })}
+        </div>
+        </div>
+        )}
         </div>
 
         <p className="mt-3 text-[11px] font-semibold leading-relaxed text-slate-600 dark:text-slate-300">
