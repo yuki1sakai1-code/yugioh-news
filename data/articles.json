@@ -1,5 +1,337 @@
 [
   {
+    "slug": "premium-pack-2027-jump-festa-limited",
+    "publishedAt": "2026-12-20T09:00:00Z",
+    "category": "product",
+    "sourceType": "official",
+    "sourceName": "遊戯王OCG公式サイト（PREMIUM PACK 2027）",
+    "sourceUrl": "https://www.yugioh-card.com/japan/products/27pp/",
+    "aiRewritten": true,
+    "impactScore": 3,
+    "readingTimeMin": 3,
+    "accentColor": "from-red-500 to-rose-700",
+    "featured": false,
+    "tags": [
+      "PREMIUM PACK 2027",
+      "ジャンプフェスタ",
+      "Vジャンプ付録再録",
+      "新商品"
+    ],
+    "content": {
+      "jp": {
+        "title": "「PREMIUM PACK 2027」が12/19発売｜歴代マンガのカード中心、ジャンプフェスタ限定の販売ルールを整理",
+        "excerpt": "コンセプトパック「PREMIUM PACK 2027」が2026年12月19日に発売されました。店頭での一般販売はなく、ジャンプフェスタ2027の会場とオンライン受注のみで入手できます。",
+        "keyPoints": [
+          "発売日は2026年12月19日(土)、1ボックス2,530円（本体2,300円）",
+          "ジャンプフェスタ2027会場の「JF公式ショップ」と「ジャンフェスストア」のオンライン受注のみ。店頭での一般販売はない",
+          "全32種（シークレットレア12種・ノーマル20種）、4枚入り×10パックで、1箱では全種類は揃わない"
+        ],
+        "sections": [
+          {
+            "heading": "収録内容と仕様",
+            "body": "公式サイトによると、本商品は「遊☆戯☆王」シリーズの歴代マンガに登場したカードを中心に収録するコンセプトパックです。2025年4月〜2026年3月に登場した「Vジャンプ」付録カード計12枚が、シークレットレア仕様で再録されます。全カードに「シークレットレア SPECIAL RED Ver.」仕様があり、ノーマルカードにはノーマルパラレル、スーパーレア、シークレットレアの仕様も存在すると案内されています。個別のカード名は、公式ページの本文テキストでは確認できませんでした。"
+          },
+          {
+            "heading": "購入方法と注意点",
+            "body": "販売は「ジャンプフェスタ2027」限定で、開催当日の会場内「JF公式ショップ」と、「ジャンフェスストア」でのオンライン受注販売の2経路です。公式ページには「店頭での一般販売はございません」と明記されています。1ボックスは10パック入りで、1パックは4枚。全32種のうち1箱ですべてを揃えることはできないため、コンプリートを狙う場合は複数箱やトレードが前提になります。仕様は変更される場合があると記載されているので、購入前に公式ページで最新の案内を確認してください。"
+          }
+        ],
+        "metaComment": "対戦環境に直結する新規テーマではなく、コレクション向けの再録・記念色の強い商品です。入手経路が限られるため、欲しい方は販売状況を早めに確認するのが安全です。",
+        "seoKeywords": [
+          "遊戯王",
+          "PREMIUM PACK 2027",
+          "ジャンプフェスタ2027",
+          "Vジャンプ付録",
+          "再録"
+        ]
+      },
+      "en": {
+        "title": "PREMIUM PACK 2027 Released Dec. 19: Manga-Focused Concept Pack, Sold Only Through Jump Festa",
+        "excerpt": "The OCG concept pack PREMIUM PACK 2027 went on sale on December 19, 2026. There is no general retail sale: it is available only at the Jump Festa 2027 venue and through online orders.",
+        "keyPoints": [
+          "Release date: Saturday, December 19, 2026; 2,530 yen per box (2,300 yen before tax)",
+          "Sold only at the Jump Festa 2027 official shop and via the Jump Festa online store; no general retail sale",
+          "32 card types (12 Secret Rare, 20 Normal) in 10 packs of 4; one box cannot complete the set"
+        ],
+        "sections": [
+          {
+            "heading": "Contents and specs",
+            "body": "According to the official site, the set focuses on cards that appeared in the Yu-Gi-Oh! manga series over the years. It also reprints 12 V Jump bonus cards from April 2025 to March 2026 as Secret Rares. Every card has a Secret Rare SPECIAL RED Ver. version, and Normal cards also exist as Normal Parallel, Super Rare and Secret Rare. Individual card names could not be confirmed from the official page text."
+          },
+          {
+            "heading": "How to buy, and caveats",
+            "body": "Sales are limited to Jump Festa 2027: the on-site JF official shop on the event days and the Jump Festa online store. The official page states there is no general retail sale. A box holds 10 packs of 4 cards, and with 32 types in the set a single box cannot complete it. Specifications may change, so check the official page before buying."
+          }
+        ],
+        "metaComment": "This is a collector-oriented reprint product rather than a set that changes the competitive meta. Because distribution is limited, check availability early if you want it.",
+        "seoKeywords": [
+          "Yu-Gi-Oh",
+          "PREMIUM PACK 2027",
+          "Jump Festa 2027",
+          "V Jump bonus cards",
+          "reprint"
+        ]
+      },
+      "ch": {
+        "title": "「PREMIUM PACK 2027」12月19日发售：以历代漫画卡为主，仅限Jump Festa渠道销售",
+        "excerpt": "OCG概念卡包「PREMIUM PACK 2027」已于2026年12月19日发售。不在店铺普通发售，仅限Jump Festa 2027会场及线上预订购买。",
+        "keyPoints": [
+          "发售日为2026年12月19日(周六)，每盒2,530日元（不含税2,300日元）",
+          "仅在Jump Festa 2027会场的「JF官方商店」和「Jump Festa商店」线上预订销售，店铺不普通发售",
+          "共32种（秘稀12种、普通20种），每盒10包、每包4张，一盒无法集齐全部"
+        ],
+        "sections": [
+          {
+            "heading": "收录内容与规格",
+            "body": "据官网介绍，本商品以历代「游☆戏☆王」漫画中登场的卡片为主。2025年4月至2026年3月期间的「V Jump」附赠卡共12张，将以秘稀规格再次收录。所有卡片均有「秘稀 SPECIAL RED Ver.」规格，普通卡另有普通平行、超稀和秘稀规格。官网正文未能确认各卡的具体名称。"
+          },
+          {
+            "heading": "购买方式与注意事项",
+            "body": "销售仅限「Jump Festa 2027」：举办当天会场内的「JF官方商店」，以及「Jump Festa商店」的线上预订。官网明确写明不在店铺普通发售。每盒10包、每包4张，全32种无法由一盒集齐。规格可能变更，购买前请以官网最新说明为准。"
+          }
+        ],
+        "metaComment": "这是偏收藏性质的再录商品，不会改变比赛环境。由于渠道有限，有意者建议尽早确认销售情况。",
+        "seoKeywords": [
+          "游戏王",
+          "PREMIUM PACK 2027",
+          "Jump Festa 2027",
+          "V Jump附赠卡",
+          "再录"
+        ]
+      },
+      "kr": {
+        "title": "「PREMIUM PACK 2027」 12월 19일 발매｜역대 만화 카드 중심, 점프 페스타 한정 판매",
+        "excerpt": "OCG 콘셉트 팩 「PREMIUM PACK 2027」이 2026년 12월 19일 발매되었습니다. 일반 매장 판매는 없고, 점프 페스타 2027 행사장과 온라인 주문으로만 구할 수 있습니다.",
+        "keyPoints": [
+          "발매일은 2026년 12월 19일(토), 1박스 2,530엔(본체 가격 2,300엔)",
+          "점프 페스타 2027 행사장의 「JF 공식 숍」과 「점프 페스타 스토어」 온라인 주문으로만 판매, 일반 매장 판매 없음",
+          "총 32종(시크릿 레어 12종, 노멀 20종), 4장들이 10팩. 1박스로는 전종을 모을 수 없음"
+        ],
+        "sections": [
+          {
+            "heading": "수록 내용과 사양",
+            "body": "공식 사이트에 따르면 역대 「유☆희☆왕」 만화에 등장한 카드를 중심으로 수록한 콘셉트 팩입니다. 2025년 4월~2026년 3월의 「V점프」 부록 카드 12장이 시크릿 레어 사양으로 재수록됩니다. 모든 카드에 「시크릿 레어 SPECIAL RED Ver.」 사양이 있으며, 노멀 카드에는 노멀 패러렐, 슈퍼 레어, 시크릿 레어 사양도 존재합니다. 개별 카드명은 공식 페이지 본문에서 확인하지 못했습니다."
+          },
+          {
+            "heading": "구매 방법과 유의점",
+            "body": "판매는 「점프 페스타 2027」 한정으로, 개최 당일 행사장 내 「JF 공식 숍」과 「점프 페스타 스토어」의 온라인 주문 두 경로입니다. 공식 페이지에는 일반 매장 판매가 없다고 명시되어 있습니다. 1박스는 10팩, 1팩은 4장이며 전 32종이라 1박스로는 완성할 수 없습니다. 사양이 변경될 수 있으니 구매 전 공식 페이지를 확인하세요."
+          }
+        ],
+        "metaComment": "대전 환경을 바꾸는 신규 테마가 아니라 수집용 재수록 성격이 강한 상품입니다. 입수 경로가 한정적이니 원하신다면 판매 상황을 일찍 확인하세요.",
+        "seoKeywords": [
+          "유희왕",
+          "PREMIUM PACK 2027",
+          "점프 페스타 2027",
+          "V점프 부록",
+          "재수록"
+        ]
+      },
+      "es": {
+        "title": "PREMIUM PACK 2027 ya a la venta (19 dic.): cartas del manga y venta exclusiva en Jump Festa",
+        "excerpt": "El pack conceptual OCG PREMIUM PACK 2027 salió a la venta el 19 de diciembre de 2026. No se vende en tiendas: solo en el recinto de Jump Festa 2027 y por pedido en línea.",
+        "keyPoints": [
+          "Fecha: sábado 19 de diciembre de 2026; 2.530 yenes por caja (2.300 sin impuestos)",
+          "Solo en la tienda oficial JF del evento y en la tienda en línea de Jump Festa; sin venta general en tiendas",
+          "32 cartas distintas (12 Secret Rare, 20 Normal) en 10 sobres de 4; una caja no completa el set"
+        ],
+        "sections": [
+          {
+            "heading": "Contenido y especificaciones",
+            "body": "Según la web oficial, el producto se centra en cartas que aparecieron en el manga de Yu-Gi-Oh! a lo largo de los años. Reedita además 12 cartas de regalo de V Jump (abril de 2025 a marzo de 2026) como Secret Rare. Todas las cartas tienen versión Secret Rare SPECIAL RED Ver., y las Normal existen también como Normal Parallel, Super Rare y Secret Rare. No pudimos confirmar los nombres de cada carta en el texto de la página oficial."
+          },
+          {
+            "heading": "Cómo comprarlo y avisos",
+            "body": "La venta se limita a Jump Festa 2027: la tienda oficial JF en el recinto durante el evento y los pedidos en la tienda en línea de Jump Festa. La página oficial indica que no hay venta general en tiendas. Cada caja trae 10 sobres de 4 cartas y, al haber 32 tipos, una sola caja no basta para completar el set. Las especificaciones pueden cambiar; revisa la página oficial antes de comprar."
+          }
+        ],
+        "metaComment": "Es un producto de reedición para coleccionistas, no un set que cambie el meta competitivo. Como la distribución es limitada, conviene comprobar la disponibilidad pronto.",
+        "seoKeywords": [
+          "Yu-Gi-Oh",
+          "PREMIUM PACK 2027",
+          "Jump Festa 2027",
+          "cartas de V Jump",
+          "reedición"
+        ]
+      }
+    }
+  },
+  {
+    "slug": "ocg-limit-regulation-2027-jan-announcement-schedule",
+    "publishedAt": "2026-12-20T10:00:00Z",
+    "category": "banlist",
+    "sourceType": "official",
+    "sourceName": "遊戯王OCG公式（リミットレギュレーション公開告知）",
+    "sourceUrl": "https://www.yugioh-card.com/japan/",
+    "aiRewritten": true,
+    "impactScore": 5,
+    "readingTimeMin": 3,
+    "accentColor": "from-rose-500 to-red-600",
+    "featured": false,
+    "tags": [
+      "リミットレギュレーション",
+      "2027年1月",
+      "禁止制限",
+      "ラッシュデュエル"
+    ],
+    "content": {
+      "jp": {
+        "title": "2027年1月1日適用のリミットレギュレーション、公開は12/20 21時｜ラッシュデュエルは12/24",
+        "excerpt": "公式の告知によると、2027年1月1日適用のOCGリミットレギュレーションは2026年12月20日21時に公式サイトで公開される予定です。ラッシュデュエルは12月24日21時の予定です。",
+        "keyPoints": [
+          "OCG：2027年1月1日適用のリミットレギュレーションを12月20日(日)21時に公式サイトで公開予定",
+          "ラッシュデュエル：同日適用分を12月24日(木)21時に公開予定",
+          "本記事の時点では改訂内容は確認できていない。内容は公式発表で確認する"
+        ],
+        "sections": [
+          {
+            "heading": "公開日程",
+            "body": "公式遊戯王OCGアカウントの告知では、「2027年1月1日適用 リミットレギュレーション（禁止・制限・準制限カード）」を12月20日(日)21時に遊☆戯☆王オフィシャルサイトで公開予定とされています。ラッシュデュエルについては、別日程で12月24日(木)21時に公開予定との案内が出ています。いずれも日時は予定のため、変更の有無は公式サイトでご確認ください。"
+          },
+          {
+            "heading": "改訂内容について",
+            "body": "この記事を作成した時点では、確定した改訂内容を公式情報として確認できていません。インターネット上には動画や個人サイトによる改訂予想が多数ありますが、これらは各運営者の推測であり、公式発表とは別物です。デッキの組み替えやカード購入の判断は、発表された正式なリストを確認してからにするのが安全です。"
+          },
+          {
+            "heading": "発表後にやっておきたいこと",
+            "body": "新しいリストが出たら、まず自分の使用デッキに関わるカードの区分変更を確認し、1月1日の適用前に代替案を用意しておくと、大会やランクマッチへの影響を抑えられます。また、規制緩和されたカードは需要が動く可能性があるため、焦って購入せず、情報が出そろってから検討しましょう。"
+          }
+        ],
+        "metaComment": "環境に大きく影響するイベントですが、現時点で確かなのは「公開日程」だけです。内容が出たら、このサイトでも整理して追記します。",
+        "seoKeywords": [
+          "遊戯王",
+          "リミットレギュレーション",
+          "2027年1月",
+          "禁止制限",
+          "ラッシュデュエル"
+        ]
+      },
+      "en": {
+        "title": "January 1, 2027 OCG Limit Regulation to Be Announced Dec. 20 at 9 PM JST; Rush Duel on Dec. 24",
+        "excerpt": "According to the official announcement, the OCG Limit Regulation effective January 1, 2027 will be published on the official site on December 20, 2026 at 9 PM JST. Rush Duel's list is scheduled for December 24 at 9 PM.",
+        "keyPoints": [
+          "OCG: the Limit Regulation effective Jan. 1, 2027 is scheduled for publication on Sunday, Dec. 20 at 9 PM JST",
+          "Rush Duel: its list is scheduled for Thursday, Dec. 24 at 9 PM JST",
+          "The contents of the revision were not confirmed when this article was written; check the official announcement"
+        ],
+        "sections": [
+          {
+            "heading": "Announcement schedule",
+            "body": "The official Yu-Gi-Oh! OCG account announced that the Limit Regulation (Forbidden, Limited and Semi-Limited cards) effective January 1, 2027 will be published on the Yu-Gi-Oh! official site on Sunday, December 20 at 9 PM JST. For Rush Duel, a separate announcement gives December 24 (Thursday) at 9 PM. These times are schedules, so check the official site for any change."
+          },
+          {
+            "heading": "About the contents",
+            "body": "At the time of writing, no confirmed contents of the revision could be verified from official information. Many videos and personal sites offer predictions, but those are guesses by their authors and are separate from the official announcement. It is safest to decide on deck changes or card purchases only after seeing the official list."
+          },
+          {
+            "heading": "What to do after the announcement",
+            "body": "Once the list is out, check which of your deck's cards change status and prepare alternatives before January 1 to limit the impact on tournaments and ranked play. Cards that are relaxed may see demand shift, so avoid rushing purchases until the information settles."
+          }
+        ],
+        "metaComment": "This is a big event for the meta, but the only certain fact right now is the schedule. We will summarize the contents here once they are announced.",
+        "seoKeywords": [
+          "Yu-Gi-Oh",
+          "Limit Regulation",
+          "January 2027",
+          "banlist",
+          "Rush Duel"
+        ]
+      },
+      "ch": {
+        "title": "2027年1月1日适用的禁限卡表将于12月20日21点公布，Rush Duel为12月24日",
+        "excerpt": "据官方通知，2027年1月1日适用的OCG禁限卡表预定于2026年12月20日21点（日本时间）在官网公布。Rush Duel预定为12月24日21点。",
+        "keyPoints": [
+          "OCG：2027年1月1日适用的禁限卡表预定12月20日(周日)21点公布",
+          "Rush Duel：预定12月24日(周四)21点公布",
+          "撰写本文时尚无法确认修订内容，请以官方公布为准"
+        ],
+        "sections": [
+          {
+            "heading": "公布日程",
+            "body": "游戏王OCG官方账号通知，「2027年1月1日适用 禁限卡表（禁止·限制·准限制卡）」预定于12月20日(周日)21点在游☆戏☆王官方网站公布。Rush Duel则另有安排，预定12月24日(周四)21点公布。以上时间均为预定，是否变更请以官网为准。"
+          },
+          {
+            "heading": "关于修订内容",
+            "body": "撰写本文时，尚无法从官方信息中确认已确定的修订内容。网络上有许多视频和个人网站的预测，但那只是作者的推测，与官方公布无关。卡组调整和购买卡片，建议在看到官方正式名单后再决定。"
+          },
+          {
+            "heading": "公布后建议做的事",
+            "body": "名单公布后，先确认自己所用卡组中卡片的限制变化，并在1月1日适用前准备好替代方案，以减少对比赛和排位的影响。被放宽的卡片可能出现需求变动，信息明朗之前请避免仓促购买。"
+          }
+        ],
+        "metaComment": "这对环境影响很大，但目前能确定的只有公布日程。内容公布后，本站会整理并补充。",
+        "seoKeywords": [
+          "游戏王",
+          "禁限卡表",
+          "2027年1月",
+          "禁止限制",
+          "Rush Duel"
+        ]
+      },
+      "kr": {
+        "title": "2027년 1월 1일 적용 리미트 레귤레이션, 12월 20일 21시 공개｜러시 듀얼은 12월 24일",
+        "excerpt": "공식 공지에 따르면 2027년 1월 1일 적용 OCG 리미트 레귤레이션은 2026년 12월 20일 21시(일본 시간)에 공식 사이트에서 공개될 예정입니다. 러시 듀얼은 12월 24일 21시 예정입니다.",
+        "keyPoints": [
+          "OCG: 2027년 1월 1일 적용 리미트 레귤레이션을 12월 20일(일) 21시 공개 예정",
+          "러시 듀얼: 12월 24일(목) 21시 공개 예정",
+          "이 글을 쓴 시점에는 개정 내용을 확인할 수 없었으므로 공식 발표로 확인할 것"
+        ],
+        "sections": [
+          {
+            "heading": "공개 일정",
+            "body": "공식 유희왕 OCG 계정은 「2027년 1월 1일 적용 리미트 레귤레이션(금지·제한·준제한 카드)」을 12월 20일(일) 21시에 유☆희☆왕 공식 사이트에서 공개할 예정이라고 알렸습니다. 러시 듀얼은 별도로 12월 24일(목) 21시에 공개 예정이라고 안내되었습니다. 모두 예정 시각이므로 변경 여부는 공식 사이트에서 확인하세요."
+          },
+          {
+            "heading": "개정 내용에 대하여",
+            "body": "이 글을 작성한 시점에는 확정된 개정 내용을 공식 정보로 확인하지 못했습니다. 인터넷에는 영상이나 개인 사이트의 개정 예상이 많지만, 이는 작성자의 추측이며 공식 발표와는 별개입니다. 덱 변경이나 카드 구매는 공식 리스트를 확인한 뒤에 판단하는 것이 안전합니다."
+          },
+          {
+            "heading": "발표 후 해둘 일",
+            "body": "새 리스트가 나오면 먼저 자신이 쓰는 덱의 카드 구분 변경을 확인하고, 1월 1일 적용 전에 대체안을 준비해 두면 대회나 랭크 매치에 미치는 영향을 줄일 수 있습니다. 완화된 카드는 수요가 움직일 수 있으니 정보가 모일 때까지 서두르지 마세요."
+          }
+        ],
+        "metaComment": "환경에 큰 영향을 주는 이벤트지만 현재 확실한 것은 공개 일정뿐입니다. 내용이 나오면 이 사이트에서도 정리해 추가하겠습니다.",
+        "seoKeywords": [
+          "유희왕",
+          "리미트 레귤레이션",
+          "2027년 1월",
+          "금지 제한",
+          "러시 듀얼"
+        ]
+      },
+      "es": {
+        "title": "La lista de prohibidas y limitadas del 1 de enero de 2027 se publica el 20 dic. a las 21:00 JST; Rush Duel el 24",
+        "excerpt": "Según el anuncio oficial, la Limit Regulation del OCG que entra en vigor el 1 de enero de 2027 se publicará en la web oficial el 20 de diciembre de 2026 a las 21:00 JST. La de Rush Duel está prevista para el 24 de diciembre a las 21:00.",
+        "keyPoints": [
+          "OCG: la Limit Regulation del 1 de enero de 2027 se publicará el domingo 20 de diciembre a las 21:00 JST",
+          "Rush Duel: su lista está prevista para el jueves 24 de diciembre a las 21:00 JST",
+          "Al redactar esto no se pudo confirmar el contenido de la revisión; consulta el anuncio oficial"
+        ],
+        "sections": [
+          {
+            "heading": "Calendario del anuncio",
+            "body": "La cuenta oficial del OCG anunció que la Limit Regulation (cartas prohibidas, limitadas y semilimitadas) vigente desde el 1 de enero de 2027 se publicará en la web oficial de Yu-Gi-Oh! el domingo 20 de diciembre a las 21:00 JST. Para Rush Duel hay un aviso aparte con fecha del jueves 24 de diciembre a las 21:00. Son horarios previstos, así que revisa la web oficial por si cambian."
+          },
+          {
+            "heading": "Sobre el contenido",
+            "body": "En el momento de escribir esto no se pudo verificar ningún contenido confirmado de la revisión a partir de información oficial. Hay muchas predicciones en vídeos y sitios personales, pero son suposiciones de sus autores y no el anuncio oficial. Lo más seguro es decidir cambios de mazo o compras de cartas solo tras ver la lista oficial."
+          },
+          {
+            "heading": "Qué hacer tras el anuncio",
+            "body": "Cuando salga la lista, comprueba qué cartas de tu mazo cambian de estado y prepara alternativas antes del 1 de enero para reducir el impacto en torneos y partidas clasificatorias. Las cartas liberadas pueden mover la demanda, así que evita comprar con prisa hasta que la información se asiente."
+          }
+        ],
+        "metaComment": "Es un evento de gran impacto para el meta, pero lo único seguro ahora es el calendario. Resumiremos el contenido aquí cuando se publique.",
+        "seoKeywords": [
+          "Yu-Gi-Oh",
+          "Limit Regulation",
+          "enero 2027",
+          "lista de prohibidas",
+          "Rush Duel"
+        ]
+      }
+    }
+  },
+  {
     "slug": "ocg-new-core-booster-meta-shift-2026",
     "publishedAt": "2026-12-14T02:30:00Z",
     "category": "ocg-news",
