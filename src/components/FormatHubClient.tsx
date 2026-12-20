@@ -221,7 +221,7 @@ function CompareGallery({
                     key={idx}
                     enName={card.name.en}
                     label={label}
-                    boxClassName="group relative block w-full overflow-hidden rounded-md border border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-950"
+                    boxClassName="group relative block w-full overflow-hidden rounded-[3px] border border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-950"
                     imgClassName="block aspect-[5/7] w-full object-cover transition-[filter] duration-200 group-hover:brightness-110"
                     fallbackClassName="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 p-1 text-center text-[8px] font-semibold leading-tight text-slate-500 dark:bg-slate-800 dark:text-slate-400"
                   />
@@ -443,7 +443,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                         key={`ban-${group.key}-${i}`}
                         enName={c.en}
                         label={label}
-                        boxClassName="group relative block w-full overflow-hidden rounded-md border border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-950"
+                        boxClassName="group relative block w-full overflow-hidden rounded-[3px] border border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-950"
                         imgClassName="block aspect-[5/7] w-full object-cover transition-[filter] duration-200 group-hover:brightness-110"
                         fallbackClassName="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 p-1 text-center text-[8px] font-semibold leading-tight text-slate-500 dark:bg-slate-800 dark:text-slate-400"
                       />
@@ -745,7 +745,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                             key={card.name.en}
                             enName={card.name.en}
                             label={label}
-                            boxClassName="block w-full overflow-hidden rounded-md border border-emerald-200/60 bg-white dark:border-emerald-500/20 dark:bg-slate-950"
+                            boxClassName="block w-full overflow-hidden rounded-[3px] border border-emerald-200/60 bg-white dark:border-emerald-500/20 dark:bg-slate-950"
                             imgClassName="block aspect-[5/7] w-full object-cover"
                             fallbackClassName="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 p-1 text-center text-[8px] font-semibold text-slate-500 dark:bg-slate-800 dark:text-slate-400"
                           />
@@ -879,7 +879,7 @@ export function FormatHubClient({ locale, format, otherFormat }: FormatHubClient
                                 key={`${group.title}-${idx}`}
                                 enName={card.name.en}
                                 label={label}
-                                boxClassName="group relative block w-full overflow-hidden rounded-lg border border-slate-200 bg-white shadow-xs dark:border-slate-700 dark:bg-slate-950"
+                                boxClassName="group relative block w-full overflow-hidden rounded-[3px] border border-slate-200 bg-white shadow-xs dark:border-slate-700 dark:bg-slate-950"
                                 imgClassName="block aspect-[5/7] w-full object-cover transition-[filter] duration-200 group-hover:brightness-110"
                                 fallbackClassName="flex aspect-[5/7] w-full items-center justify-center bg-slate-100 p-1.5 text-center text-[10px] font-semibold leading-tight text-slate-500 dark:bg-slate-800 dark:text-slate-400"
                               />

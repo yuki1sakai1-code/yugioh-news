@@ -87,10 +87,10 @@ function CardDetailModal({
             <img
               src={img}
               alt={detail?.jpName || card.label || card.en}
-              className="mx-auto aspect-[5/7] w-full max-w-[180px] rounded-md border border-slate-200 object-cover dark:border-slate-700"
+              className="mx-auto aspect-[5/7] w-full max-w-[180px] rounded-[3px] border border-slate-200 object-cover dark:border-slate-700"
             />
           ) : (
-            <div className="flex aspect-[5/7] w-full max-w-[180px] mx-auto items-center justify-center rounded-md border border-slate-200 bg-slate-200 p-3 text-center text-xs font-semibold text-slate-500 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-400">
+            <div className="flex aspect-[5/7] w-full max-w-[180px] mx-auto items-center justify-center rounded-[3px] border border-slate-200 bg-slate-200 p-3 text-center text-xs font-semibold text-slate-500 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-400">
               {card.label || card.en}
             </div>
           )}
