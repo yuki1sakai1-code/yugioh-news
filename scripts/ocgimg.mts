@@ -1,6 +1,6 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 const [,, kw, out] = process.argv;
-const url = `https://www.db.yugioh-card.com/yugiohdb/card_search.action?keyword=${encodeURIComponent(kw)}&ope=1&sess=1`;
+const url = `https://www.db.yugioh-card.com/yugiohdb/card_search.action?keyword=${encodeURIComponent(kw)}&ope=1&sess=1&request_locale=ja`;
 const html = await (await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" } })).text();
 const re = /get_image\.action\?type=1&osplang=1&cid=(\d+)&ciid=1&enc=([A-Za-z0-9_\-]+)/g;
 let m, first = null;
