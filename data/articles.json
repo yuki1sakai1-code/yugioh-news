@@ -1,5 +1,258 @@
 [
   {
+    "slug": "ocg-limit-regulation-2027-jan-forbidden-limited-list",
+    "publishedAt": "2026-12-21T00:00:00Z",
+    "category": "banlist",
+    "sourceType": "official",
+    "sourceName": "遊☆戯☆王オフィシャルサイト（2027年1月1日適用リミットレギュレーション）",
+    "sourceUrl": "https://yu-gi-oh.jp/news/uovsrmsx61f/",
+    "aiRewritten": true,
+    "impactScore": 5,
+    "readingTimeMin": 5,
+    "accentColor": "from-rose-500 to-red-600",
+    "featured": true,
+    "tags": [
+      "リミットレギュレーション",
+      "2027年1月",
+      "禁止制限",
+      "エラッタ",
+      "ドロール＆ロックバード"
+    ],
+    "content": {
+      "jp": {
+        "title": "【2027年1月1日適用】OCGリミットレギュレーション発表｜ドロバ・プロテクトコード・トーカーなど4枚が禁止、カオス・ルーラーら5枚がエラッタで復帰",
+        "excerpt": "12月20日21時に公開された2027年1月1日(金)適用のOCGリミットレギュレーション。《ドロール＆ロックバード》《耀聖の波詩ディーナ》《クロシープ》《プロテクトコード・トーカー》が禁止に。一方で《混沌魔龍 カオス・ルーラー》など5枚がエラッタ後のテキストで制限に戻ります。",
+        "keyPoints": [
+          "禁止：《耀聖の波詩ディーナ》《ドロール＆ロックバード》《クロシープ》《プロテクトコード・トーカー》の4枚",
+          "制限（規制強化）：《燿ける聖詩の獄神精》《無限と有限のアルス＝マグナ》《朽ちた祭儀要録》《大熱波》",
+          "禁止→制限：《混沌魔龍 カオス・ルーラー》《ダンディライオン》《デビル・フランケン》《フィッシュボーグ－ガンナー》《レベル・スティーラー》（いずれもエラッタ後のテキスト）",
+          "準制限へ緩和3枚、制限解除4枚。適用は2027年1月1日(金)から"
+        ],
+        "sections": [
+          {
+            "heading": "禁止カード（4枚）",
+            "body": "《耀聖の波詩ディーナ》【制限→禁止】、《ドロール＆ロックバード》【制限→禁止】、《クロシープ》【無制限→禁止】、《プロテクトコード・トーカー》【無制限→禁止】。汎用手札誘発の《ドロール＆ロックバード》と、多くのリンク召喚デッキで採用されていた《クロシープ》《プロテクトコード・トーカー》が使えなくなるため、特定のテーマに限らず幅広いデッキに影響が出る改訂です。"
+          },
+          {
+            "heading": "制限カード",
+            "body": "規制強化（無制限→制限）は《燿ける聖詩の獄神精》《無限と有限のアルス＝マグナ》《朽ちた祭儀要録》《大熱波》の4枚。前回制限に入った《耀聖の波詩ディーナ》の禁止と合わせ、「耀聖」関連は2回続けて規制されたことになります。規制緩和（禁止→制限）は《混沌魔龍 カオス・ルーラー》《ダンディライオン》《デビル・フランケン》《フィッシュボーグ－ガンナー》《レベル・スティーラー》の5枚で、いずれもエラッタされたテキストでの復帰です。"
+          },
+          {
+            "heading": "準制限・制限解除",
+            "body": "制限→準制限：《ファントム・オブ・ユベル》《早すぎた埋葬》《ワン・フォー・ワン》。準制限→無制限：《蛇眼の炎燐》《超重武者装留イワトオシ》《壱世壊＝ペルレイノ》《強欲で金満な壺》。《早すぎた埋葬》は前回（2026年10月）に禁止から制限へ戻ったばかりで、続けての緩和です。今回、新たに準制限へ規制されたカードはありません。"
+          },
+          {
+            "heading": "エラッタで復帰する5枚",
+            "body": "禁止から制限に戻る5枚は、2027年1月1日から新しいテキストで扱われます。報道で紹介されたテキストによると、《混沌魔龍 カオス・ルーラー》は召喚条件が光・闇属性に限定され、効果が1デュエルに1度に。《ダンディライオン》は墓地効果が1ターンに1度になり、トークンがある間はレベル5以上しか特殊召喚できなくなります。《デビル・フランケン》は1ターンに1度になり、出した融合モンスターは効果が無効化され、場を離れると除外されます。《フィッシュボーグ－ガンナー》はシンクロ素材にする際の他の素材が水属性に限られ、《レベル・スティーラー》は表側表示の間エクストラデッキからシンクロモンスターしか特殊召喚できなくなります。新テキストのカードは2027年2月27日発売の「RARITY COLLECTION -CLIMAX SCENE EDITION-」に収録され、既存のカードも新テキストとして扱われます。細かな文言は公式のカードデータベースで確認してください。"
+          },
+          {
+            "heading": "環境への影響",
+            "body": "最も影響が大きいのは《ドロール＆ロックバード》の禁止でしょう。サーチを多用するデッキへの抑止力だった1枚が抜けるため、手札誘発の枠を《灰流うらら》などで埋め直す必要があります。《クロシープ》《プロテクトコード・トーカー》の禁止はリンク召喚を軸にしたデッキの展開ルートや、相手の妨害から身を守る手段に影響します。一方、エラッタで戻る5枚は規制条件がついた形での復帰のため、どれだけ採用されるかは今後の研究次第です。"
+          },
+          {
+            "heading": "情報の確認について",
+            "body": "改訂内容は、公式サイトが12月20日21時に公開したリストを報じた複数の情報サイト（スターライト速報、遊戯王の軌跡）の内容で照合し、両サイトの記載が一致していることを確認しています。マスターデュエルとラッシュデュエルのリミットレギュレーションはOCGとは別に発表されます（ラッシュデュエルは12月24日21時に公開予定）。大会参加前には必ず公式サイトの最新リストを確認してください。"
+          }
+        ],
+        "metaComment": "汎用カード3枚の禁止で、テーマを問わずほぼ全デッキが構築を見直すことになる改訂です。エラッタ復帰組は条件が厳しいものの、組み合わせ次第で新しい使い道が見つかるかもしれません。",
+        "seoKeywords": [
+          "遊戯王",
+          "リミットレギュレーション",
+          "2027年1月",
+          "禁止制限",
+          "ドロール＆ロックバード",
+          "プロテクトコード・トーカー",
+          "カオス・ルーラー",
+          "エラッタ"
+        ]
+      },
+      "en": {
+        "title": "January 1, 2027 OCG Forbidden & Limited List: Droll & Lock Bird, Protectcode Talker and 2 More Forbidden; Chaos Ruler and 4 Others Return With Errata",
+        "excerpt": "The OCG limit regulation effective Friday, January 1, 2027, was published on Dec. 20 at 9 PM JST. Droll & Lock Bird, 耀聖の波詩ディーナ, Cross-Sheep and Protectcode Talker are now Forbidden, while five cards including Chaos Ruler, the Chaotic Magical Dragon come back at Limited with errata.",
+        "keyPoints": [
+          "Forbidden: 耀聖の波詩ディーナ, Droll & Lock Bird, Cross-Sheep, Protectcode Talker",
+          "Newly Limited: 燿ける聖詩の獄神精, 無限と有限のアルス＝マグナ, 朽ちた祭儀要録, Heat Wave",
+          "Forbidden → Limited with errata: Chaos Ruler, the Chaotic Magical Dragon, Dandylion, Cyber-Stein, Fishborg Blaster, Level Eater",
+          "3 cards eased to Semi-Limited, 4 become Unlimited. Effective January 1, 2027 (Fri.)"
+        ],
+        "sections": [
+          {
+            "heading": "Forbidden (4 cards)",
+            "body": "耀聖の波詩ディーナ (Limited → Forbidden), Droll & Lock Bird (Limited → Forbidden), Cross-Sheep (Unlimited → Forbidden) and Protectcode Talker (Unlimited → Forbidden). Losing the generic hand trap Droll & Lock Bird and the Link staples Cross-Sheep and Protectcode Talker affects a wide range of decks, not just one theme. (Cards without a confirmed official English name are shown in Japanese.)"
+          },
+          {
+            "heading": "Limited",
+            "body": "Hit from Unlimited to Limited: 燿ける聖詩の獄神精, 無限と有限のアルス＝マグナ, 朽ちた祭儀要録 and Heat Wave. Together with 耀聖の波詩ディーナ going to Forbidden, the 耀聖 cards have now been hit on two lists in a row. Moving from Forbidden to Limited: Chaos Ruler, the Chaotic Magical Dragon, Dandylion, Cyber-Stein, Fishborg Blaster and Level Eater, all returning with errata."
+          },
+          {
+            "heading": "Semi-Limited and Unlimited",
+            "body": "Limited → Semi-Limited: Phantom of Yubel, Premature Burial, One for One. Semi-Limited → Unlimited: Snake-Eyes Poplar, Superheavy Samurai Soulpiercer, Primeval Planet Perlereino, Pot of Extravagance. Premature Burial only came back from Forbidden to Limited on the October 2026 list and is eased again. No card was newly hit to Semi-Limited."
+          },
+          {
+            "heading": "The 5 cards returning with errata",
+            "body": "From January 1, 2027, these five use new card text. Based on the text quoted in reports: Chaos Ruler's Summon materials are restricted to LIGHT or DARK monsters and its effects become once per Duel. Dandylion's GY effect becomes once per turn, and while its Tokens are on the field you can only Special Summon Level 5 or higher monsters. Cyber-Stein becomes once per turn, and the Fusion Monster it summons has its effects negated and is banished if it leaves the field. Fishborg Blaster requires the other Synchro Materials to be WATER, and while Level Eater is face-up you can only Special Summon Synchro Monsters from the Extra Deck. The new-text cards are included in RARITY COLLECTION -CLIMAX SCENE EDITION- (Feb. 27, 2027), and existing copies are treated as having the new text. Check the official card database for the exact wording."
+          },
+          {
+            "heading": "Impact on the meta",
+            "body": "The biggest change is likely Droll & Lock Bird going to Forbidden. It was the main check on search-heavy decks, so players will need to refill their hand trap slots with cards like Ash Blossom & Joyous Spring. Losing Cross-Sheep and Protectcode Talker changes combo routes for Link-based decks and removes a common way to protect a combo from disruption. The five errata'd cards return with real restrictions, so how much they see play will depend on further testing."
+          },
+          {
+            "heading": "How this list was checked",
+            "body": "The changes were cross-checked against two Japanese news sites (Starlight Sokuhou and Yu-Gi-Oh no Kiseki) that reported the official list published on Dec. 20 at 9 PM JST, and both list the same changes. Master Duel and Rush Duel have separate lists (Rush Duel is due Dec. 24 at 9 PM JST), and the TCG list is separate as well. Always check the official site before a tournament."
+          }
+        ],
+        "metaComment": "Three generic cards going to Forbidden means almost every deck has to rework its build. The errata'd returns come with tight restrictions, but the right combination could still find them a new role.",
+        "seoKeywords": [
+          "Yu-Gi-Oh",
+          "OCG banlist",
+          "January 2027",
+          "Forbidden and Limited list",
+          "Droll & Lock Bird",
+          "Protectcode Talker",
+          "Chaos Ruler",
+          "errata"
+        ]
+      },
+      "ch": {
+        "title": "【2027年1月1日适用】OCG禁限卡表公布｜《ドロール＆ロックバード》等4张禁止，《混沌魔龍 カオス・ルーラー》等5张以勘误后文本回归",
+        "excerpt": "12月20日21时（日本时间）公布的2027年1月1日（周五）适用的OCG禁限卡表。《ドロール＆ロックバード》《耀聖の波詩ディーナ》《クロシープ》《プロテクトコード・トーカー》被禁止，另有《混沌魔龍 カオス・ルーラー》等5张以勘误后的文本回到限制。",
+        "keyPoints": [
+          "禁止：《耀聖の波詩ディーナ》《ドロール＆ロックバード》《クロシープ》《プロテクトコード・トーカー》共4张",
+          "新限制：《燿ける聖詩の獄神精》《無限と有限のアルス＝マグナ》《朽ちた祭儀要録》《大熱波》",
+          "禁止→限制（勘误后文本）：《混沌魔龍 カオス・ルーラー》《ダンディライオン》《デビル・フランケン》《フィッシュボーグ－ガンナー》《レベル・スティーラー》",
+          "放宽至准限制3张、解除限制4张。自2027年1月1日（周五）起适用"
+        ],
+        "sections": [
+          {
+            "heading": "禁止卡（4张）",
+            "body": "《耀聖の波詩ディーナ》【限制→禁止】、《ドロール＆ロックバード》【限制→禁止】、《クロシープ》【无限制→禁止】、《プロテクトコード・トーカー》【无限制→禁止】。通用手坑《ドロール＆ロックバード》以及许多连接召唤卡组采用的《クロシープ》《プロテクトコード・トーカー》均无法使用，影响范围不限于特定主题。（卡名以日文原名标示）"
+          },
+          {
+            "heading": "限制卡",
+            "body": "加强规制（无限制→限制）：《燿ける聖詩の獄神精》《無限と有限のアルス＝マグナ》《朽ちた祭儀要録》《大熱波》共4张。加上《耀聖の波詩ディーナ》被禁止，「耀聖」相关卡已连续两次受到规制。放宽规制（禁止→限制）：《混沌魔龍 カオス・ルーラー》《ダンディライオン》《デビル・フランケン》《フィッシュボーグ－ガンナー》《レベル・スティーラー》共5张，均以勘误后的文本回归。"
+          },
+          {
+            "heading": "准限制・解除限制",
+            "body": "限制→准限制：《ファントム・オブ・ユベル》《早すぎた埋葬》《ワン・フォー・ワン》。准限制→无限制：《蛇眼の炎燐》《超重武者装留イワトオシ》《壱世壊＝ペルレイノ》《強欲で金満な壺》。《早すぎた埋葬》在上次（2026年10月）刚从禁止回到限制，此次再度放宽。本次没有新增至准限制的规制卡。"
+          },
+          {
+            "heading": "以勘误回归的5张卡",
+            "body": "这5张卡自2027年1月1日起以新文本处理。根据报道引用的文本：《混沌魔龍 カオス・ルーラー》的召唤素材限定为光・暗属性，效果改为1场决斗1次；《ダンディライオン》的墓地效果改为1回合1次，衍生物在场期间只能特殊召唤5星以上怪兽；《デビル・フランケン》改为1回合1次，特殊召唤的融合怪兽效果无效，离场时除外；《フィッシュボーグ－ガンナー》作为同调素材时其他素材须为水属性；《レベル・スティーラー》表侧表示存在期间只能从额外卡组特殊召唤同调怪兽。新文本卡收录于2027年2月27日发售的「RARITY COLLECTION -CLIMAX SCENE EDITION-」，既有卡也按新文本处理。具体措辞请以官方卡片数据库为准。"
+          },
+          {
+            "heading": "对环境的影响",
+            "body": "影响最大的应是《ドロール＆ロックバード》被禁止。它是遏制大量检索卡组的关键一张，空出的手坑位置需要用《灰流うらら》等卡补上。《クロシープ》《プロテクトコード・トーカー》被禁止，会影响以连接召唤为核心的卡组的展开路线，也少了一种保护展开不被干扰的手段。以勘误回归的5张卡附带严格条件，能否被采用取决于今后的研究。"
+          },
+          {
+            "heading": "关于信息核实",
+            "body": "本次改动内容已与报道官方12月20日21时公布名单的两家日本信息网站（スターライト速報、遊戯王の軌跡）对照，确认两者记载一致。Master Duel与Rush Duel的禁限卡表另行公布（Rush Duel预定于12月24日21时公布）。参加比赛前请务必在官方网站确认最新名单。"
+          }
+        ],
+        "metaComment": "3张通用卡被禁止，几乎所有卡组都需要重新调整构筑。勘误回归的卡条件严格，但搭配得当也许能找到新的用法。",
+        "seoKeywords": [
+          "游戏王",
+          "禁限卡表",
+          "2027年1月",
+          "OCG",
+          "ドロール＆ロックバード",
+          "勘误"
+        ]
+      },
+      "kr": {
+        "title": "【2027년 1월 1일 적용】OCG 리미트 레귤레이션 발표｜《ドロール＆ロックバード》 등 4장 금지, 《混沌魔龍 カオス・ルーラー》 등 5장 에라타 후 복귀",
+        "excerpt": "12월 20일 21시(일본 시간)에 공개된 2027년 1월 1일(금) 적용 OCG 리미트 레귤레이션. 《ドロール＆ロックバード》《耀聖の波詩ディーナ》《クロシープ》《プロテクトコード・トーカー》가 금지되고, 《混沌魔龍 カオス・ルーラー》 등 5장이 에라타된 텍스트로 제한에 복귀합니다.",
+        "keyPoints": [
+          "금지: 《耀聖の波詩ディーナ》《ドロール＆ロックバード》《クロシープ》《プロテクトコード・トーカー》 4장",
+          "신규 제한: 《燿ける聖詩の獄神精》《無限と有限のアルス＝マグナ》《朽ちた祭儀要録》《大熱波》",
+          "금지→제한(에라타 후 텍스트): 《混沌魔龍 カオス・ルーラー》《ダンディライオン》《デビル・フランケン》《フィッシュボーグ－ガンナー》《レベル・スティーラー》",
+          "준제한으로 완화 3장, 제한 해제 4장. 2027년 1월 1일(금)부터 적용"
+        ],
+        "sections": [
+          {
+            "heading": "금지 카드(4장)",
+            "body": "《耀聖の波詩ディーナ》【제한→금지】, 《ドロール＆ロックバード》【제한→금지】, 《クロシープ》【무제한→금지】, 《プロテクトコード・トーカー》【무제한→금지】. 범용 패 트랩 《ドロール＆ロックバード》와 많은 링크 소환 덱이 채용하던 《クロシープ》《プロテクトコード・トーカー》를 쓸 수 없게 되어, 특정 테마에 그치지 않고 폭넓은 덱에 영향이 있습니다. (카드명은 일본어 원명으로 표기)"
+          },
+          {
+            "heading": "제한 카드",
+            "body": "규제 강화(무제한→제한)는 《燿ける聖詩の獄神精》《無限と有限のアルス＝マグナ》《朽ちた祭儀要録》《大熱波》 4장입니다. 《耀聖の波詩ディーナ》의 금지와 합쳐 「耀聖」 관련 카드는 두 번 연속 규제를 받았습니다. 규제 완화(금지→제한)는 《混沌魔龍 カオス・ルーラー》《ダンディライオン》《デビル・フランケン》《フィッシュボーグ－ガンナー》《レベル・スティーラー》 5장으로, 모두 에라타된 텍스트로 복귀합니다."
+          },
+          {
+            "heading": "준제한・제한 해제",
+            "body": "제한→준제한: 《ファントム・オブ・ユベル》《早すぎた埋葬》《ワン・フォー・ワン》. 준제한→무제한: 《蛇眼の炎燐》《超重武者装留イワトオシ》《壱世壊＝ペルレイノ》《強欲で金満な壺》. 《早すぎた埋葬》는 지난번(2026년 10월)에 금지에서 제한으로 돌아온 지 얼마 안 되어 다시 완화되었습니다. 이번에 새로 준제한으로 규제된 카드는 없습니다."
+          },
+          {
+            "heading": "에라타로 복귀하는 5장",
+            "body": "이 5장은 2027년 1월 1일부터 새 텍스트로 취급됩니다. 보도에서 소개된 텍스트에 따르면 《混沌魔龍 カオス・ルーラー》는 소환 소재가 빛・어둠 속성으로 한정되고 효과가 듀얼 중 1번이 됩니다. 《ダンディライオン》은 묘지 효과가 1턴에 1번이 되고, 토큰이 있는 동안 레벨 5 이상만 특수 소환할 수 있습니다. 《デビル・フランケン》은 1턴에 1번이 되며, 소환한 융합 몬스터는 효과가 무효화되고 필드를 벗어나면 제외됩니다. 《フィッシュボーグ－ガンナー》는 싱크로 소재로 할 때 다른 소재가 물 속성이어야 하고, 《レベル・スティーラー》는 앞면 표시로 존재하는 동안 엑스트라 덱에서 싱크로 몬스터만 특수 소환할 수 있습니다. 새 텍스트 카드는 2027년 2월 27일 발매 「RARITY COLLECTION -CLIMAX SCENE EDITION-」에 수록되며, 기존 카드도 새 텍스트로 취급됩니다. 정확한 문구는 공식 카드 데이터베이스에서 확인하세요."
+          },
+          {
+            "heading": "환경에 미치는 영향",
+            "body": "가장 영향이 큰 것은 《ドロール＆ロックバード》의 금지일 것입니다. 서치를 많이 쓰는 덱을 견제하던 카드가 빠지면서 패 트랩 자리를 《灰流うらら》 등으로 다시 채워야 합니다. 《クロシープ》《プロテクトコード・トーカー》의 금지는 링크 소환 중심 덱의 전개 루트와, 상대의 방해로부터 전개를 지키는 수단에 영향을 줍니다. 에라타로 복귀하는 5장은 엄격한 조건이 붙어 있어 실제로 얼마나 채용될지는 앞으로의 연구에 달려 있습니다."
+          },
+          {
+            "heading": "정보 확인에 대해",
+            "body": "개정 내용은 공식 사이트가 12월 20일 21시에 공개한 리스트를 보도한 두 일본 정보 사이트(スターライト速報, 遊戯王の軌跡)와 대조해 두 사이트의 내용이 일치함을 확인했습니다. 마스터 듀얼과 러시 듀얼의 리미트 레귤레이션은 별도로 발표됩니다(러시 듀얼은 12월 24일 21시 공개 예정). 대회 참가 전에는 반드시 공식 사이트의 최신 리스트를 확인하세요."
+          }
+        ],
+        "metaComment": "범용 카드 3장의 금지로 테마에 상관없이 거의 모든 덱이 구축을 다시 봐야 하는 개정입니다. 에라타 복귀 카드는 조건이 까다롭지만, 조합에 따라 새로운 쓰임새가 나올 수도 있습니다.",
+        "seoKeywords": [
+          "유희왕",
+          "리미트 레귤레이션",
+          "2027년 1월",
+          "금지 제한",
+          "OCG",
+          "에라타"
+        ]
+      },
+      "es": {
+        "title": "Lista prohibida y limitada OCG del 1 de enero de 2027: Droll & Lock Bird, Protectcode Talker y 2 más prohibidas; Chaos Ruler y otras 4 vuelven con errata",
+        "excerpt": "La lista OCG vigente desde el viernes 1 de enero de 2027 se publicó el 20 de dic. a las 21:00 (hora de Japón). Droll & Lock Bird, 耀聖の波詩ディーナ, Cross-Sheep y Protectcode Talker pasan a Prohibidas, y cinco cartas, entre ellas Chaos Ruler, the Chaotic Magical Dragon, vuelven a Limitada con errata.",
+        "keyPoints": [
+          "Prohibidas: 耀聖の波詩ディーナ, Droll & Lock Bird, Cross-Sheep, Protectcode Talker",
+          "Nuevas Limitadas: 燿ける聖詩の獄神精, 無限と有限のアルス＝マグナ, 朽ちた祭儀要録, Heat Wave",
+          "De Prohibida a Limitada con errata: Chaos Ruler, the Chaotic Magical Dragon, Dandylion, Cyber-Stein, Fishborg Blaster, Level Eater",
+          "3 cartas pasan a Semilimitada y 4 a Ilimitada. Vigente desde el 1 de enero de 2027 (viernes)"
+        ],
+        "sections": [
+          {
+            "heading": "Prohibidas (4 cartas)",
+            "body": "耀聖の波詩ディーナ (Limitada → Prohibida), Droll & Lock Bird (Limitada → Prohibida), Cross-Sheep (Ilimitada → Prohibida) y Protectcode Talker (Ilimitada → Prohibida). Perder la hand trap genérica Droll & Lock Bird y las cartas de Enlace habituales Cross-Sheep y Protectcode Talker afecta a muchos mazos, no solo a un tema. (Las cartas sin nombre oficial en inglés confirmado aparecen en japonés)."
+          },
+          {
+            "heading": "Limitadas",
+            "body": "Pasan de Ilimitada a Limitada: 燿ける聖詩の獄神精, 無限と有限のアルス＝マグナ, 朽ちた祭儀要録 y Heat Wave. Junto con la prohibición de 耀聖の波詩ディーナ, las cartas de 耀聖 reciben restricciones por segunda lista seguida. Pasan de Prohibida a Limitada: Chaos Ruler, the Chaotic Magical Dragon, Dandylion, Cyber-Stein, Fishborg Blaster y Level Eater, todas con errata."
+          },
+          {
+            "heading": "Semilimitadas e Ilimitadas",
+            "body": "Limitada → Semilimitada: Phantom of Yubel, Premature Burial, One for One. Semilimitada → Ilimitada: Snake-Eyes Poplar, Superheavy Samurai Soulpiercer, Primeval Planet Perlereino, Pot of Extravagance. Premature Burial acababa de volver de Prohibida a Limitada en la lista de octubre de 2026 y se libera otra vez. Ninguna carta pasa nueva a Semilimitada."
+          },
+          {
+            "heading": "Las 5 cartas que vuelven con errata",
+            "body": "Desde el 1 de enero de 2027 estas cinco usan un texto nuevo. Según el texto citado por la prensa: Chaos Ruler solo admite materiales de LUZ u OSCURIDAD y sus efectos pasan a una vez por Duelo. El efecto en el Cementerio de Dandylion pasa a una vez por turno, y mientras sus Fichas estén en el campo solo puedes Invocar de Modo Especial monstruos de Nivel 5 o más. Cyber-Stein pasa a una vez por turno, y el monstruo de Fusión que invoca tiene sus efectos negados y se destierra si deja el campo. Fishborg Blaster exige que los demás materiales de Sincronía sean de AGUA, y mientras Level Eater esté boca arriba solo puedes Invocar de Modo Especial monstruos de Sincronía desde el Deck Extra. Las cartas con texto nuevo vienen en RARITY COLLECTION -CLIMAX SCENE EDITION- (27 de feb. de 2027), y las copias existentes se tratan con el texto nuevo. Consulta la base de datos oficial para el texto exacto."
+          },
+          {
+            "heading": "Impacto en el metajuego",
+            "body": "El cambio más fuerte es probablemente la prohibición de Droll & Lock Bird. Era el principal freno para los mazos que buscan mucho, así que habrá que llenar su hueco de hand traps con cartas como Ash Blossom & Joyous Spring. Sin Cross-Sheep ni Protectcode Talker cambian las rutas de combo de los mazos de Enlace y desaparece una forma común de proteger el combo. Las cinco cartas con errata vuelven con restricciones fuertes, así que su uso dependerá de lo que se pruebe en las próximas semanas."
+          },
+          {
+            "heading": "Cómo se verificó la lista",
+            "body": "Los cambios se contrastaron con dos sitios japoneses (Starlight Sokuhou y Yu-Gi-Oh no Kiseki) que informaron de la lista oficial publicada el 20 de dic. a las 21:00 (hora de Japón), y ambos coinciden. Master Duel y Rush Duel tienen listas aparte (Rush Duel se publica el 24 de dic. a las 21:00), igual que el TCG. Revisa siempre el sitio oficial antes de un torneo."
+          }
+        ],
+        "metaComment": "Con tres cartas genéricas prohibidas, casi todos los mazos tendrán que rehacer su construcción. Las cartas con errata vuelven con condiciones duras, pero con la combinación adecuada podrían encontrar un nuevo uso.",
+        "seoKeywords": [
+          "Yu-Gi-Oh",
+          "lista prohibida OCG",
+          "enero 2027",
+          "Droll & Lock Bird",
+          "Protectcode Talker",
+          "errata"
+        ]
+      }
+    },
+    "imageUrl": "/images/news/ocg-limit-regulation-2027-jan-forbidden-limited-list.png",
+    "imageCredit": "Card image: Konami (OCG Card Database)"
+  },
+  {
     "slug": "pride-and-soul-jan-2027-release-info",
     "publishedAt": "2026-12-20T11:00:00Z",
     "category": "product",
@@ -733,6 +986,10 @@
           {
             "heading": "発表後にやっておきたいこと",
             "body": "新しいリストが出たら、まず自分の使用デッキに関わるカードの区分変更を確認し、1月1日の適用前に代替案を用意しておくと、大会やランクマッチへの影響を抑えられます。また、規制緩和されたカードは需要が動く可能性があるため、焦って購入せず、情報が出そろってから検討しましょう。"
+          },
+          {
+            "heading": "追記：改訂内容が発表されました",
+            "body": "12月20日21時に改訂内容が公開されました。《ドロール＆ロックバード》など4枚の禁止、エラッタによる5枚の制限復帰などを別記事「2027年1月1日適用 OCGリミットレギュレーション発表」で整理しています。"
           }
         ],
         "metaComment": "環境に大きく影響するイベントですが、現時点で確かなのは「公開日程」だけです。内容が出たら、このサイトでも整理して追記します。",
@@ -764,6 +1021,10 @@
           {
             "heading": "What to do after the announcement",
             "body": "Once the list is out, check which of your deck's cards change status and prepare alternatives before January 1 to limit the impact on tournaments and ranked play. Cards that are relaxed may see demand shift, so avoid rushing purchases until the information settles."
+          },
+          {
+            "heading": "Update: the list is out",
+            "body": "The changes were published on Dec. 20 at 9 PM JST. Our follow-up article on the January 1, 2027 OCG Forbidden & Limited List covers the four new Forbidden cards, including Droll & Lock Bird, and the five cards returning with errata."
           }
         ],
         "metaComment": "This is a big event for the meta, but the only certain fact right now is the schedule. We will summarize the contents here once they are announced.",
@@ -795,6 +1056,10 @@
           {
             "heading": "公布后建议做的事",
             "body": "名单公布后，先确认自己所用卡组中卡片的限制变化，并在1月1日适用前准备好替代方案，以减少对比赛和排位的影响。被放宽的卡片可能出现需求变动，信息明朗之前请避免仓促购买。"
+          },
+          {
+            "heading": "追记：改动内容已公布",
+            "body": "改动内容已于12月20日21时公布。《ドロール＆ロックバード》等4张禁止、5张以勘误回归限制等内容，已整理在另一篇「2027年1月1日适用 OCG禁限卡表公布」文章中。"
           }
         ],
         "metaComment": "这对环境影响很大，但目前能确定的只有公布日程。内容公布后，本站会整理并补充。",
@@ -826,6 +1091,10 @@
           {
             "heading": "발표 후 해둘 일",
             "body": "새 리스트가 나오면 먼저 자신이 쓰는 덱의 카드 구분 변경을 확인하고, 1월 1일 적용 전에 대체안을 준비해 두면 대회나 랭크 매치에 미치는 영향을 줄일 수 있습니다. 완화된 카드는 수요가 움직일 수 있으니 정보가 모일 때까지 서두르지 마세요."
+          },
+          {
+            "heading": "추가: 개정 내용이 발표되었습니다",
+            "body": "12월 20일 21시에 개정 내용이 공개되었습니다. 《ドロール＆ロックバード》 등 4장의 금지와 에라타에 의한 5장의 제한 복귀 등은 별도 기사 「2027년 1월 1일 적용 OCG 리미트 레귤레이션 발표」에서 정리했습니다."
           }
         ],
         "metaComment": "환경에 큰 영향을 주는 이벤트지만 현재 확실한 것은 공개 일정뿐입니다. 내용이 나오면 이 사이트에서도 정리해 추가하겠습니다.",
@@ -857,6 +1126,10 @@
           {
             "heading": "Qué hacer tras el anuncio",
             "body": "Cuando salga la lista, comprueba qué cartas de tu mazo cambian de estado y prepara alternativas antes del 1 de enero para reducir el impacto en torneos y partidas clasificatorias. Las cartas liberadas pueden mover la demanda, así que evita comprar con prisa hasta que la información se asiente."
+          },
+          {
+            "heading": "Actualización: ya se publicó la lista",
+            "body": "Los cambios se publicaron el 20 de dic. a las 21:00 (hora de Japón). Nuestro artículo sobre la lista OCG del 1 de enero de 2027 resume las cuatro nuevas Prohibidas, entre ellas Droll & Lock Bird, y las cinco cartas que vuelven con errata."
           }
         ],
         "metaComment": "Es un evento de gran impacto para el meta, pero lo único seguro ahora es el calendario. Resumiremos el contenido aquí cuando se publique.",
@@ -870,7 +1143,8 @@
       }
     },
     "imageUrl": "/images/news/ocg-limit-regulation-2027-jan-announcement-schedule.png",
-    "imageCredit": "Card image: Konami (OCG Card Database)"
+    "imageCredit": "Card image: Konami (OCG Card Database)",
+    "updatedAt": "2026-12-21T00:00:00Z"
   },
   {
     "slug": "ocg-new-core-booster-meta-shift-2026",
@@ -885,7 +1159,7 @@
     "accentColor": "from-amber-500 to-orange-600",
     "imageUrl": "/images/news/ocg-booster.png",
     "imageCredit": "Card image: Konami (OCG Card Database)",
-    "featured": true,
+    "featured": false,
     "tags": [
       "OCG新弾",
       "環境考察",
