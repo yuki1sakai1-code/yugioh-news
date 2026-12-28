@@ -1,5 +1,832 @@
 [
   {
+    "slug": "pride-and-soul-new-cards-dec-22-28-2026",
+    "publishedAt": "2026-12-28T12:35:00Z",
+    "category": "ocg-news",
+    "sourceType": "kiseki",
+    "sourceName": "遊戯王の軌跡（公式Xの収録カード公開まとめ）",
+    "sourceUrl": "https://yu-gi-oh.xyz/%e6%96%b0%e3%82%ab%e3%83%bc%e3%83%89%e6%83%85%e5%a0%b1/%e3%80%8c%e9%9c%8a%e5%b0%8e%e5%a3%ab%e3%83%95%e3%82%a7%e3%82%a4%e3%83%81%e3%83%a3%e3%83%b3%e3%80%8d%e5%8a%b9%e6%9e%9c%e5%85%ac%e9%96%8b%ef%bc%9a%e9%99%a4%e5%a4%96%e7%b3%bb%e3%82%a2%e3%83%b3%e3%83%87/",
+    "aiRewritten": true,
+    "impactScore": 4,
+    "readingTimeMin": 5,
+    "accentColor": "from-amber-500 to-orange-600",
+    "featured": false,
+    "tags": [
+      "PRIDE AND SOUL",
+      "新規カード",
+      "リインゼルム",
+      "白鴉",
+      "セネト"
+    ],
+    "imageUrl": "/images/news/cards/23535.png",
+    "imageCredit": "Card image: Konami (OCG Card Database)",
+    "content": {
+      "jp": {
+        "title": "「PRIDE AND SOUL」新規カード続報｜12/22〜28公開の12枚の効果まとめ（リインゼルム・白鴉・セネト・異解△ほか）",
+        "excerpt": "2027年1月23日発売の「PRIDE AND SOUL」について、遊戯王OCG公式Xが12月22日から28日にかけて公開した新規カードを整理しました。攻撃力4200の儀式モンスターや、除外を軸にするアンデット族など、既存テーマの強化が中心です。",
+        "keyPoints": [
+          "「レイズ・ムーン」「異解△」「セネト」「白鴉」「リインゼルム」に各2枚の新規カード",
+          "単体カードは《ヒル・ドラ》と《霊道士フェイチャン》の2枚",
+          "《リインゼルム・ギャロルザキア》は攻撃力4200。儀式召喚時に相手のフィールド・墓地から2枚までデッキに戻す",
+          "発売は2027年1月23日（土）"
+        ],
+        "sections": [
+          {
+            "heading": "レイズ・ムーン（12/22）・異解△（12/23）",
+            "body": "《レイズ・ムーンの天 シエロ－ショーダウン》はランク7のXモンスター。お互いのバトルフェイズ開始時に、デッキの上と手札から合計2枚をX素材に加え、素材の組み合わせに応じて「攻撃力が倍」「相手が3000LPを失う」「攻撃力5000で5回攻撃」のいずれかを狙えます。通常魔法《レイズ・ムーンの瞬き》は、相手がモンスターの効果を使ったターンに、2ドローか、相手のカード1枚をデッキの下に戻して1ドローを選べます。ただし、発動したデュエル中はドロー以外でデッキからカードを手札に加えられません。《解カレシ異解△ノ門》はリンク3で、裏側で除外されたカードが40枚以上あると自分の「異解△」モンスターの攻撃力が3000上がります。永続魔法《異解△聖戦》は発動時にデッキの上から8枚を裏側で除外します。"
+          },
+          {
+            "heading": "セネト（12/24）・白鴉（12/25）",
+            "body": "《神解光器 タウセネト・アジャト》は「セネト」モンスターと通常モンスターカードを素材とする融合モンスター。相手がフィールドのモンスター効果を発動した時、同じ属性の「効果モンスター以外の融合モンスター」をEXデッキから出し、相手のモンスターを手札に戻します。通常魔法《光帰なる王選》は、手札の通常モンスターカードを見せると追加で相手のカード1枚を手札に戻せます。《白鴉の森の幻妖魔女》は、フィールド・墓地の素材を除外して出せる融合モンスター。墓地の「白鴉」モンスターかレベル7・8のモンスターを永続魔法扱いで置き、「罪宝」カードがあればそのまま特殊召喚できます。通常魔法《白鴉の森の幻妖》は「白鴉」モンスターをデッキ・墓地から特殊召喚しますが、そのターンは幻想魔族しかEXデッキから出せなくなります。"
+          },
+          {
+            "heading": "リインゼルム（12/26）",
+            "body": "《リインゼルム・ギャロルザキア》はレベル12・地属性・昆虫族の儀式モンスターで、攻撃力4200／守備力2200。儀式召喚すると相手のフィールド・墓地から2枚までをデッキに戻し、その中にドラゴン族がいれば、そのターン相手はドラゴン族の効果を発動できません。墓地へ送られた場合は自身をデッキに戻し、レベル8以下の「リインゼルム」儀式モンスターを手札・デッキから呼び出します。永続罠《無終なる竜の応酬》は、手札などからコストを払って相手のカード1枚を手札に戻すか、「リインゼルム」モンスターをサーチする効果。手札・デッキから墓地へ送られると、自身をフィールドに置けます。"
+          },
+          {
+            "heading": "ヒル・ドラ（12/27）・霊道士フェイチャン（12/28）",
+            "body": "《ヒル・ドラ》は《ドル・ドラ》を思わせるレベル5・風属性・ドラゴン族。両隣にモンスターがいるメインモンスターゾーンに、手札からは攻守0、墓地からは攻守3000で特殊召喚できます（それぞれデュエル中に1度）。《霊道士フェイチャン》はレベル6・闇属性・アンデット族。手札・デッキのアンデット族1体を除外でき、デッキ以外から自身が除外されると、墓地の他のアンデット族1体と一緒に特殊召喚されます。フィールドにいる間、自分はアンデット族しか特殊召喚できません。"
+          },
+          {
+            "heading": "情報の確認について",
+            "body": "カード名は公式Xの告知を引用した2つの情報サイト、効果は「遊戯王の軌跡」とYGOrganizationの掲載内容をもとに要約しています。《異解△聖戦》のドロー条件は両サイトの記載に食い違いがあるため、ここでは詳しく触れていません。正式なテキストは、発売時に公式カードデータベースで確認してください。"
+          }
+        ],
+        "metaComment": "汎用カードよりも、既存テーマを一段押し上げる強化が目立つ1週間でした。中でも《リインゼルム・ギャロルザキア》は、ドラゴン族デッキへの対策としても注目です。",
+        "seoKeywords": [
+          "遊戯王",
+          "PRIDE AND SOUL",
+          "プライドアンドソウル",
+          "リインゼルム・ギャロルザキア",
+          "霊道士フェイチャン",
+          "ヒル・ドラ",
+          "白鴉",
+          "新規カード"
+        ]
+      },
+      "en": {
+        "title": "PRIDE AND SOUL: All 12 New Cards Revealed Dec. 22–28 (Reindsurm, Winter Raven, Zenet, Trirealm Rift and More)",
+        "excerpt": "A roundup of the new cards the official OCG X account revealed from Dec. 22 to 28 for PRIDE AND SOUL, out in Japan on January 23, 2027. Most of them support existing themes, led by a 4200 ATK Ritual Monster.",
+        "keyPoints": [
+          "2 new cards each for レイズ・ムーン, Trirealm Rift, Zenet, Winter Raven and Reindsurm",
+          "2 standalone cards: ヒル・ドラ and 霊道士フェイチャン",
+          "The new Level 12 Reindsurm has 4200 ATK and shuffles up to 2 opposing cards into the Deck when Ritual Summoned",
+          "Japanese release: Saturday, January 23, 2027"
+        ],
+        "sections": [
+          {
+            "heading": "レイズ・ムーン (Dec. 22) and Trirealm Rift (Dec. 23)",
+            "body": "レイズ・ムーンの天 シエロ－ショーダウン is a Rank 7 Xyz Monster. At the start of either Battle Phase it attaches 2 cards in total from the top of your Deck and/or your hand, then can detach a set of materials for one of three payoffs: double its ATK, make the opponent lose 3000 LP, or become 5000 ATK with 5 attacks. The Normal Spell レイズ・ムーンの瞬き works on a turn the opponent has activated a monster effect: draw 2, or put 1 opposing card on the bottom of the Deck and draw 1. The cost is that you cannot add cards from Deck to hand except by drawing for that Duel. 解カレシ異解△ノ門 is a Link-3 that gives your Trirealm Rift monsters 3000 ATK while 40 or more cards are banished face-down. The Continuous Spell 異解△聖戦 banishes the top 8 cards of your Deck face-down on activation."
+          },
+          {
+            "heading": "Zenet (Dec. 24) and Winter Raven (Dec. 25)",
+            "body": "神解光器 タウセネト・アジャト is a Fusion Monster made with a Zenet monster and a Normal Monster Card. When the opponent activates a monster effect on the field, it brings out a non-Effect Fusion Monster of the same Attribute from the Extra Deck and returns that opposing monster to the hand. The Normal Spell 光帰なる王選 can bounce an additional opposing card if you reveal a Normal Monster Card from your hand. 白鴉の森の幻妖魔女 is a Fusion Monster you can summon by banishing materials from the field or GY. It places a Winter Raven or Level 7/8 monster from your GY as a Continuous Spell, and can Special Summon it right away if you control a Sinful Spoils card. The Normal Spell 白鴉の森の幻妖 summons a Winter Raven monster from Deck or GY, but locks you into Illusion monsters from the Extra Deck for that turn."
+          },
+          {
+            "heading": "Reindsurm (Dec. 26)",
+            "body": "リインゼルム・ギャロルザキア is a Level 12 EARTH Insect Ritual Monster with 4200 ATK and 2200 DEF. When Ritual Summoned, it shuffles up to 2 cards from the opponent's field and/or GY into the Deck, and if a Dragon was among them, the opponent cannot activate Dragon monsters' effects that turn. When sent to the GY, it returns to the Deck to bring out a Level 8 or lower Reindsurm Ritual Monster from your hand or Deck. The Continuous Trap 無終なる竜の応酬 pays a cost to either bounce 1 opposing card or search a Reindsurm monster, and places itself on the field if sent from the hand or Deck to the GY."
+          },
+          {
+            "heading": "ヒル・ドラ (Dec. 27) and 霊道士フェイチャン (Dec. 28)",
+            "body": "ヒル・ドラ is a Level 5 WIND Dragon whose name recalls Twin-Headed Behemoth (ドル・ドラ). It can be Special Summoned to a Main Monster Zone with monsters on both sides, from the hand with 0 ATK/DEF or from the GY with 3000 ATK/DEF, each once per Duel. 霊道士フェイチャン is a Level 6 DARK Zombie that banishes a Zombie from your hand or Deck. If it is itself banished from anywhere except the Deck, it returns together with another Zombie from your GY. While it is on the field you can only Special Summon Zombies."
+          },
+          {
+            "heading": "About names and sources",
+            "body": "These cards have no confirmed official English names, so individual cards are shown in Japanese. Card names come from the official X posts as quoted by two Japanese news sites, and the effects are summarized from Yu-Gi-Oh no Kiseki and YGOrganization. The two sites describe the draw condition of 異解△聖戦 differently, so we left it out. Check the official card database for the final text at release."
+          }
+        ],
+        "metaComment": "This week was about lifting existing themes rather than new staples. The 4200 ATK Reindsurm stands out, and it doubles as an answer to Dragon decks.",
+        "seoKeywords": [
+          "Yu-Gi-Oh",
+          "PRIDE AND SOUL",
+          "PASO",
+          "Reindsurm",
+          "Winter Raven",
+          "Zenet",
+          "Trirealm Rift",
+          "OCG new cards"
+        ]
+      },
+      "ch": {
+        "title": "「PRIDE AND SOUL」新卡续报｜12月22日至28日公开的12张效果整理（リインゼルム、白鴉、セネト、異解△等）",
+        "excerpt": "整理了游戏王OCG官方X在12月22日至28日期间公开的「PRIDE AND SOUL」（2027年1月23日发售）新卡。以强化既有主题为主，其中包括攻击力4200的仪式怪兽。",
+        "keyPoints": [
+          "「レイズ・ムーン」「異解△」「セネト」「白鴉」「リインゼルム」各有2张新卡",
+          "单卡为《ヒル・ドラ》与《霊道士フェイチャン》2张",
+          "《リインゼルム・ギャロルザキア》攻击力4200，仪式召唤时可将对方场上・墓地最多2张卡洗回卡组",
+          "日本发售日：2027年1月23日（周六）"
+        ],
+        "sections": [
+          {
+            "heading": "レイズ・ムーン（12/22）・異解△（12/23）",
+            "body": "《レイズ・ムーンの天 シエロ－ショーダウン》是7阶超量怪兽。双方战斗阶段开始时，从卡组最上方与手牌合计将2张卡作为超量素材，再依素材组合选择「攻击力翻倍」「对方失去3000基本分」「攻击力变为5000并可攻击5次」。通常魔法《レイズ・ムーンの瞬き》在对方发动过怪兽效果的回合，可抽2张，或将对方1张卡放回卡组最下方并抽1张；代价是该决斗中不能以抽卡以外的方式从卡组将卡加入手牌。《解カレシ異解△ノ門》是连接3，里侧除外的卡达到40张以上时，己方「異解△」怪兽攻击力上升3000。永续魔法《異解△聖戦》发动时将卡组最上方8张里侧除外。"
+          },
+          {
+            "heading": "セネト（12/24）・白鴉（12/25）",
+            "body": "《神解光器 タウセネト・アジャト》是以「セネト」怪兽与通常怪兽卡为素材的融合怪兽。对方发动场上怪兽的效果时，可从额外卡组特殊召唤1只相同属性的非效果融合怪兽，并将那只对方怪兽弹回手牌。通常魔法《光帰なる王選》若展示手牌中的通常怪兽卡，可再弹回对方1张卡。《白鴉の森の幻妖魔女》可除外场上・墓地的素材特殊召唤，将墓地的「白鴉」怪兽或7・8星怪兽当作永续魔法放置，若己方场上有「罪宝」卡则可直接特殊召唤。通常魔法《白鴉の森の幻妖》从卡组・墓地特殊召唤「白鴉」怪兽，但该回合只能从额外卡组特殊召唤幻想魔族。"
+          },
+          {
+            "heading": "リインゼルム（12/26）",
+            "body": "《リインゼルム・ギャロルザキア》是12星・地属性・昆虫族仪式怪兽，攻击力4200／守备力2200。仪式召唤时将对方场上・墓地最多2张卡洗回卡组，若其中有龙族，该回合对方不能发动龙族怪兽的效果。送入墓地时将自身洗回卡组，从手牌・卡组召出8星以下的「リインゼルム」仪式怪兽。永续陷阱《無終なる竜の応酬》支付代价后，可将对方1张卡弹回手牌，或检索「リインゼルム」怪兽；从手牌・卡组送入墓地时可将自身放置到场上。"
+          },
+          {
+            "heading": "ヒル・ドラ（12/27）・霊道士フェイチャン（12/28）",
+            "body": "《ヒル・ドラ》是令人联想到《ドル・ドラ》的5星・风属性・龙族怪兽。可特殊召唤到两侧都有怪兽的主要怪兽区：从手牌召唤时攻守为0，从墓地召唤时攻守为3000（各为决斗中1次）。《霊道士フェイチャン》是6星・暗属性・不死族，可除外手牌・卡组的1只不死族；自身从卡组以外被除外时，与墓地另1只不死族一同特殊召唤。在场期间自己只能特殊召唤不死族。"
+          },
+          {
+            "heading": "关于信息核实",
+            "body": "卡名依据两家日本信息网站引用的官方X公告，效果根据「遊戯王の軌跡」与YGOrganization的内容概括，卡名以日文原名标示。《異解△聖戦》的抽卡条件在两站记载不一致，因此本文未详述。正式文本请于发售时在官方卡片数据库确认。"
+          }
+        ],
+        "metaComment": "本周以提升既有主题的强化为主，而非通用卡。《リインゼルム・ギャロルザキア》同时也是对付龙族卡组的手段，值得关注。",
+        "seoKeywords": [
+          "游戏王",
+          "PRIDE AND SOUL",
+          "OCG新卡",
+          "リインゼルム",
+          "白鴉",
+          "セネト"
+        ]
+      },
+      "kr": {
+        "title": "「PRIDE AND SOUL」 신규 카드 속보｜12/22~28 공개 12장 효과 정리 (リインゼルム・白鴉・セネト・異解△ 등)",
+        "excerpt": "2027년 1월 23일 발매되는 「PRIDE AND SOUL」에 대해, 유희왕 OCG 공식 X가 12월 22일부터 28일까지 공개한 신규 카드를 정리했습니다. 공격력 4200의 의식 몬스터를 비롯해 기존 테마 강화가 중심입니다.",
+        "keyPoints": [
+          "「レイズ・ムーン」「異解△」「セネト」「白鴉」「リインゼルム」에 각 2장의 신규 카드",
+          "단일 카드는 《ヒル・ドラ》와 《霊道士フェイチャン》 2장",
+          "《リインゼルム・ギャロルザキア》는 공격력 4200. 의식 소환 시 상대 필드・묘지에서 2장까지 덱으로 되돌림",
+          "일본 발매일: 2027년 1월 23일(토)"
+        ],
+        "sections": [
+          {
+            "heading": "レイズ・ムーン(12/22)・異解△(12/23)",
+            "body": "《レイズ・ムーンの天 シエロ－ショーダウン》은 랭크 7 엑시즈 몬스터입니다. 서로의 배틀 페이즈 개시시에 덱 위와 패에서 합계 2장을 소재로 더하고, 소재 조합에 따라 「공격력 2배」「상대가 3000 LP를 잃음」「공격력 5000으로 5회 공격」 중 하나를 노릴 수 있습니다. 일반 마법 《レイズ・ムーンの瞬き》는 상대가 몬스터 효과를 발동한 턴에 2장 드로우하거나, 상대 카드 1장을 덱 맨 아래로 되돌리고 1장 드로우합니다. 대신 그 듀얼 중에는 드로우 이외의 방법으로 덱에서 카드를 패에 넣을 수 없습니다. 《解カレシ異解△ノ門》은 링크 3으로, 뒷면 제외된 카드가 40장 이상이면 자신의 「異解△」 몬스터의 공격력이 3000 올라갑니다. 지속 마법 《異解△聖戦》은 발동시 덱 위에서 8장을 뒷면으로 제외합니다."
+          },
+          {
+            "heading": "セネト(12/24)・白鴉(12/25)",
+            "body": "《神解光器 タウセネト・アジャト》는 「セネト」 몬스터와 일반 몬스터 카드를 소재로 하는 융합 몬스터입니다. 상대가 필드의 몬스터 효과를 발동했을 때, 같은 속성의 효과 몬스터 이외의 융합 몬스터를 엑스트라 덱에서 특수 소환하고 그 상대 몬스터를 패로 되돌립니다. 일반 마법 《光帰なる王選》은 패의 일반 몬스터 카드를 보여주면 상대 카드 1장을 추가로 패로 되돌릴 수 있습니다. 《白鴉の森の幻妖魔女》는 필드・묘지의 소재를 제외하고 낼 수 있는 융합 몬스터로, 묘지의 「白鴉」 몬스터나 레벨 7・8 몬스터를 지속 마법으로 놓고, 「罪宝」 카드가 있으면 바로 특수 소환할 수 있습니다. 일반 마법 《白鴉の森の幻妖》는 덱・묘지에서 「白鴉」 몬스터를 특수 소환하지만, 그 턴에는 엑스트라 덱에서 환상마족만 특수 소환할 수 있습니다."
+          },
+          {
+            "heading": "リインゼルム(12/26)",
+            "body": "《リインゼルム・ギャロルザキア》는 레벨 12・땅 속성・곤충족 의식 몬스터로 공격력 4200/수비력 2200입니다. 의식 소환하면 상대 필드・묘지에서 2장까지 덱으로 되돌리고, 그중 드래곤족이 있으면 그 턴에 상대는 드래곤족 몬스터의 효과를 발동할 수 없습니다. 묘지로 보내지면 자신을 덱으로 되돌리고 레벨 8 이하의 「リインゼルム」 의식 몬스터를 패・덱에서 불러냅니다. 지속 함정 《無終なる竜の応酬》는 코스트를 내고 상대 카드 1장을 패로 되돌리거나 「リインゼルム」 몬스터를 서치하며, 패・덱에서 묘지로 보내지면 자신을 필드에 놓을 수 있습니다."
+          },
+          {
+            "heading": "ヒル・ドラ(12/27)・霊道士フェイチャン(12/28)",
+            "body": "《ヒル・ドラ》는 《ドル・ドラ》를 떠올리게 하는 레벨 5・바람 속성・드래곤족입니다. 양옆에 몬스터가 있는 메인 몬스터 존에 패에서는 공수 0, 묘지에서는 공수 3000으로 특수 소환할 수 있습니다(각각 듀얼 중 1번). 《霊道士フェイチャン》은 레벨 6・어둠 속성・언데드족으로, 패・덱의 언데드족 1장을 제외할 수 있고, 덱 이외에서 자신이 제외되면 묘지의 다른 언데드족 1장과 함께 특수 소환됩니다. 필드에 있는 동안 자신은 언데드족만 특수 소환할 수 있습니다."
+          },
+          {
+            "heading": "정보 확인에 대해",
+            "body": "카드명은 공식 X 공지를 인용한 두 일본 정보 사이트, 효과는 「遊戯王の軌跡」와 YGOrganization의 내용을 바탕으로 요약했으며 카드명은 일본어 원명으로 표기했습니다. 《異解△聖戦》의 드로우 조건은 두 사이트의 기재가 달라 자세히 다루지 않았습니다. 정식 텍스트는 발매 시 공식 카드 데이터베이스에서 확인하세요."
+          }
+        ],
+        "metaComment": "범용 카드보다 기존 테마를 한 단계 끌어올리는 강화가 눈에 띄는 한 주였습니다. 《リインゼルム・ギャロルザキア》는 드래곤족 덱 대책으로도 주목할 만합니다.",
+        "seoKeywords": [
+          "유희왕",
+          "PRIDE AND SOUL",
+          "OCG 신규 카드",
+          "リインゼルム",
+          "白鴉",
+          "セネト"
+        ]
+      },
+      "es": {
+        "title": "PRIDE AND SOUL: las 12 cartas nuevas reveladas del 22 al 28 de diciembre (Reindsurm, Winter Raven, Zenet, Trirealm Rift y más)",
+        "excerpt": "Resumen de las cartas nuevas que la cuenta oficial de X del OCG mostró del 22 al 28 de diciembre para PRIDE AND SOUL, a la venta en Japón el 23 de enero de 2027. Casi todas refuerzan temas existentes, con un monstruo de Ritual de 4200 ATK a la cabeza.",
+        "keyPoints": [
+          "2 cartas nuevas para cada tema: レイズ・ムーン, Trirealm Rift, Zenet, Winter Raven y Reindsurm",
+          "2 cartas independientes: ヒル・ドラ y 霊道士フェイチャン",
+          "El nuevo Reindsurm de Nivel 12 tiene 4200 ATK y baraja hasta 2 cartas rivales al Deck al ser Invocado por Ritual",
+          "Lanzamiento en Japón: sábado 23 de enero de 2027"
+        ],
+        "sections": [
+          {
+            "heading": "レイズ・ムーン (22 dic.) y Trirealm Rift (23 dic.)",
+            "body": "レイズ・ムーンの天 シエロ－ショーダウン es un monstruo Xyz de Rango 7. Al inicio de la Battle Phase de cualquier jugador acopla 2 cartas en total de la parte superior del Deck y/o la mano, y según los materiales que retire puede duplicar su ATK, hacer que el rival pierda 3000 LP o pasar a 5000 ATK con 5 ataques. La Mágica Normal レイズ・ムーンの瞬き funciona en un turno en que el rival haya activado un efecto de monstruo: roba 2, o devuelve 1 carta rival al fondo del Deck y roba 1. A cambio, en ese Duelo no puedes añadir cartas del Deck a la mano salvo robando. 解カレシ異解△ノ門 es un Enlace-3 que da 3000 ATK a tus monstruos Trirealm Rift si hay 40 o más cartas desterradas boca abajo. La Mágica Continua 異解△聖戦 destierra boca abajo las 8 cartas superiores de tu Deck al activarse."
+          },
+          {
+            "heading": "Zenet (24 dic.) y Winter Raven (25 dic.)",
+            "body": "神解光器 タウセネト・アジャト es un monstruo de Fusión que usa un monstruo Zenet y una Carta de Monstruo Normal. Cuando el rival activa un efecto de monstruo en el campo, trae del Deck Extra un monstruo de Fusión sin efecto del mismo Atributo y devuelve ese monstruo rival a la mano. La Mágica Normal 光帰なる王選 puede devolver otra carta rival si muestras una Carta de Monstruo Normal de tu mano. 白鴉の森の幻妖魔女 es una Fusión que se puede Invocar desterrando materiales del campo o Cementerio: coloca como Mágica Continua un monstruo Winter Raven o de Nivel 7/8 de tu Cementerio, y puede Invocarlo de inmediato si controlas una carta Sinful Spoils. La Mágica Normal 白鴉の森の幻妖 Invoca un monstruo Winter Raven desde el Deck o Cementerio, pero ese turno solo podrás Invocar monstruos Ilusión desde el Deck Extra."
+          },
+          {
+            "heading": "Reindsurm (26 dic.)",
+            "body": "リインゼルム・ギャロルザキア es un monstruo de Ritual Insecto de TIERRA, Nivel 12, con 4200 ATK y 2200 DEF. Al ser Invocado por Ritual baraja al Deck hasta 2 cartas del campo y/o Cementerio rival, y si había un Dragón entre ellas, el rival no puede activar efectos de monstruos Dragón ese turno. Si va al Cementerio, vuelve al Deck y trae de tu mano o Deck un monstruo de Ritual Reindsurm de Nivel 8 o menor. La Trampa Continua 無終なる竜の応酬 paga un coste para devolver 1 carta rival a la mano o buscar un monstruo Reindsurm, y se coloca en el campo si va de la mano o el Deck al Cementerio."
+          },
+          {
+            "heading": "ヒル・ドラ (27 dic.) y 霊道士フェイチャン (28 dic.)",
+            "body": "ヒル・ドラ es un Dragón de VIENTO de Nivel 5 cuyo nombre recuerda a ドル・ドラ (Twin-Headed Behemoth). Se puede Invocar de Modo Especial a una Zona de Monstruos Principal con monstruos a ambos lados: desde la mano con 0 ATK/DEF o desde el Cementerio con 3000 ATK/DEF, cada opción una vez por Duelo. 霊道士フェイチャン es un Zombi de OSCURIDAD de Nivel 6 que destierra un Zombi de tu mano o Deck. Si él mismo es desterrado desde un lugar que no sea el Deck, vuelve junto a otro Zombi de tu Cementerio. Mientras esté en el campo solo puedes Invocar de Modo Especial Zombis."
+          },
+          {
+            "heading": "Sobre los nombres y las fuentes",
+            "body": "Estas cartas no tienen nombre oficial en inglés confirmado, así que aparecen en japonés. Los nombres proceden de los avisos oficiales en X citados por dos sitios japoneses, y los efectos se resumen a partir de Yu-Gi-Oh no Kiseki y YGOrganization. Ambos sitios describen de forma distinta la condición de robo de 異解△聖戦, por lo que no la detallamos. Consulta el texto final en la base de datos oficial cuando salga el producto."
+          }
+        ],
+        "metaComment": "Ha sido una semana de refuerzos para temas existentes más que de cartas genéricas. Destaca el Reindsurm de 4200 ATK, que además sirve contra los mazos de Dragones.",
+        "seoKeywords": [
+          "Yu-Gi-Oh",
+          "PRIDE AND SOUL",
+          "PASO",
+          "Reindsurm",
+          "Winter Raven",
+          "cartas nuevas OCG"
+        ]
+      }
+    },
+    "cards": [
+      {
+        "name": "レイズ・ムーンの帳 シエロ",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=23543&request_locale=ja",
+        "image": "/images/news/cards/23543.png"
+      },
+      {
+        "name": "虚ノ異解△ゲヘナ",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=23554&request_locale=ja",
+        "image": "/images/news/cards/23554.png"
+      },
+      {
+        "name": "タウセネト・アジャト",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=23535&request_locale=ja",
+        "image": "/images/news/cards/23535.png"
+      },
+      {
+        "name": "白鴉の森の女主人ディアベルゼ",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=23845&request_locale=ja"
+      },
+      {
+        "name": "リインゼルム・ギガロヴェンドラ",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=23838&request_locale=ja"
+      },
+      {
+        "name": "ドル・ドラ",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=5030&request_locale=ja",
+        "image": "/images/news/cards/5030.png"
+      }
+    ],
+    "officialLinks": [
+      {
+        "url": "https://www.yugioh-card.com/japan/products/paso/",
+        "label": {
+          "jp": "「PRIDE AND SOUL」公式商品ページ",
+          "en": "PRIDE AND SOUL official product page (Japanese)",
+          "ch": "「PRIDE AND SOUL」官方商品页面（日文）",
+          "kr": "「PRIDE AND SOUL」 공식 상품 페이지(일본어)",
+          "es": "Página oficial de PRIDE AND SOUL (japonés)"
+        }
+      },
+      {
+        "url": "https://www.db.yugioh-card.com/yugiohdb/?request_locale=ja",
+        "label": {
+          "jp": "遊戯王OCG 公式カードデータベース",
+          "en": "Official OCG card database (Japanese)",
+          "ch": "游戏王OCG官方卡片数据库（日文）",
+          "kr": "유희왕 OCG 공식 카드 데이터베이스(일본어)",
+          "es": "Base de datos oficial del OCG (japonés)"
+        }
+      }
+    ],
+    "cardsNote": {
+      "jp": "今回の新規カードは、確認時点で公式カードデータベースに画像がありません。ここでは同じテーマの既存カードや、名前の似た《ドル・ドラ》を紹介します。",
+      "en": "The new cards had no images in the official database when we checked, so these are existing cards from the same themes, plus the similarly named ドル・ドラ.",
+      "ch": "确认时官方卡片数据库尚无本次新卡的图片，因此这里介绍同主题的既有卡，以及名称相近的《ドル・ドラ》。",
+      "kr": "확인 시점에 이번 신규 카드는 공식 데이터베이스에 이미지가 없어, 같은 테마의 기존 카드와 이름이 비슷한 《ドル・ドラ》를 소개합니다.",
+      "es": "Al consultarla, la base de datos oficial aún no tenía imágenes de las cartas nuevas, así que mostramos cartas existentes de los mismos temas y ドル・ドラ, de nombre parecido."
+    }
+  },
+  {
+    "slug": "master-duel-limit-regulation-2027-jan-8",
+    "publishedAt": "2026-12-28T12:25:00Z",
+    "category": "banlist",
+    "sourceType": "editorial",
+    "sourceName": "YGOrganization（12/25の公式予告の報道）",
+    "sourceUrl": "https://ygorganization.com/master-duel-fl-update-and-new-accessory",
+    "aiRewritten": true,
+    "impactScore": 4,
+    "readingTimeMin": 3,
+    "accentColor": "from-rose-500 to-red-600",
+    "featured": false,
+    "tags": [
+      "マスターデュエル",
+      "リミットレギュレーション",
+      "2027年1月",
+      "プロテクトコード・トーカー",
+      "VS"
+    ],
+    "imageUrl": "/images/news/cards/18727.png",
+    "imageCredit": "Card image: Konami (OCG Card Database)",
+    "content": {
+      "jp": {
+        "title": "【マスターデュエル】2027年1月8日リミットレギュレーション｜プロテクトコード・トーカー禁止、VSラゼンら4枚が無制限に",
+        "excerpt": "マスターデュエルの次回リミットレギュレーションが12月25日に予告されました。適用は2027年1月8日(金)。禁止になるのは《プロテクトコード・トーカー》の1枚だけで、《VSラゼン》など4枚が無制限になります。",
+        "keyPoints": [
+          "禁止：《プロテクトコード・トーカー》",
+          "無制限へ緩和：《VSラゼン》《魔を刻むデモンスミス》《絢嵐たるエルダム》《Stake Your Soul!》",
+          "適用日は2027年1月8日(金)。OCGの1月1日改訂とは別のリスト"
+        ],
+        "sections": [
+          {
+            "heading": "禁止は《プロテクトコード・トーカー》のみ",
+            "body": "OCGでは2027年1月1日から《プロテクトコード・トーカー》が禁止になりますが、マスターデュエルも1週間遅れで同じ判断になりました。一方、OCGで同時に禁止となる《ドロール＆ロックバード》《クロシープ》《耀聖の波詩ディーナ》は、今回の変更には含まれていません。紙と同じ感覚で構築すると食い違うので注意しましょう。"
+          },
+          {
+            "heading": "無制限になる4枚",
+            "body": "《VSラゼン》《魔を刻むデモンスミス》《絢嵐たるエルダム》《Stake Your Soul!》が無制限になります。《VSラゼン》と《Stake Your Soul!》はどちらも「VS」デッキのカードで、同じテーマから2枚が同時に緩和される形です。「デモンスミス」と「絢嵐」も、1枚ずつ採用枚数を増やせるようになります。"
+          },
+          {
+            "heading": "プレイヤーがやっておきたいこと",
+            "body": "採用枚数が減ったカードは、適用後から2月1日9時59分(日本時間)まで、分解時にもらえるポイントが増えると報じられています。《プロテクトコード・トーカー》を分解するなら、適用を待ってからが得です。ランク戦で使っているデッキにこのカードが入っている場合は、1月8日までに代わりのリンクモンスターを決めておきましょう。"
+          },
+          {
+            "heading": "情報の確認について",
+            "body": "変更内容は、公式の予告を報じた「遊戯王の軌跡」とYGOrganizationの記載が一致していることを確認しています。変更の方針と理由はアプリ内のお知らせで公開されているので、あわせて確認してください。"
+          }
+        ],
+        "metaComment": "規制は1枚だけと小規模ですが、「VS」には大きな追い風です。適用直後のランク戦では使用者が増えそうです。",
+        "seoKeywords": [
+          "遊戯王",
+          "マスターデュエル",
+          "リミットレギュレーション",
+          "2027年1月8日",
+          "禁止制限",
+          "プロテクトコード・トーカー",
+          "VSラゼン"
+        ]
+      },
+      "en": {
+        "title": "Master Duel Forbidden & Limited List for January 8, 2027: Protectcode Talker Forbidden, Vanquish Soul Razen and 3 More Unlimited",
+        "excerpt": "Master Duel's next list was announced on Dec. 25 and takes effect on Friday, January 8, 2027. Protectcode Talker is the only card hit, while Vanquish Soul Razen and three others become Unlimited.",
+        "keyPoints": [
+          "Forbidden: Protectcode Talker",
+          "Now Unlimited: Vanquish Soul Razen, Fiendsmith Engraver, Radiant Typhoon Eldam, Stake your Soul!",
+          "Effective January 8, 2027. This list is separate from the January 1 OCG list"
+        ],
+        "sections": [
+          {
+            "heading": "Only Protectcode Talker is Forbidden",
+            "body": "Protectcode Talker becomes Forbidden in the OCG on January 1, 2027, and Master Duel follows a week later. Droll & Lock Bird, Cross-Sheep and 耀聖の波詩ディーナ, which the OCG is forbidding at the same time, are not part of this update. Keep that in mind if you play both formats."
+          },
+          {
+            "heading": "The 4 cards going Unlimited",
+            "body": "Vanquish Soul Razen, Fiendsmith Engraver, Radiant Typhoon Eldam and Stake your Soul! all become Unlimited. Razen and Stake your Soul! are both Vanquish Soul cards, so that theme gets two cards back at once. Fiendsmith and Radiant Typhoon decks can each run more copies of one key card."
+          },
+          {
+            "heading": "What to do before the change",
+            "body": "Cards whose allowed copies go down reportedly give extra points when dismantled, from the day the list applies until February 1, 09:59 JST. If you plan to dismantle Protectcode Talker, wait until the list is live. If your ranked deck uses it, pick a replacement Link Monster before January 8."
+          },
+          {
+            "heading": "How this was checked",
+            "body": "The changes match in two reports of the official notice, from Yu-Gi-Oh no Kiseki and YGOrganization. Konami explains its reasoning in the in-app notice, so check that as well."
+          }
+        ],
+        "metaComment": "It is a small update with a single hit, but a clear boost for Vanquish Soul. Expect to see more of it on the ladder right after January 8.",
+        "seoKeywords": [
+          "Yu-Gi-Oh",
+          "Master Duel",
+          "banlist",
+          "January 8 2027",
+          "Protectcode Talker",
+          "Vanquish Soul",
+          "Fiendsmith"
+        ]
+      },
+      "ch": {
+        "title": "【Master Duel】2027年1月8日禁限卡表｜《プロテクトコード・トーカー》禁止，《VSラゼン》等4张解除限制",
+        "excerpt": "Master Duel下次禁限卡表已于12月25日预告，自2027年1月8日（周五）起适用。被禁止的只有《プロテクトコード・トーカー》1张，《VSラゼン》等4张变为无限制。",
+        "keyPoints": [
+          "禁止：《プロテクトコード・トーカー》",
+          "变为无限制：《VSラゼン》《魔を刻むデモンスミス》《絢嵐たるエルダム》《Stake Your Soul!》",
+          "2027年1月8日（周五）起适用，与OCG的1月1日卡表不同"
+        ],
+        "sections": [
+          {
+            "heading": "仅《プロテクトコード・トーカー》被禁止",
+            "body": "OCG自2027年1月1日起禁止《プロテクトコード・トーカー》，Master Duel也在一周后作出相同调整。不过OCG同时禁止的《ドロール＆ロックバード》《クロシープ》《耀聖の波詩ディーナ》并不在本次变更之内，同时游玩两边的玩家请留意差异。"
+          },
+          {
+            "heading": "变为无限制的4张",
+            "body": "《VSラゼン》《魔を刻むデモンスミス》《絢嵐たるエルダム》《Stake Your Soul!》变为无限制。其中《VSラゼン》与《Stake Your Soul!》同属「VS」卡组，等于同一主题一次放宽2张。「デモンスミス」与「絢嵐」也各有1张可以增加投入数量。"
+          },
+          {
+            "heading": "适用前可以做的准备",
+            "body": "据报道，可投入数量减少的卡，自适用起至2月1日9时59分（日本时间）分解时可获得更多点数。若打算分解《プロテクトコード・トーカー》，建议等适用之后再进行。如果排位卡组中使用了这张卡，请在1月8日前选好替代的连接怪兽。"
+          },
+          {
+            "heading": "关于信息核实",
+            "body": "变更内容已与报道官方预告的「遊戯王の軌跡」和YGOrganization对照，两者一致。调整方针与理由刊载于游戏内公告，请一并确认。卡名以日文原名标示。"
+          }
+        ],
+        "metaComment": "只规制1张，幅度不大，但对「VS」是明显的利好。适用后不久排位赛中使用者可能会增加。",
+        "seoKeywords": [
+          "游戏王",
+          "Master Duel",
+          "禁限卡表",
+          "2027年1月8日",
+          "プロテクトコード・トーカー",
+          "VS"
+        ]
+      },
+      "kr": {
+        "title": "【마스터 듀얼】2027년 1월 8일 리미트 레귤레이션｜《プロテクトコード・トーカー》 금지, 《VSラゼン》 등 4장 무제한",
+        "excerpt": "마스터 듀얼의 다음 리미트 레귤레이션이 12월 25일에 예고되었습니다. 적용일은 2027년 1월 8일(금)입니다. 금지되는 카드는 《プロテクトコード・トーカー》 1장뿐이고, 《VSラゼン》 등 4장이 무제한이 됩니다.",
+        "keyPoints": [
+          "금지: 《プロテクトコード・トーカー》",
+          "무제한으로 완화: 《VSラゼン》《魔を刻むデモンスミス》《絢嵐たるエルダム》《Stake Your Soul!》",
+          "2027년 1월 8일(금)부터 적용. OCG의 1월 1일 개정과는 별도의 리스트"
+        ],
+        "sections": [
+          {
+            "heading": "금지는 《プロテクトコード・トーカー》뿐",
+            "body": "OCG에서는 2027년 1월 1일부터 《プロテクトコード・トーカー》가 금지되며, 마스터 듀얼도 일주일 뒤 같은 조치를 취합니다. 반면 OCG에서 함께 금지되는 《ドロール＆ロックバード》《クロシープ》《耀聖の波詩ディーナ》는 이번 변경에 포함되지 않았습니다. 양쪽을 모두 즐기는 분은 차이에 주의하세요."
+          },
+          {
+            "heading": "무제한이 되는 4장",
+            "body": "《VSラゼン》《魔を刻むデモンスミス》《絢嵐たるエルダム》《Stake Your Soul!》가 무제한이 됩니다. 《VSラゼン》과 《Stake Your Soul!》는 모두 「VS」 덱의 카드로, 한 테마에서 2장이 동시에 완화되는 셈입니다. 「デモンスミス」와 「絢嵐」도 각각 1장씩 채용 매수를 늘릴 수 있게 됩니다."
+          },
+          {
+            "heading": "적용 전에 해 둘 일",
+            "body": "투입 가능 매수가 줄어든 카드는 적용 후부터 2월 1일 9시 59분(일본 시간)까지 분해 시 받는 포인트가 늘어난다고 보도되었습니다. 《プロテクトコード・トーカー》를 분해할 생각이라면 적용 이후가 이득입니다. 랭크전 덱에 이 카드를 쓰고 있다면 1월 8일 전에 대체할 링크 몬스터를 정해 두세요."
+          },
+          {
+            "heading": "정보 확인에 대해",
+            "body": "변경 내용은 공식 예고를 보도한 「遊戯王の軌跡」와 YGOrganization의 기재가 일치함을 확인했습니다. 변경 방침과 이유는 앱 내 공지에 공개되어 있으니 함께 확인하세요. 카드명은 일본어 원명으로 표기했습니다."
+          }
+        ],
+        "metaComment": "규제는 1장뿐인 소규모 개정이지만 「VS」에는 큰 호재입니다. 적용 직후 랭크전에서 사용자가 늘어날 듯합니다.",
+        "seoKeywords": [
+          "유희왕",
+          "마스터 듀얼",
+          "리미트 레귤레이션",
+          "2027년 1월 8일",
+          "금지 제한",
+          "VS"
+        ]
+      },
+      "es": {
+        "title": "Lista de Master Duel del 8 de enero de 2027: Protectcode Talker prohibida; Vanquish Soul Razen y 3 más, ilimitadas",
+        "excerpt": "La próxima lista de Master Duel se anunció el 25 de diciembre y entra en vigor el viernes 8 de enero de 2027. Protectcode Talker es la única carta restringida, mientras que Vanquish Soul Razen y otras tres pasan a Ilimitada.",
+        "keyPoints": [
+          "Prohibida: Protectcode Talker",
+          "Pasan a Ilimitada: Vanquish Soul Razen, Fiendsmith Engraver, Radiant Typhoon Eldam, Stake your Soul!",
+          "En vigor desde el 8 de enero de 2027. Es una lista distinta de la del OCG del 1 de enero"
+        ],
+        "sections": [
+          {
+            "heading": "Solo Protectcode Talker queda prohibida",
+            "body": "Protectcode Talker pasa a Prohibida en el OCG el 1 de enero de 2027, y Master Duel hace lo mismo una semana después. En cambio, Droll & Lock Bird, Cross-Sheep y 耀聖の波詩ディーナ, que el OCG prohíbe a la vez, no forman parte de este cambio. Tenlo en cuenta si juegas a ambos formatos."
+          },
+          {
+            "heading": "Las 4 cartas que pasan a Ilimitada",
+            "body": "Vanquish Soul Razen, Fiendsmith Engraver, Radiant Typhoon Eldam y Stake your Soul! quedan ilimitadas. Razen y Stake your Soul! son cartas de Vanquish Soul, así que ese tema recupera dos a la vez. Los mazos Fiendsmith y Radiant Typhoon también podrán usar más copias de una carta cada uno."
+          },
+          {
+            "heading": "Qué hacer antes del cambio",
+            "body": "Según lo publicado, las cartas cuyo número permitido baja dan puntos extra al desmontarlas desde que se aplica la lista hasta el 1 de febrero a las 09:59 (hora de Japón). Si vas a desmontar Protectcode Talker, espera a que la lista esté activa. Si tu mazo de clasificatoria la usa, elige otro monstruo de Enlace antes del 8 de enero."
+          },
+          {
+            "heading": "Cómo se verificó",
+            "body": "Los cambios coinciden en dos informes sobre el aviso oficial, los de Yu-Gi-Oh no Kiseki y YGOrganization. Konami explica sus motivos en el aviso dentro de la aplicación, así que conviene leerlo también."
+          }
+        ],
+        "metaComment": "Es un cambio pequeño, con una sola carta restringida, pero un claro impulso para Vanquish Soul. Es probable que se vea más en clasificatoria justo después del 8 de enero.",
+        "seoKeywords": [
+          "Yu-Gi-Oh",
+          "Master Duel",
+          "lista prohibida",
+          "8 de enero de 2027",
+          "Protectcode Talker",
+          "Vanquish Soul"
+        ]
+      }
+    },
+    "cards": [
+      {
+        "name": "プロテクトコード・トーカー",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=18511&request_locale=ja",
+        "image": "/images/news/cards/18511.png"
+      },
+      {
+        "name": "VS ラゼン",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=18727&request_locale=ja",
+        "image": "/images/news/cards/18727.png"
+      },
+      {
+        "name": "魔を刻むデモンスミス",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=20196&request_locale=ja",
+        "image": "/images/news/cards/20196.png"
+      },
+      {
+        "name": "絢嵐たるエルダム",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=21779&request_locale=ja",
+        "image": "/images/news/cards/21779.png"
+      },
+      {
+        "name": "Stake Your Soul！",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=18734&request_locale=ja",
+        "image": "/images/news/cards/18734.png"
+      }
+    ],
+    "officialLinks": [
+      {
+        "url": "https://www.konami.com/yugioh/masterduel/jp/ja/",
+        "label": {
+          "jp": "遊戯王マスターデュエル公式サイト",
+          "en": "Master Duel official site (Japanese)",
+          "ch": "Master Duel官方网站（日文）",
+          "kr": "마스터 듀얼 공식 사이트(일본어)",
+          "es": "Sitio oficial de Master Duel (japonés)"
+        }
+      },
+      {
+        "url": "https://www.db.yugioh-card.com/yugiohdb/?request_locale=ja",
+        "label": {
+          "jp": "遊戯王OCG 公式カードデータベース",
+          "en": "Official OCG card database (Japanese)",
+          "ch": "游戏王OCG官方卡片数据库（日文）",
+          "kr": "유희왕 OCG 공식 카드 데이터베이스(일본어)",
+          "es": "Base de datos oficial del OCG (japonés)"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "rush-duel-limit-regulation-2027-jan",
+    "publishedAt": "2026-12-28T12:15:00Z",
+    "category": "banlist",
+    "sourceType": "official",
+    "sourceName": "遊☆戯☆王オフィシャルサイト（ラッシュデュエル 2027年1月1日適用リミットレギュレーション）",
+    "sourceUrl": "https://yu-gi-oh.jp/news/fx225bnbmxas/",
+    "aiRewritten": true,
+    "impactScore": 3,
+    "readingTimeMin": 3,
+    "accentColor": "from-rose-500 to-red-600",
+    "featured": false,
+    "tags": [
+      "ラッシュデュエル",
+      "リミットレギュレーション",
+      "2027年1月",
+      "ハリケーン",
+      "HERO"
+    ],
+    "imageUrl": "/images/news/cards/rush-20879.png",
+    "content": {
+      "jp": {
+        "title": "【ラッシュデュエル】2027年1月1日適用リミットレギュレーション｜「ハリケーン」が禁止、HERO関連にも規制",
+        "excerpt": "ラッシュデュエルの2027年1月1日(金)適用リミットレギュレーションが12月24日に公開されました。《ハリケーン》が無制限から一気に禁止となり、《エレメンタル・サーキュレーション》など3枚が制限に。緩和も4枚あります。",
+        "keyPoints": [
+          "禁止：《ハリケーン》（無制限→禁止）",
+          "制限：《エレメンタル・サーキュレーション》《昂光の呪縛》《サーチング・ユニオン》",
+          "準制限：《プリアージュの星集め》（強化）、《アニマジカ・ガードナー》《混沌の翼竜》（緩和）",
+          "無制限：《ハーピィ・レディ・PM》《天使のもろこし》"
+        ],
+        "sections": [
+          {
+            "heading": "《ハリケーン》が禁止に",
+            "body": "お互いの伏せカードをまとめて手札に戻せる《ハリケーン》が、無制限から直接禁止になりました。ラッシュデュエルは手札が5枚になるまで引けるルールのため、カードを手札に戻された側は次のドローが減ってしまいます。除去だけでなく、反撃の手も鈍らせられる点が強力でした。"
+          },
+          {
+            "heading": "制限・準制限の変更",
+            "body": "無制限から制限になるのは《エレメンタル・サーキュレーション》《昂光の呪縛》《サーチング・ユニオン》の3枚。《プリアージュの星集め》は無制限から準制限になります。《エレメンタル・サーキュレーション》は「HERO」デッキ、《サーチング・ユニオン》は「XYZ」デッキの展開を支えるカードで、どちらも安定感が下がりそうです。"
+          },
+          {
+            "heading": "緩和される4枚",
+            "body": "《アニマジカ・ガードナー》と《混沌の翼竜》が制限から準制限に、《ハーピィ・レディ・PM》と《天使のもろこし》が準制限から無制限になります。3枚使えるようになる《ハーピィ・レディ・PM》は、「ハーピィ」デッキにとってうれしい変更です。"
+          },
+          {
+            "heading": "情報の確認について",
+            "body": "改訂内容は、公式サイトの発表を報じた「スターライト速報」と「遊戯王の軌跡」の記載が一致していることを確認しています。このリストはラッシュデュエル専用で、同じ日に適用されるOCGのリストとは別のものです。大会前には公式サイトで最新のリストを確認してください。"
+          }
+        ],
+        "metaComment": "定番だった《ハリケーン》の退場で、伏せカードの除去手段を見直す必要が出てきます。《ハーピィの羽根帚》の採用が増えるかもしれません。",
+        "seoKeywords": [
+          "遊戯王",
+          "ラッシュデュエル",
+          "リミットレギュレーション",
+          "2027年1月",
+          "禁止制限",
+          "ハリケーン",
+          "エレメンタル・サーキュレーション"
+        ]
+      },
+      "en": {
+        "title": "Rush Duel Forbidden & Limited List for January 1, 2027: Giant Trunade Forbidden, HERO Support Limited",
+        "excerpt": "The Rush Duel list effective Friday, January 1, 2027, was published on Dec. 24. ハリケーン (Giant Trunade) goes straight from Unlimited to Forbidden, three cards become Limited, and four cards are eased.",
+        "keyPoints": [
+          "Forbidden: Giant Trunade (from Unlimited)",
+          "Limited: Elemental Circulation, Curse of the Rising Light, Searching Union",
+          "Semi-Limited: Priage's Clustering Stars (hit); Animagica Gardna, Chaos Winged Dragon (eased)",
+          "Unlimited: Pet Master Harpie Lady, Cornful Charity"
+        ],
+        "sections": [
+          {
+            "heading": "Giant Trunade is Forbidden",
+            "body": "Giant Trunade, which returns set Spells and Traps to the hand all at once, skips every step and goes directly to Forbidden. In Rush Duel you draw until you hold 5 cards, so a player whose cards were returned to the hand draws fewer on the next turn. It cleared the way and weakened the comeback at the same time."
+          },
+          {
+            "heading": "New Limited and Semi-Limited cards",
+            "body": "Elemental Circulation, Curse of the Rising Light and Searching Union go from Unlimited to Limited, and Priage's Clustering Stars goes from Unlimited to Semi-Limited. Elemental Circulation supports HERO decks and Searching Union supports XYZ decks, so both should become less consistent."
+          },
+          {
+            "heading": "The 4 eased cards",
+            "body": "Animagica Gardna and Chaos Winged Dragon move from Limited to Semi-Limited. Pet Master Harpie Lady and Cornful Charity move from Semi-Limited to Unlimited. Being able to play three copies of Pet Master Harpie Lady is good news for Harpie decks."
+          },
+          {
+            "heading": "About names and sources",
+            "body": "Starlight Sokuhou and Yu-Gi-Oh no Kiseki both reported the official announcement with the same changes. English card names follow YGOrganization's report and may differ from official names. This list is only for Rush Duel and is separate from the OCG list that takes effect the same day."
+          }
+        ],
+        "metaComment": "With Giant Trunade gone, players need another answer to set cards. Harpie's Feather Duster may see more play.",
+        "seoKeywords": [
+          "Yu-Gi-Oh",
+          "Rush Duel",
+          "banlist",
+          "January 2027",
+          "Giant Trunade",
+          "Elemental HERO",
+          "Harpie"
+        ]
+      },
+      "ch": {
+        "title": "【Rush Duel】2027年1月1日适用禁限卡表｜《ハリケーン》禁止，HERO相关卡也受规制",
+        "excerpt": "Rush Duel的2027年1月1日（周五）适用禁限卡表已于12月24日公布。《ハリケーン》从无限制直接变为禁止，《エレメンタル・サーキュレーション》等3张变为限制，另有4张放宽。",
+        "keyPoints": [
+          "禁止：《ハリケーン》（无限制→禁止）",
+          "限制：《エレメンタル・サーキュレーション》《昂光の呪縛》《サーチング・ユニオン》",
+          "准限制：《プリアージュの星集め》（加强规制）、《アニマジカ・ガードナー》《混沌の翼竜》（放宽）",
+          "无限制：《ハーピィ・レディ・PM》《天使のもろこし》"
+        ],
+        "sections": [
+          {
+            "heading": "《ハリケーン》被禁止",
+            "body": "能一次将盖放的魔法・陷阱弹回手牌的《ハリケーン》从无限制直接变为禁止。Rush Duel的规则是抽到手牌为5张为止，因此卡被弹回手牌的一方下回合抽卡会减少。它不仅能清除后场，还会削弱对方的反击，这正是其强力之处。"
+          },
+          {
+            "heading": "限制・准限制的变更",
+            "body": "从无限制变为限制的是《エレメンタル・サーキュレーション》《昂光の呪縛》《サーチング・ユニオン》3张，《プリアージュの星集め》则从无限制变为准限制。《エレメンタル・サーキュレーション》支撑「HERO」卡组，《サーチング・ユニオン》支撑「XYZ」卡组，两者的稳定性预计都会下降。"
+          },
+          {
+            "heading": "放宽的4张",
+            "body": "《アニマジカ・ガードナー》与《混沌の翼竜》从限制变为准限制，《ハーピィ・レディ・PM》与《天使のもろこし》从准限制变为无限制。可以投入3张《ハーピィ・レディ・PM》，对「ハーピィ」卡组是好消息。"
+          },
+          {
+            "heading": "关于信息核实",
+            "body": "改动内容已与报道官方公告的「スターライト速報」和「遊戯王の軌跡」对照，两者一致。本卡表仅适用于Rush Duel，与同日适用的OCG卡表不同。参加比赛前请在官方网站确认最新名单。卡名以日文原名标示。"
+          }
+        ],
+        "metaComment": "常用的《ハリケーン》退场后，需要重新考虑清除盖卡的手段，《ハーピィの羽根帚》的采用率可能上升。",
+        "seoKeywords": [
+          "游戏王",
+          "Rush Duel",
+          "禁限卡表",
+          "2027年1月",
+          "ハリケーン",
+          "HERO"
+        ]
+      },
+      "kr": {
+        "title": "【러시 듀얼】2027년 1월 1일 적용 리미트 레귤레이션｜《ハリケーン》 금지, HERO 관련 카드도 규제",
+        "excerpt": "러시 듀얼의 2027년 1월 1일(금) 적용 리미트 레귤레이션이 12월 24일에 공개되었습니다. 《ハリケーン》이 무제한에서 곧바로 금지가 되고, 《エレメンタル・サーキュレーション》 등 3장이 제한이 됩니다. 완화되는 카드도 4장 있습니다.",
+        "keyPoints": [
+          "금지: 《ハリケーン》(무제한→금지)",
+          "제한: 《エレメンタル・サーキュレーション》《昂光の呪縛》《サーチング・ユニオン》",
+          "준제한: 《プリアージュの星集め》(규제 강화), 《アニマジカ・ガードナー》《混沌の翼竜》(완화)",
+          "무제한: 《ハーピィ・レディ・PM》《天使のもろこし》"
+        ],
+        "sections": [
+          {
+            "heading": "《ハリケーン》 금지",
+            "body": "세트된 마법・함정을 한꺼번에 패로 되돌리는 《ハリケーン》이 무제한에서 바로 금지가 되었습니다. 러시 듀얼은 패가 5장이 될 때까지 드로우하는 규칙이라, 카드가 패로 되돌아온 쪽은 다음 드로우가 줄어듭니다. 제거뿐 아니라 반격까지 약하게 만드는 점이 강력했습니다."
+          },
+          {
+            "heading": "제한・준제한 변경",
+            "body": "무제한에서 제한이 되는 카드는 《エレメンタル・サーキュレーション》《昂光の呪縛》《サーチング・ユニオン》 3장이고, 《プリアージュの星集め》는 무제한에서 준제한이 됩니다. 《エレメンタル・サーキュレーション》은 「HERO」 덱, 《サーチング・ユニオン》은 「XYZ」 덱의 전개를 돕는 카드로, 두 덱 모두 안정성이 떨어질 듯합니다."
+          },
+          {
+            "heading": "완화되는 4장",
+            "body": "《アニマジカ・ガードナー》와 《混沌の翼竜》이 제한에서 준제한으로, 《ハーピィ・レディ・PM》과 《天使のもろこし》가 준제한에서 무제한이 됩니다. 3장을 쓸 수 있게 된 《ハーピィ・レディ・PM》은 「ハーピィ」 덱에 반가운 변화입니다."
+          },
+          {
+            "heading": "정보 확인에 대해",
+            "body": "개정 내용은 공식 발표를 보도한 「スターライト速報」와 「遊戯王の軌跡」의 기재가 일치함을 확인했습니다. 이 리스트는 러시 듀얼 전용으로, 같은 날 적용되는 OCG 리스트와는 별개입니다. 대회 전에는 공식 사이트에서 최신 리스트를 확인하세요. 카드명은 일본어 원명으로 표기했습니다."
+          }
+        ],
+        "metaComment": "단골 카드였던 《ハリケーン》이 빠지면서 세트 카드 제거 수단을 다시 생각해야 합니다. 《ハーピィの羽根帚》의 채용이 늘어날 수 있습니다.",
+        "seoKeywords": [
+          "유희왕",
+          "러시 듀얼",
+          "리미트 레귤레이션",
+          "2027년 1월",
+          "금지 제한",
+          "ハリケーン"
+        ]
+      },
+      "es": {
+        "title": "Lista de Rush Duel del 1 de enero de 2027: Giant Trunade prohibida y el apoyo de HERO, limitado",
+        "excerpt": "La lista de Rush Duel vigente desde el viernes 1 de enero de 2027 se publicó el 24 de diciembre. ハリケーン (Giant Trunade) pasa directamente de Ilimitada a Prohibida, tres cartas quedan Limitadas y cuatro se liberan en parte.",
+        "keyPoints": [
+          "Prohibida: Giant Trunade (antes Ilimitada)",
+          "Limitadas: Elemental Circulation, Curse of the Rising Light, Searching Union",
+          "Semilimitadas: Priage's Clustering Stars (restringida); Animagica Gardna y Chaos Winged Dragon (liberadas en parte)",
+          "Ilimitadas: Pet Master Harpie Lady, Cornful Charity"
+        ],
+        "sections": [
+          {
+            "heading": "Giant Trunade, prohibida",
+            "body": "Giant Trunade, que devuelve a la mano todas las Mágicas y Trampas colocadas, pasa directamente de Ilimitada a Prohibida. En Rush Duel robas hasta tener 5 cartas en la mano, así que quien recupera sus cartas roba menos en el turno siguiente. Despejaba el campo y, a la vez, debilitaba la respuesta del rival."
+          },
+          {
+            "heading": "Nuevas Limitadas y Semilimitadas",
+            "body": "Elemental Circulation, Curse of the Rising Light y Searching Union pasan de Ilimitada a Limitada, y Priage's Clustering Stars de Ilimitada a Semilimitada. Elemental Circulation apoya a los mazos HERO y Searching Union a los XYZ, así que ambos perderán consistencia."
+          },
+          {
+            "heading": "Las 4 cartas que se liberan",
+            "body": "Animagica Gardna y Chaos Winged Dragon pasan de Limitada a Semilimitada. Pet Master Harpie Lady y Cornful Charity pasan de Semilimitada a Ilimitada. Poder jugar tres copias de Pet Master Harpie Lady es una buena noticia para los mazos Harpie."
+          },
+          {
+            "heading": "Sobre los nombres y las fuentes",
+            "body": "Starlight Sokuhou y Yu-Gi-Oh no Kiseki informaron del anuncio oficial con los mismos cambios. Los nombres en inglés siguen el informe de YGOrganization y pueden diferir de los oficiales. Esta lista es solo para Rush Duel y es distinta de la del OCG que entra en vigor el mismo día."
+          }
+        ],
+        "metaComment": "Sin Giant Trunade, hará falta otra respuesta a las cartas colocadas. Es posible que se juegue más Harpie's Feather Duster.",
+        "seoKeywords": [
+          "Yu-Gi-Oh",
+          "Rush Duel",
+          "lista prohibida",
+          "enero 2027",
+          "Giant Trunade",
+          "HERO"
+        ]
+      }
+    },
+    "cards": [
+      {
+        "name": "ハリケーン",
+        "url": "https://www.db.yugioh-card.com/rushdb/card_search.action?ope=2&cid=20879&request_locale=ja",
+        "image": "/images/news/cards/rush-20879.png"
+      },
+      {
+        "name": "エレメンタル・サーキュレーション",
+        "url": "https://www.db.yugioh-card.com/rushdb/card_search.action?ope=2&cid=20465&request_locale=ja",
+        "image": "/images/news/cards/rush-20465.png"
+      },
+      {
+        "name": "昂光の呪縛",
+        "url": "https://www.db.yugioh-card.com/rushdb/card_search.action?ope=2&cid=21007&request_locale=ja",
+        "image": "/images/news/cards/rush-21007.png"
+      },
+      {
+        "name": "サーチング・ユニオン",
+        "url": "https://www.db.yugioh-card.com/rushdb/card_search.action?ope=2&cid=23443&request_locale=ja",
+        "image": "/images/news/cards/rush-23443.png"
+      },
+      {
+        "name": "プリアージュの星集め",
+        "url": "https://www.db.yugioh-card.com/rushdb/card_search.action?ope=2&cid=23452&request_locale=ja",
+        "image": "/images/news/cards/rush-23452.png"
+      },
+      {
+        "name": "アニマジカ・ガードナー",
+        "url": "https://www.db.yugioh-card.com/rushdb/card_search.action?ope=2&cid=21278&request_locale=ja",
+        "image": "/images/news/cards/rush-21278.png"
+      },
+      {
+        "name": "混沌の翼竜",
+        "url": "https://www.db.yugioh-card.com/rushdb/card_search.action?ope=2&cid=21591&request_locale=ja",
+        "image": "/images/news/cards/rush-21591.png"
+      },
+      {
+        "name": "ハーピィ・レディ・PM",
+        "url": "https://www.db.yugioh-card.com/rushdb/card_search.action?ope=2&cid=19762&request_locale=ja",
+        "image": "/images/news/cards/rush-19762.png"
+      },
+      {
+        "name": "天使のもろこし",
+        "url": "https://www.db.yugioh-card.com/rushdb/card_search.action?ope=2&cid=20149&request_locale=ja",
+        "image": "/images/news/cards/rush-20149.png"
+      }
+    ],
+    "officialLinks": [
+      {
+        "url": "https://yu-gi-oh.jp/news/fx225bnbmxas/",
+        "label": {
+          "jp": "ラッシュデュエル リミットレギュレーション公式発表",
+          "en": "Official Rush Duel list announcement (Japanese)",
+          "ch": "Rush Duel禁限卡表官方公告（日文）",
+          "kr": "러시 듀얼 리미트 레귤레이션 공식 발표(일본어)",
+          "es": "Anuncio oficial de la lista de Rush Duel (japonés)"
+        }
+      },
+      {
+        "url": "https://www.db.yugioh-card.com/rushdb/?request_locale=ja",
+        "label": {
+          "jp": "ラッシュデュエル 公式カードデータベース",
+          "en": "Official Rush Duel card database (Japanese)",
+          "ch": "Rush Duel官方卡片数据库（日文）",
+          "kr": "러시 듀얼 공식 카드 데이터베이스(일본어)",
+          "es": "Base de datos oficial de Rush Duel (japonés)"
+        }
+      }
+    ],
+    "imageCredit": "Card image: Konami (Rush Duel Card Database)"
+  },
+  {
     "slug": "ocg-limit-regulation-2027-jan-forbidden-limited-list",
     "publishedAt": "2026-12-21T00:00:00Z",
     "category": "banlist",
@@ -250,7 +1077,131 @@
       }
     },
     "imageUrl": "/images/news/ocg-limit-regulation-2027-jan-forbidden-limited-list.png",
-    "imageCredit": "Card image: Konami (OCG Card Database)"
+    "imageCredit": "Card image: Konami (OCG Card Database)",
+    "cards": [
+      {
+        "name": "耀聖の波詩ディーナ",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=22117&request_locale=ja",
+        "image": "/images/news/cards/22117.png"
+      },
+      {
+        "name": "ドロール＆ロックバード",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9279&request_locale=ja",
+        "image": "/images/news/cards/9279.png"
+      },
+      {
+        "name": "クロシープ",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=14856&request_locale=ja",
+        "image": "/images/news/cards/14856.png"
+      },
+      {
+        "name": "プロテクトコード・トーカー",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=18511&request_locale=ja",
+        "image": "/images/news/cards/18511.png"
+      },
+      {
+        "name": "燿ける聖詩の獄神精",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=22119&request_locale=ja",
+        "image": "/images/news/cards/22119.png"
+      },
+      {
+        "name": "無限と有限のアルス＝マグナ",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=23340&request_locale=ja",
+        "image": "/images/news/cards/23340.png"
+      },
+      {
+        "name": "朽ちた祭儀要録",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=23011&request_locale=ja",
+        "image": "/images/news/cards/23011.png"
+      },
+      {
+        "name": "大熱波",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=9139&request_locale=ja",
+        "image": "/images/news/cards/9139.png"
+      },
+      {
+        "name": "混沌魔龍 カオス・ルーラー",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=15277&request_locale=ja",
+        "image": "/images/news/cards/15277.png"
+      },
+      {
+        "name": "ダンディライオン",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6654&request_locale=ja",
+        "image": "/images/news/cards/6654.png"
+      },
+      {
+        "name": "デビル・フランケン",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4426&request_locale=ja",
+        "image": "/images/news/cards/4426.png"
+      },
+      {
+        "name": "フィッシュボーグ－ガンナー",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8318&request_locale=ja",
+        "image": "/images/news/cards/8318.png"
+      },
+      {
+        "name": "レベル・スティーラー",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8440&request_locale=ja",
+        "image": "/images/news/cards/8440.png"
+      },
+      {
+        "name": "ファントム・オブ・ユベル",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=20037&request_locale=ja",
+        "image": "/images/news/cards/20037.png"
+      },
+      {
+        "name": "早すぎた埋葬",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=4966&request_locale=ja",
+        "image": "/images/news/cards/4966.png"
+      },
+      {
+        "name": "ワン・フォー・ワン",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8197&request_locale=ja",
+        "image": "/images/news/cards/8197.png"
+      },
+      {
+        "name": "蛇眼の炎燐",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=19467&request_locale=ja",
+        "image": "/images/news/cards/19467.png"
+      },
+      {
+        "name": "超重武者装留イワトオシ",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=11529&request_locale=ja",
+        "image": "/images/news/cards/11529.png"
+      },
+      {
+        "name": "壱世壊＝ペルレイノ",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=17462&request_locale=ja",
+        "image": "/images/news/cards/17462.png"
+      },
+      {
+        "name": "強欲で金満な壺",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=14144&request_locale=ja",
+        "image": "/images/news/cards/14144.png"
+      }
+    ],
+    "officialLinks": [
+      {
+        "url": "https://www.yugioh-card.com/japan/event/limitregulation/?list=202701",
+        "label": {
+          "jp": "OCGリミットレギュレーション（2027年1月1日適用）",
+          "en": "OCG limit regulation, January 1, 2027 (Japanese)",
+          "ch": "OCG禁限卡表（2027年1月1日适用，日文）",
+          "kr": "OCG 리미트 레귤레이션(2027년 1월 1일 적용, 일본어)",
+          "es": "Lista del OCG del 1 de enero de 2027 (japonés)"
+        }
+      },
+      {
+        "url": "https://www.db.yugioh-card.com/yugiohdb/?request_locale=ja",
+        "label": {
+          "jp": "遊戯王OCG 公式カードデータベース",
+          "en": "Official OCG card database (Japanese)",
+          "ch": "游戏王OCG官方卡片数据库（日文）",
+          "kr": "유희왕 OCG 공식 카드 데이터베이스(일본어)",
+          "es": "Base de datos oficial del OCG (japonés)"
+        }
+      }
+    ]
   },
   {
     "slug": "pride-and-soul-jan-2027-release-info",
@@ -429,7 +1380,19 @@
       }
     },
     "imageUrl": "/images/news/pride-and-soul-jan-2027-release-info.png",
-    "imageCredit": "Card image: Konami (OCG Card Database)"
+    "imageCredit": "Card image: Konami (OCG Card Database)",
+    "officialLinks": [
+      {
+        "url": "https://www.yugioh-card.com/japan/products/paso/",
+        "label": {
+          "jp": "「PRIDE AND SOUL」公式商品ページ",
+          "en": "PRIDE AND SOUL official product page (Japanese)",
+          "ch": "「PRIDE AND SOUL」官方商品页面（日文）",
+          "kr": "「PRIDE AND SOUL」 공식 상품 페이지(일본어)",
+          "es": "Página oficial de PRIDE AND SOUL (japonés)"
+        }
+      }
+    ]
   },
   {
     "slug": "pride-and-soul-revealed-cards-satisfaction-live-evil-twin",
@@ -608,7 +1571,19 @@
       }
     },
     "imageUrl": "/images/news/pride-and-soul-revealed-cards-satisfaction-live-evil-twin.png",
-    "imageCredit": "Card image: Konami (OCG Card Database)"
+    "imageCredit": "Card image: Konami (OCG Card Database)",
+    "officialLinks": [
+      {
+        "url": "https://www.yugioh-card.com/japan/products/paso/",
+        "label": {
+          "jp": "「PRIDE AND SOUL」公式商品ページ",
+          "en": "PRIDE AND SOUL official product page (Japanese)",
+          "ch": "「PRIDE AND SOUL」官方商品页面（日文）",
+          "kr": "「PRIDE AND SOUL」 공식 상품 페이지(일본어)",
+          "es": "Página oficial de PRIDE AND SOUL (japonés)"
+        }
+      }
+    ]
   },
   {
     "slug": "rarity-collection-climax-scene-and-calbee-chips-2027",

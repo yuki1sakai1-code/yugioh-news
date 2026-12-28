@@ -39,6 +39,17 @@ export interface LocalizedArticleBody {
   seoKeywords: string[];
 }
 
+export interface ArticleCard {
+  name: string;
+  url: string;
+  image?: string;
+}
+
+export interface OfficialLink {
+  label: LocalizedText;
+  url: string;
+}
+
 export interface NewsArticle {
   slug: string;
   publishedAt: string; // ISO date
@@ -54,6 +65,9 @@ export interface NewsArticle {
   imageUrl?: string;
   imageCredit?: string;
   featured?: boolean;
+  cards?: ArticleCard[];
+  cardsNote?: LocalizedText;
+  officialLinks?: OfficialLink[];
   tags: string[];
   content: Record<Locale, LocalizedArticleBody>;
 }

@@ -30,6 +30,7 @@ import {
   buildPageMetadata,
 } from "@/lib/seo";
 import { MonetizeBox } from "@/components/MonetizeBox";
+import { OfficialCards, OfficialLinks } from "@/components/OfficialCards";
 
 export function generateStaticParams() {
   const articles = getAllArticles();
@@ -221,6 +222,10 @@ export default async function ArticleDetailPage({
           ))}
         </div>
 
+        {article.cards && article.cards.length > 0 && (
+          <OfficialCards cards={article.cards} note={article.cardsNote} locale={lang} />
+        )}
+
         {/* Editorial / AI Meta Impact Comment */}
         <aside className="mt-10 rounded-2xl border border-amber-200 dark:border-amber-500/30 bg-amber-50/70 dark:bg-amber-500/10 p-6">
           <div className="flex items-center gap-2 text-sm font-extrabold text-amber-900 dark:text-amber-300">
@@ -231,6 +236,10 @@ export default async function ArticleDetailPage({
             {localized.metaComment}
           </p>
         </aside>
+
+        {article.officialLinks && article.officialLinks.length > 0 && (
+          <OfficialLinks links={article.officialLinks} locale={lang} />
+        )}
 
         {/* Source Attribution */}
         <div className="mt-8 flex flex-col gap-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 sm:flex-row sm:items-center sm:justify-between">
