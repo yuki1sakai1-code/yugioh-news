@@ -15,7 +15,7 @@
     "https://yu-gi-oh.jp/news/fx225bnbmxas/",
     "https://yu-gi-oh.jp/news/uovsrmsx61f/"
   ],
-  "lastRunAt": "2027-01-01T04:32:25.425Z",
+  "lastRunAt": "2027-01-01T14:08:00.274Z",
   "failCounts": {
     "https://yugioh-starlight.com/archives/60172708.html": 1,
     "https://yugioh-starlight.com/archives/60171371.html": 1,
@@ -175,6 +175,9 @@
     "https://yu-gi-oh.xyz/etc/%e3%80%90%e8%ac%b9%e8%b3%80%e6%96%b0%e5%b9%b4%e3%80%91%e9%81%8a%e6%88%af%e7%8e%8b%e3%81%ae2026%e5%b9%b4%e3%82%92%e6%8c%af%e3%82%8a%e8%bf%94%e3%82%8a%e3%81%aa%e3%81%8c%e3%82%89%e3%81%94%e6%8c%a8/": 1,
     "https://yu-gi-oh.xyz/%e6%96%b0%e3%82%ab%e3%83%bc%e3%83%89%e6%83%85%e5%a0%b1/%e9%ad%94%e6%b3%95%e3%82%ab%e3%83%bc%e3%83%89%e3%80%8c%e4%b8%80%e4%ba%8c%e4%b8%89%e7%a5%9d%e8%a9%9e%e3%80%8d%e5%85%ac%e9%96%8b%ef%bc%9a%e6%ad%a3%e6%9c%88%e6%97%a9%e3%80%85%e3%82%ae%e3%83%a3%e3%83%b3/": 1,
     "https://yugioh-starlight.com/archives/60188415.html": 1,
-    "https://yugioh-starlight.com/archives/60189468.html": 1
+    "https://yugioh-starlight.com/archives/60189468.html": 1,
+    "https://yugioh-starlight.com/archives/60177867.html": 1,
+    "https://yugioh-starlight.com/archives/60190255.html": 1,
+    "https://yugioh-starlight.com/archives/60190119.html": 1
   }
 }
