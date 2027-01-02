@@ -15,7 +15,7 @@
     "https://yu-gi-oh.jp/news/fx225bnbmxas/",
     "https://yu-gi-oh.jp/news/uovsrmsx61f/"
   ],
-  "lastRunAt": "2027-01-01T21:53:35.358Z",
+  "lastRunAt": "2027-01-02T02:19:46.808Z",
   "failCounts": {
     "https://yugioh-starlight.com/archives/60172708.html": 1,
     "https://yugioh-starlight.com/archives/60171371.html": 1,
@@ -179,8 +179,10 @@
     "https://yugioh-starlight.com/archives/60177867.html": 1,
     "https://yugioh-starlight.com/archives/60190255.html": 1,
     "https://yugioh-starlight.com/archives/60190119.html": 1,
-    "https://yugioh-starlight.com/archives/60190123.html": 1,
+    "https://yugioh-starlight.com/archives/60190123.html": 2,
     "https://yugioh-starlight.com/archives/60167252.html": 1,
-    "https://www.youtube.com/shorts/1KIx0o6NcpM": 1
+    "https://www.youtube.com/shorts/1KIx0o6NcpM": 1,
+    "https://yugioh-starlight.com/archives/60189367.html": 1,
+    "https://yugioh-starlight.com/archives/60186409.html": 1
   }
 }
